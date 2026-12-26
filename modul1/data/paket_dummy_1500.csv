@@ -1,0 +1,1501 @@
+nomor_resi,nama_barang,pengirim,penerima,gedung_tujuan,berat,status
+ARP-INF-20260001,Infokus,Gudang Pusat,Rizky Pratama,Gedung D,3.06,Diproses
+ARP-QRN-20260002,Al-Qur'an,Gudang Pusat,Hendra Wijaya,Gedung A,0.42,Dalam Pengiriman
+ARP-SWT-20260003,Switch,UPT Jaringan,Ahmad Fauzi,Gedung I,1.36,Dibatalkan
+ARP-SWT-20260004,Switch,Biro Umum,Rizky Pratama,Gedung A,2.37,Dalam Pengiriman
+ARP-CTV-20260005,CCTV,Laboratorium Komputer,Rizky Pratama,Gedung C,2.25,Selesai
+ARP-INF-20260006,Infokus,Gudang Pusat,Hendra Wijaya,Gedung B,3.4,Selesai
+ARP-FLS-20260007,Flashdisk,Laboratorium Komputer,Ahmad Fauzi,Gedung L,0.15,Diproses
+ARP-CTV-20260008,CCTV,Gudang Pusat,Rizky Pratama,Gedung K,3.66,Selesai
+ARP-FLS-20260009,Flashdisk,Unit Sarpras,Siti Aminah,Gedung A,0.17,Selesai
+ARP-INF-20260010,Infokus,Unit Sarpras,Siti Aminah,Gedung G,3.19,Selesai
+ARP-RTR-20260011,Router,Laboratorium Komputer,Nadia Putri,Gedung D,1.17,Diproses
+ARP-FLS-20260012,Flashdisk,Fakultas Teknik,Budi Santoso,Gedung I,0.17,Dalam Pengiriman
+ARP-VLI-20260013,Bola Voli,Biro Umum,Rizky Pratama,Gedung K,0.51,Dalam Pengiriman
+ARP-LAN-20260014,Kabel LAN,Gudang Pusat,Dewi Lestari,Gedung A,2.11,Dibatalkan
+ARP-ARD-20260015,Modul Arduino,Gudang Pusat,Dewi Lestari,Gedung J,0.45,Selesai
+ARP-SWT-20260016,Switch,Fakultas Teknik,Laila Rahma,Gedung G,2.59,Dibatalkan
+ARP-RTR-20260017,Router,Laboratorium Komputer,Budi Santoso,Gedung D,1.24,Selesai
+ARP-FLS-20260018,Flashdisk,Biro Umum,Hendra Wijaya,Gedung F,0.12,Dalam Pengiriman
+ARP-QRN-20260019,Al-Qur'an,Biro Umum,Siti Aminah,Gedung A,1.09,Dalam Pengiriman
+ARP-RTR-20260020,Router,Fakultas Teknik,Hendra Wijaya,Gedung J,0.56,Dibatalkan
+ARP-FLS-20260021,Flashdisk,Biro Umum,Rizky Pratama,Gedung I,0.19,Diproses
+ARP-INF-20260022,Infokus,Fakultas Teknik,Rizky Pratama,Gedung K,3.35,Selesai
+ARP-CTV-20260023,CCTV,Unit Sarpras,Laila Rahma,Gedung A,4.84,Selesai
+ARP-QRN-20260024,Al-Qur'an,Unit Sarpras,Siti Aminah,Gedung K,0.64,Dalam Pengiriman
+ARP-RTR-20260025,Router,Laboratorium Komputer,Budi Santoso,Gedung I,1.45,Diproses
+ARP-FLS-20260026,Flashdisk,Laboratorium Komputer,Laila Rahma,Gedung A,0.11,Selesai
+ARP-ARD-20260027,Modul Arduino,Unit Sarpras,Ahmad Fauzi,Gedung D,0.45,Diproses
+ARP-INF-20260028,Infokus,Fakultas Teknik,Laila Rahma,Gedung B,4.94,Dalam Pengiriman
+ARP-RTR-20260029,Router,Fakultas Teknik,Laila Rahma,Gedung I,0.67,Dibatalkan
+ARP-SWT-20260030,Switch,UPT Jaringan,Dewi Lestari,Gedung L,1.56,Selesai
+ARP-VLI-20260031,Bola Voli,UPT Jaringan,Laila Rahma,Gedung B,0.37,Diproses
+ARP-LAN-20260032,Kabel LAN,Gudang Pusat,Dewi Lestari,Gedung J,0.94,Diproses
+ARP-HDM-20260033,Kabel HDMI,Unit Sarpras,Siti Aminah,Gedung A,0.72,Diproses
+ARP-QRN-20260034,Al-Qur'an,Unit Sarpras,Rizky Pratama,Gedung K,0.79,Dalam Pengiriman
+ARP-FLS-20260035,Flashdisk,UPT Jaringan,Laila Rahma,Gedung D,0.18,Dibatalkan
+ARP-SWT-20260036,Switch,Gudang Pusat,Siti Aminah,Gedung K,1.78,Dibatalkan
+ARP-CTV-20260037,CCTV,Biro Umum,Ahmad Fauzi,Gedung K,3.79,Diproses
+ARP-HDM-20260038,Kabel HDMI,Biro Umum,Nadia Putri,Gedung B,0.35,Dalam Pengiriman
+ARP-QRN-20260039,Al-Qur'an,Biro Umum,Budi Santoso,Gedung G,0.55,Dibatalkan
+ARP-SWT-20260040,Switch,Gudang Pusat,Laila Rahma,Gedung I,1.18,Diproses
+ARP-INF-20260041,Infokus,Unit Sarpras,Budi Santoso,Gedung G,3.71,Dalam Pengiriman
+ARP-CTV-20260042,CCTV,Gudang Pusat,Budi Santoso,Gedung G,1.51,Dibatalkan
+ARP-ARD-20260043,Modul Arduino,Biro Umum,Rizky Pratama,Gedung G,0.38,Dibatalkan
+ARP-RTR-20260044,Router,Unit Sarpras,Rizky Pratama,Gedung D,1.47,Diproses
+ARP-LAN-20260045,Kabel LAN,Gudang Pusat,Ahmad Fauzi,Gedung J,1.45,Dalam Pengiriman
+ARP-HDM-20260046,Kabel HDMI,UPT Jaringan,Siti Aminah,Gedung C,0.24,Diproses
+ARP-SWT-20260047,Switch,Biro Umum,Siti Aminah,Gedung J,1.44,Diproses
+ARP-FLS-20260048,Flashdisk,Gudang Pusat,Hendra Wijaya,Gedung K,0.16,Selesai
+ARP-ARD-20260049,Modul Arduino,Unit Sarpras,Nadia Putri,Gedung D,0.21,Dalam Pengiriman
+ARP-ARD-20260050,Modul Arduino,Biro Umum,Nadia Putri,Gedung B,0.1,Diproses
+ARP-INF-20260051,Infokus,UPT Jaringan,Dewi Lestari,Gedung I,3.16,Selesai
+ARP-INF-20260052,Infokus,Unit Sarpras,Nadia Putri,Gedung E,2.89,Selesai
+ARP-FLS-20260053,Flashdisk,Fakultas Teknik,Ahmad Fauzi,Gedung K,0.18,Selesai
+ARP-INF-20260054,Infokus,Unit Sarpras,Rizky Pratama,Gedung B,4.72,Dalam Pengiriman
+ARP-ARD-20260055,Modul Arduino,Laboratorium Komputer,Dewi Lestari,Gedung L,0.24,Selesai
+ARP-QRN-20260056,Al-Qur'an,Biro Umum,Rizky Pratama,Gedung A,0.47,Dibatalkan
+ARP-ARD-20260057,Modul Arduino,Gudang Pusat,Ahmad Fauzi,Gedung F,0.41,Selesai
+ARP-RTR-20260058,Router,Fakultas Teknik,Laila Rahma,Gedung I,1.21,Diproses
+ARP-INF-20260059,Infokus,Gudang Pusat,Budi Santoso,Gedung I,2.59,Selesai
+ARP-FLS-20260060,Flashdisk,UPT Jaringan,Budi Santoso,Gedung G,0.11,Selesai
+ARP-LAN-20260061,Kabel LAN,Gudang Pusat,Nadia Putri,Gedung D,1.86,Diproses
+ARP-LAN-20260062,Kabel LAN,UPT Jaringan,Hendra Wijaya,Gedung J,2.0,Dalam Pengiriman
+ARP-RTR-20260063,Router,Unit Sarpras,Hendra Wijaya,Gedung A,0.68,Selesai
+ARP-CTV-20260064,CCTV,Fakultas Teknik,Dewi Lestari,Gedung E,2.06,Diproses
+ARP-CTV-20260065,CCTV,Gudang Pusat,Laila Rahma,Gedung D,2.2,Dibatalkan
+ARP-LAN-20260066,Kabel LAN,Laboratorium Komputer,Dewi Lestari,Gedung D,0.55,Dalam Pengiriman
+ARP-CTV-20260067,CCTV,Laboratorium Komputer,Rizky Pratama,Gedung B,4.88,Selesai
+ARP-LAN-20260068,Kabel LAN,Fakultas Teknik,Hendra Wijaya,Gedung K,2.46,Selesai
+ARP-HDM-20260069,Kabel HDMI,Gudang Pusat,Rizky Pratama,Gedung C,0.55,Selesai
+ARP-HDM-20260070,Kabel HDMI,Gudang Pusat,Hendra Wijaya,Gedung F,0.64,Selesai
+ARP-CTV-20260071,CCTV,UPT Jaringan,Siti Aminah,Gedung G,4.65,Dalam Pengiriman
+ARP-ARD-20260072,Modul Arduino,Gudang Pusat,Hendra Wijaya,Gedung A,0.31,Dalam Pengiriman
+ARP-LAN-20260073,Kabel LAN,Biro Umum,Siti Aminah,Gedung K,2.34,Selesai
+ARP-INF-20260074,Infokus,Fakultas Teknik,Rizky Pratama,Gedung I,3.27,Dibatalkan
+ARP-LAN-20260075,Kabel LAN,Biro Umum,Rizky Pratama,Gedung I,0.75,Dibatalkan
+ARP-CTV-20260076,CCTV,Fakultas Teknik,Budi Santoso,Gedung J,3.49,Dibatalkan
+ARP-QRN-20260077,Al-Qur'an,Gudang Pusat,Rizky Pratama,Gedung E,0.57,Selesai
+ARP-VLI-20260078,Bola Voli,Biro Umum,Laila Rahma,Gedung K,0.36,Dibatalkan
+ARP-RTR-20260079,Router,Fakultas Teknik,Siti Aminah,Gedung E,1.02,Selesai
+ARP-INF-20260080,Infokus,Unit Sarpras,Rizky Pratama,Gedung D,4.52,Dalam Pengiriman
+ARP-HDM-20260081,Kabel HDMI,Gudang Pusat,Dewi Lestari,Gedung H,0.57,Diproses
+ARP-VLI-20260082,Bola Voli,Biro Umum,Dewi Lestari,Gedung L,0.51,Dibatalkan
+ARP-CTV-20260083,CCTV,Unit Sarpras,Budi Santoso,Gedung K,3.91,Diproses
+ARP-CTV-20260084,CCTV,Unit Sarpras,Budi Santoso,Gedung L,3.31,Diproses
+ARP-QRN-20260085,Al-Qur'an,Unit Sarpras,Siti Aminah,Gedung H,0.51,Dibatalkan
+ARP-QRN-20260086,Al-Qur'an,UPT Jaringan,Nadia Putri,Gedung H,0.89,Dibatalkan
+ARP-QRN-20260087,Al-Qur'an,Biro Umum,Budi Santoso,Gedung L,1.09,Dibatalkan
+ARP-ARD-20260088,Modul Arduino,Unit Sarpras,Rizky Pratama,Gedung I,0.29,Dalam Pengiriman
+ARP-ARD-20260089,Modul Arduino,Biro Umum,Siti Aminah,Gedung L,0.21,Selesai
+ARP-LAN-20260090,Kabel LAN,Laboratorium Komputer,Siti Aminah,Gedung C,0.8,Dibatalkan
+ARP-RTR-20260091,Router,Fakultas Teknik,Dewi Lestari,Gedung B,0.91,Selesai
+ARP-QRN-20260092,Al-Qur'an,Biro Umum,Hendra Wijaya,Gedung A,0.57,Dibatalkan
+ARP-CTV-20260093,CCTV,UPT Jaringan,Ahmad Fauzi,Gedung J,2.83,Diproses
+ARP-LAN-20260094,Kabel LAN,Laboratorium Komputer,Hendra Wijaya,Gedung G,1.58,Dalam Pengiriman
+ARP-VLI-20260095,Bola Voli,Unit Sarpras,Rizky Pratama,Gedung G,0.45,Dibatalkan
+ARP-LAN-20260096,Kabel LAN,Fakultas Teknik,Hendra Wijaya,Gedung L,0.83,Dibatalkan
+ARP-RTR-20260097,Router,UPT Jaringan,Ahmad Fauzi,Gedung G,1.09,Diproses
+ARP-INF-20260098,Infokus,Fakultas Teknik,Hendra Wijaya,Gedung C,4.67,Dalam Pengiriman
+ARP-HDM-20260099,Kabel HDMI,Laboratorium Komputer,Hendra Wijaya,Gedung F,0.33,Selesai
+ARP-LAN-20260100,Kabel LAN,Biro Umum,Rizky Pratama,Gedung G,1.0,Diproses
+ARP-VLI-20260101,Bola Voli,Gudang Pusat,Ahmad Fauzi,Gedung F,0.37,Diproses
+ARP-HDM-20260102,Kabel HDMI,Gudang Pusat,Dewi Lestari,Gedung D,0.7,Dalam Pengiriman
+ARP-SWT-20260103,Switch,Unit Sarpras,Laila Rahma,Gedung K,1.21,Dalam Pengiriman
+ARP-VLI-20260104,Bola Voli,Fakultas Teknik,Rizky Pratama,Gedung F,0.35,Diproses
+ARP-RTR-20260105,Router,Laboratorium Komputer,Siti Aminah,Gedung J,0.53,Selesai
+ARP-FLS-20260106,Flashdisk,Fakultas Teknik,Hendra Wijaya,Gedung G,0.19,Dalam Pengiriman
+ARP-INF-20260107,Infokus,UPT Jaringan,Dewi Lestari,Gedung B,4.24,Selesai
+ARP-FLS-20260108,Flashdisk,Gudang Pusat,Ahmad Fauzi,Gedung F,0.15,Selesai
+ARP-INF-20260109,Infokus,UPT Jaringan,Nadia Putri,Gedung A,4.62,Dibatalkan
+ARP-INF-20260110,Infokus,Biro Umum,Nadia Putri,Gedung K,4.73,Dibatalkan
+ARP-RTR-20260111,Router,Biro Umum,Budi Santoso,Gedung L,1.02,Selesai
+ARP-FLS-20260112,Flashdisk,UPT Jaringan,Laila Rahma,Gedung H,0.14,Selesai
+ARP-LAN-20260113,Kabel LAN,Unit Sarpras,Siti Aminah,Gedung E,2.26,Dalam Pengiriman
+ARP-VLI-20260114,Bola Voli,UPT Jaringan,Hendra Wijaya,Gedung F,0.31,Selesai
+ARP-RTR-20260115,Router,Biro Umum,Dewi Lestari,Gedung F,1.3,Selesai
+ARP-ARD-20260116,Modul Arduino,UPT Jaringan,Rizky Pratama,Gedung I,0.1,Dalam Pengiriman
+ARP-INF-20260117,Infokus,Unit Sarpras,Hendra Wijaya,Gedung H,3.89,Dalam Pengiriman
+ARP-VLI-20260118,Bola Voli,Fakultas Teknik,Laila Rahma,Gedung H,0.54,Diproses
+ARP-ARD-20260119,Modul Arduino,Unit Sarpras,Hendra Wijaya,Gedung L,0.2,Selesai
+ARP-VLI-20260120,Bola Voli,UPT Jaringan,Nadia Putri,Gedung G,0.6,Selesai
+ARP-LAN-20260121,Kabel LAN,Fakultas Teknik,Laila Rahma,Gedung E,1.11,Dalam Pengiriman
+ARP-INF-20260122,Infokus,Fakultas Teknik,Dewi Lestari,Gedung F,2.8,Dalam Pengiriman
+ARP-SWT-20260123,Switch,Unit Sarpras,Laila Rahma,Gedung E,2.3,Selesai
+ARP-INF-20260124,Infokus,Unit Sarpras,Rizky Pratama,Gedung D,3.4,Selesai
+ARP-HDM-20260125,Kabel HDMI,Fakultas Teknik,Budi Santoso,Gedung E,0.23,Diproses
+ARP-QRN-20260126,Al-Qur'an,Laboratorium Komputer,Budi Santoso,Gedung K,1.09,Dibatalkan
+ARP-INF-20260127,Infokus,Gudang Pusat,Rizky Pratama,Gedung H,3.7,Selesai
+ARP-RTR-20260128,Router,Gudang Pusat,Rizky Pratama,Gedung H,0.61,Diproses
+ARP-CTV-20260129,CCTV,Biro Umum,Siti Aminah,Gedung J,3.7,Diproses
+ARP-RTR-20260130,Router,Unit Sarpras,Rizky Pratama,Gedung B,1.49,Diproses
+ARP-QRN-20260131,Al-Qur'an,Biro Umum,Dewi Lestari,Gedung I,0.7,Dibatalkan
+ARP-ARD-20260132,Modul Arduino,UPT Jaringan,Hendra Wijaya,Gedung E,0.33,Diproses
+ARP-FLS-20260133,Flashdisk,Fakultas Teknik,Siti Aminah,Gedung D,0.16,Selesai
+ARP-INF-20260134,Infokus,Unit Sarpras,Dewi Lestari,Gedung C,3.88,Dalam Pengiriman
+ARP-HDM-20260135,Kabel HDMI,Biro Umum,Laila Rahma,Gedung L,0.56,Selesai
+ARP-HDM-20260136,Kabel HDMI,Unit Sarpras,Rizky Pratama,Gedung L,0.37,Dibatalkan
+ARP-INF-20260137,Infokus,Fakultas Teknik,Dewi Lestari,Gedung E,4.47,Dalam Pengiriman
+ARP-CTV-20260138,CCTV,Gudang Pusat,Dewi Lestari,Gedung K,2.02,Selesai
+ARP-RTR-20260139,Router,Gudang Pusat,Ahmad Fauzi,Gedung C,1.29,Selesai
+ARP-VLI-20260140,Bola Voli,Gudang Pusat,Laila Rahma,Gedung L,0.39,Dibatalkan
+ARP-ARD-20260141,Modul Arduino,UPT Jaringan,Laila Rahma,Gedung H,0.13,Diproses
+ARP-CTV-20260142,CCTV,Fakultas Teknik,Nadia Putri,Gedung J,2.38,Diproses
+ARP-SWT-20260143,Switch,Fakultas Teknik,Ahmad Fauzi,Gedung K,2.48,Diproses
+ARP-RTR-20260144,Router,Biro Umum,Laila Rahma,Gedung E,0.68,Dibatalkan
+ARP-VLI-20260145,Bola Voli,Gudang Pusat,Laila Rahma,Gedung F,0.42,Selesai
+ARP-INF-20260146,Infokus,Unit Sarpras,Nadia Putri,Gedung G,4.23,Selesai
+ARP-CTV-20260147,CCTV,UPT Jaringan,Ahmad Fauzi,Gedung H,1.81,Selesai
+ARP-LAN-20260148,Kabel LAN,Gudang Pusat,Hendra Wijaya,Gedung I,2.15,Diproses
+ARP-QRN-20260149,Al-Qur'an,Biro Umum,Hendra Wijaya,Gedung A,0.55,Selesai
+ARP-FLS-20260150,Flashdisk,Biro Umum,Laila Rahma,Gedung A,0.12,Dalam Pengiriman
+ARP-ARD-20260151,Modul Arduino,Biro Umum,Laila Rahma,Gedung B,0.11,Dalam Pengiriman
+ARP-RTR-20260152,Router,Laboratorium Komputer,Ahmad Fauzi,Gedung I,0.91,Dalam Pengiriman
+ARP-INF-20260153,Infokus,Biro Umum,Siti Aminah,Gedung K,4.58,Dibatalkan
+ARP-ARD-20260154,Modul Arduino,UPT Jaringan,Rizky Pratama,Gedung G,0.43,Dibatalkan
+ARP-SWT-20260155,Switch,Biro Umum,Budi Santoso,Gedung G,1.34,Dalam Pengiriman
+ARP-INF-20260156,Infokus,Laboratorium Komputer,Hendra Wijaya,Gedung F,4.84,Selesai
+ARP-HDM-20260157,Kabel HDMI,Laboratorium Komputer,Rizky Pratama,Gedung J,0.55,Dibatalkan
+ARP-RTR-20260158,Router,Biro Umum,Laila Rahma,Gedung F,0.83,Dibatalkan
+ARP-VLI-20260159,Bola Voli,Laboratorium Komputer,Dewi Lestari,Gedung L,0.37,Dibatalkan
+ARP-SWT-20260160,Switch,Biro Umum,Ahmad Fauzi,Gedung F,2.34,Dibatalkan
+ARP-CTV-20260161,CCTV,Fakultas Teknik,Budi Santoso,Gedung H,4.88,Dalam Pengiriman
+ARP-QRN-20260162,Al-Qur'an,UPT Jaringan,Nadia Putri,Gedung B,1.1,Dibatalkan
+ARP-INF-20260163,Infokus,UPT Jaringan,Laila Rahma,Gedung A,4.31,Dibatalkan
+ARP-RTR-20260164,Router,Gudang Pusat,Laila Rahma,Gedung E,0.84,Dibatalkan
+ARP-INF-20260165,Infokus,Laboratorium Komputer,Hendra Wijaya,Gedung F,4.07,Dibatalkan
+ARP-QRN-20260166,Al-Qur'an,Gudang Pusat,Siti Aminah,Gedung D,0.9,Selesai
+ARP-SWT-20260167,Switch,Fakultas Teknik,Siti Aminah,Gedung G,2.76,Diproses
+ARP-VLI-20260168,Bola Voli,Unit Sarpras,Rizky Pratama,Gedung A,0.31,Diproses
+ARP-ARD-20260169,Modul Arduino,Laboratorium Komputer,Nadia Putri,Gedung G,0.16,Dibatalkan
+ARP-FLS-20260170,Flashdisk,Fakultas Teknik,Budi Santoso,Gedung C,0.12,Dibatalkan
+ARP-FLS-20260171,Flashdisk,Fakultas Teknik,Dewi Lestari,Gedung H,0.19,Dalam Pengiriman
+ARP-SWT-20260172,Switch,Biro Umum,Rizky Pratama,Gedung H,1.46,Diproses
+ARP-VLI-20260173,Bola Voli,Laboratorium Komputer,Budi Santoso,Gedung B,0.43,Selesai
+ARP-FLS-20260174,Flashdisk,Laboratorium Komputer,Hendra Wijaya,Gedung L,0.13,Selesai
+ARP-SWT-20260175,Switch,Biro Umum,Laila Rahma,Gedung B,1.43,Selesai
+ARP-FLS-20260176,Flashdisk,Laboratorium Komputer,Rizky Pratama,Gedung A,0.2,Dibatalkan
+ARP-ARD-20260177,Modul Arduino,Gudang Pusat,Ahmad Fauzi,Gedung J,0.4,Selesai
+ARP-SWT-20260178,Switch,UPT Jaringan,Nadia Putri,Gedung D,2.15,Selesai
+ARP-RTR-20260179,Router,Fakultas Teknik,Siti Aminah,Gedung K,1.15,Selesai
+ARP-VLI-20260180,Bola Voli,Gudang Pusat,Nadia Putri,Gedung L,0.34,Selesai
+ARP-LAN-20260181,Kabel LAN,Fakultas Teknik,Hendra Wijaya,Gedung C,0.9,Selesai
+ARP-QRN-20260182,Al-Qur'an,UPT Jaringan,Rizky Pratama,Gedung C,0.61,Dibatalkan
+ARP-ARD-20260183,Modul Arduino,Fakultas Teknik,Nadia Putri,Gedung B,0.29,Diproses
+ARP-RTR-20260184,Router,Unit Sarpras,Hendra Wijaya,Gedung I,0.87,Dibatalkan
+ARP-HDM-20260185,Kabel HDMI,Laboratorium Komputer,Siti Aminah,Gedung H,0.42,Selesai
+ARP-FLS-20260186,Flashdisk,Biro Umum,Nadia Putri,Gedung B,0.17,Dibatalkan
+ARP-HDM-20260187,Kabel HDMI,UPT Jaringan,Nadia Putri,Gedung J,0.33,Diproses
+ARP-VLI-20260188,Bola Voli,Fakultas Teknik,Rizky Pratama,Gedung K,0.42,Dalam Pengiriman
+ARP-HDM-20260189,Kabel HDMI,Gudang Pusat,Rizky Pratama,Gedung H,0.27,Dalam Pengiriman
+ARP-QRN-20260190,Al-Qur'an,Unit Sarpras,Hendra Wijaya,Gedung H,0.7,Dibatalkan
+ARP-FLS-20260191,Flashdisk,Fakultas Teknik,Budi Santoso,Gedung G,0.17,Dibatalkan
+ARP-FLS-20260192,Flashdisk,Biro Umum,Rizky Pratama,Gedung A,0.17,Dalam Pengiriman
+ARP-VLI-20260193,Bola Voli,Biro Umum,Dewi Lestari,Gedung F,0.33,Selesai
+ARP-QRN-20260194,Al-Qur'an,Fakultas Teknik,Nadia Putri,Gedung A,0.72,Dalam Pengiriman
+ARP-INF-20260195,Infokus,Biro Umum,Siti Aminah,Gedung K,3.03,Diproses
+ARP-HDM-20260196,Kabel HDMI,Laboratorium Komputer,Dewi Lestari,Gedung C,0.67,Dalam Pengiriman
+ARP-INF-20260197,Infokus,UPT Jaringan,Dewi Lestari,Gedung J,3.04,Dalam Pengiriman
+ARP-LAN-20260198,Kabel LAN,Unit Sarpras,Ahmad Fauzi,Gedung E,2.22,Dalam Pengiriman
+ARP-RTR-20260199,Router,UPT Jaringan,Rizky Pratama,Gedung C,0.61,Diproses
+ARP-RTR-20260200,Router,Gudang Pusat,Nadia Putri,Gedung D,1.09,Diproses
+ARP-RTR-20260201,Router,Laboratorium Komputer,Ahmad Fauzi,Gedung C,1.24,Diproses
+ARP-INF-20260202,Infokus,Biro Umum,Laila Rahma,Gedung F,3.78,Diproses
+ARP-VLI-20260203,Bola Voli,UPT Jaringan,Dewi Lestari,Gedung J,0.31,Selesai
+ARP-VLI-20260204,Bola Voli,Fakultas Teknik,Ahmad Fauzi,Gedung A,0.6,Dibatalkan
+ARP-CTV-20260205,CCTV,Fakultas Teknik,Siti Aminah,Gedung H,3.99,Dibatalkan
+ARP-INF-20260206,Infokus,Gudang Pusat,Nadia Putri,Gedung J,2.87,Dalam Pengiriman
+ARP-ARD-20260207,Modul Arduino,UPT Jaringan,Nadia Putri,Gedung G,0.5,Selesai
+ARP-VLI-20260208,Bola Voli,UPT Jaringan,Hendra Wijaya,Gedung B,0.54,Diproses
+ARP-QRN-20260209,Al-Qur'an,Fakultas Teknik,Dewi Lestari,Gedung G,0.76,Dalam Pengiriman
+ARP-CTV-20260210,CCTV,Laboratorium Komputer,Laila Rahma,Gedung G,2.96,Diproses
+ARP-LAN-20260211,Kabel LAN,Biro Umum,Nadia Putri,Gedung K,1.01,Dalam Pengiriman
+ARP-VLI-20260212,Bola Voli,Gudang Pusat,Siti Aminah,Gedung B,0.33,Diproses
+ARP-LAN-20260213,Kabel LAN,Unit Sarpras,Ahmad Fauzi,Gedung J,2.41,Selesai
+ARP-INF-20260214,Infokus,Biro Umum,Nadia Putri,Gedung K,4.85,Dibatalkan
+ARP-HDM-20260215,Kabel HDMI,Laboratorium Komputer,Rizky Pratama,Gedung F,0.26,Dalam Pengiriman
+ARP-RTR-20260216,Router,Fakultas Teknik,Laila Rahma,Gedung D,1.35,Selesai
+ARP-QRN-20260217,Al-Qur'an,Laboratorium Komputer,Siti Aminah,Gedung E,0.86,Dibatalkan
+ARP-QRN-20260218,Al-Qur'an,UPT Jaringan,Ahmad Fauzi,Gedung J,1.14,Selesai
+ARP-HDM-20260219,Kabel HDMI,Unit Sarpras,Rizky Pratama,Gedung L,0.66,Selesai
+ARP-LAN-20260220,Kabel LAN,Gudang Pusat,Budi Santoso,Gedung C,1.63,Dibatalkan
+ARP-INF-20260221,Infokus,Unit Sarpras,Ahmad Fauzi,Gedung B,4.37,Dalam Pengiriman
+ARP-CTV-20260222,CCTV,Biro Umum,Laila Rahma,Gedung F,2.05,Selesai
+ARP-LAN-20260223,Kabel LAN,UPT Jaringan,Siti Aminah,Gedung A,0.81,Diproses
+ARP-INF-20260224,Infokus,Laboratorium Komputer,Laila Rahma,Gedung K,3.56,Dibatalkan
+ARP-CTV-20260225,CCTV,Laboratorium Komputer,Dewi Lestari,Gedung I,1.9,Dibatalkan
+ARP-INF-20260226,Infokus,Laboratorium Komputer,Laila Rahma,Gedung I,4.17,Diproses
+ARP-SWT-20260227,Switch,Biro Umum,Ahmad Fauzi,Gedung A,1.37,Dalam Pengiriman
+ARP-RTR-20260228,Router,Laboratorium Komputer,Rizky Pratama,Gedung F,0.62,Dibatalkan
+ARP-CTV-20260229,CCTV,Unit Sarpras,Budi Santoso,Gedung G,3.36,Dalam Pengiriman
+ARP-QRN-20260230,Al-Qur'an,UPT Jaringan,Nadia Putri,Gedung B,0.72,Diproses
+ARP-CTV-20260231,CCTV,Gudang Pusat,Laila Rahma,Gedung B,4.52,Dibatalkan
+ARP-FLS-20260232,Flashdisk,Biro Umum,Hendra Wijaya,Gedung E,0.11,Diproses
+ARP-LAN-20260233,Kabel LAN,Unit Sarpras,Laila Rahma,Gedung L,2.34,Diproses
+ARP-CTV-20260234,CCTV,Gudang Pusat,Dewi Lestari,Gedung G,3.56,Diproses
+ARP-CTV-20260235,CCTV,Laboratorium Komputer,Nadia Putri,Gedung D,2.67,Dalam Pengiriman
+ARP-INF-20260236,Infokus,UPT Jaringan,Siti Aminah,Gedung I,3.77,Selesai
+ARP-LAN-20260237,Kabel LAN,Fakultas Teknik,Budi Santoso,Gedung D,0.71,Selesai
+ARP-SWT-20260238,Switch,Unit Sarpras,Budi Santoso,Gedung K,1.14,Dibatalkan
+ARP-VLI-20260239,Bola Voli,UPT Jaringan,Laila Rahma,Gedung K,0.58,Selesai
+ARP-LAN-20260240,Kabel LAN,Unit Sarpras,Laila Rahma,Gedung B,1.44,Selesai
+ARP-ARD-20260241,Modul Arduino,UPT Jaringan,Ahmad Fauzi,Gedung F,0.3,Selesai
+ARP-VLI-20260242,Bola Voli,Biro Umum,Ahmad Fauzi,Gedung A,0.41,Selesai
+ARP-INF-20260243,Infokus,Fakultas Teknik,Siti Aminah,Gedung J,3.99,Dibatalkan
+ARP-VLI-20260244,Bola Voli,UPT Jaringan,Ahmad Fauzi,Gedung H,0.57,Dalam Pengiriman
+ARP-LAN-20260245,Kabel LAN,UPT Jaringan,Laila Rahma,Gedung I,0.8,Diproses
+ARP-VLI-20260246,Bola Voli,Gudang Pusat,Nadia Putri,Gedung L,0.33,Dalam Pengiriman
+ARP-HDM-20260247,Kabel HDMI,Unit Sarpras,Laila Rahma,Gedung H,0.51,Dalam Pengiriman
+ARP-LAN-20260248,Kabel LAN,Laboratorium Komputer,Rizky Pratama,Gedung G,1.32,Selesai
+ARP-FLS-20260249,Flashdisk,Gudang Pusat,Nadia Putri,Gedung B,0.13,Dibatalkan
+ARP-ARD-20260250,Modul Arduino,Laboratorium Komputer,Budi Santoso,Gedung F,0.13,Dalam Pengiriman
+ARP-LAN-20260251,Kabel LAN,Laboratorium Komputer,Hendra Wijaya,Gedung C,1.69,Diproses
+ARP-ARD-20260252,Modul Arduino,UPT Jaringan,Hendra Wijaya,Gedung K,0.42,Dalam Pengiriman
+ARP-QRN-20260253,Al-Qur'an,Gudang Pusat,Hendra Wijaya,Gedung I,0.69,Selesai
+ARP-ARD-20260254,Modul Arduino,Unit Sarpras,Dewi Lestari,Gedung F,0.48,Dibatalkan
+ARP-SWT-20260255,Switch,Unit Sarpras,Budi Santoso,Gedung C,1.14,Diproses
+ARP-QRN-20260256,Al-Qur'an,UPT Jaringan,Ahmad Fauzi,Gedung K,0.67,Dalam Pengiriman
+ARP-FLS-20260257,Flashdisk,Biro Umum,Budi Santoso,Gedung C,0.12,Dalam Pengiriman
+ARP-VLI-20260258,Bola Voli,Gudang Pusat,Hendra Wijaya,Gedung F,0.5,Dalam Pengiriman
+ARP-VLI-20260259,Bola Voli,UPT Jaringan,Rizky Pratama,Gedung L,0.54,Dalam Pengiriman
+ARP-QRN-20260260,Al-Qur'an,Unit Sarpras,Rizky Pratama,Gedung H,1.12,Dalam Pengiriman
+ARP-LAN-20260261,Kabel LAN,Fakultas Teknik,Laila Rahma,Gedung H,2.04,Dibatalkan
+ARP-QRN-20260262,Al-Qur'an,UPT Jaringan,Hendra Wijaya,Gedung C,1.05,Dalam Pengiriman
+ARP-ARD-20260263,Modul Arduino,Gudang Pusat,Laila Rahma,Gedung F,0.32,Diproses
+ARP-QRN-20260264,Al-Qur'an,Gudang Pusat,Rizky Pratama,Gedung B,1.01,Selesai
+ARP-VLI-20260265,Bola Voli,UPT Jaringan,Budi Santoso,Gedung G,0.33,Dalam Pengiriman
+ARP-VLI-20260266,Bola Voli,Laboratorium Komputer,Ahmad Fauzi,Gedung G,0.32,Selesai
+ARP-SWT-20260267,Switch,Biro Umum,Siti Aminah,Gedung F,1.4,Selesai
+ARP-INF-20260268,Infokus,Fakultas Teknik,Nadia Putri,Gedung C,2.84,Selesai
+ARP-VLI-20260269,Bola Voli,Fakultas Teknik,Budi Santoso,Gedung L,0.44,Diproses
+ARP-INF-20260270,Infokus,Gudang Pusat,Rizky Pratama,Gedung D,4.59,Dibatalkan
+ARP-INF-20260271,Infokus,Laboratorium Komputer,Dewi Lestari,Gedung E,2.8,Dalam Pengiriman
+ARP-CTV-20260272,CCTV,Fakultas Teknik,Laila Rahma,Gedung B,1.89,Dibatalkan
+ARP-FLS-20260273,Flashdisk,UPT Jaringan,Ahmad Fauzi,Gedung K,0.15,Dalam Pengiriman
+ARP-RTR-20260274,Router,Laboratorium Komputer,Hendra Wijaya,Gedung A,1.11,Dalam Pengiriman
+ARP-FLS-20260275,Flashdisk,Biro Umum,Budi Santoso,Gedung K,0.17,Selesai
+ARP-INF-20260276,Infokus,UPT Jaringan,Ahmad Fauzi,Gedung G,4.68,Diproses
+ARP-CTV-20260277,CCTV,Laboratorium Komputer,Rizky Pratama,Gedung L,1.56,Diproses
+ARP-LAN-20260278,Kabel LAN,Unit Sarpras,Siti Aminah,Gedung J,1.97,Selesai
+ARP-RTR-20260279,Router,Gudang Pusat,Nadia Putri,Gedung I,0.84,Dalam Pengiriman
+ARP-VLI-20260280,Bola Voli,Fakultas Teknik,Laila Rahma,Gedung K,0.35,Dalam Pengiriman
+ARP-INF-20260281,Infokus,Fakultas Teknik,Laila Rahma,Gedung A,3.23,Diproses
+ARP-SWT-20260282,Switch,Gudang Pusat,Nadia Putri,Gedung E,1.93,Dibatalkan
+ARP-ARD-20260283,Modul Arduino,Gudang Pusat,Dewi Lestari,Gedung E,0.24,Diproses
+ARP-LAN-20260284,Kabel LAN,Laboratorium Komputer,Siti Aminah,Gedung F,1.37,Dibatalkan
+ARP-VLI-20260285,Bola Voli,Biro Umum,Nadia Putri,Gedung C,0.45,Dibatalkan
+ARP-LAN-20260286,Kabel LAN,UPT Jaringan,Rizky Pratama,Gedung B,1.95,Diproses
+ARP-CTV-20260287,CCTV,UPT Jaringan,Budi Santoso,Gedung I,2.53,Diproses
+ARP-INF-20260288,Infokus,Laboratorium Komputer,Rizky Pratama,Gedung E,3.61,Dibatalkan
+ARP-RTR-20260289,Router,Fakultas Teknik,Laila Rahma,Gedung F,0.95,Selesai
+ARP-FLS-20260290,Flashdisk,Biro Umum,Rizky Pratama,Gedung K,0.2,Diproses
+ARP-INF-20260291,Infokus,Fakultas Teknik,Hendra Wijaya,Gedung F,3.78,Dalam Pengiriman
+ARP-HDM-20260292,Kabel HDMI,Unit Sarpras,Laila Rahma,Gedung A,0.28,Dalam Pengiriman
+ARP-LAN-20260293,Kabel LAN,Laboratorium Komputer,Hendra Wijaya,Gedung J,0.56,Dalam Pengiriman
+ARP-VLI-20260294,Bola Voli,Laboratorium Komputer,Nadia Putri,Gedung H,0.53,Dalam Pengiriman
+ARP-QRN-20260295,Al-Qur'an,Laboratorium Komputer,Hendra Wijaya,Gedung F,0.92,Dalam Pengiriman
+ARP-INF-20260296,Infokus,Gudang Pusat,Budi Santoso,Gedung H,3.79,Diproses
+ARP-ARD-20260297,Modul Arduino,Laboratorium Komputer,Laila Rahma,Gedung D,0.5,Selesai
+ARP-VLI-20260298,Bola Voli,Unit Sarpras,Siti Aminah,Gedung C,0.56,Dibatalkan
+ARP-RTR-20260299,Router,Fakultas Teknik,Laila Rahma,Gedung B,1.31,Selesai
+ARP-LAN-20260300,Kabel LAN,Fakultas Teknik,Siti Aminah,Gedung I,1.58,Selesai
+ARP-RTR-20260301,Router,Fakultas Teknik,Budi Santoso,Gedung F,1.01,Diproses
+ARP-SWT-20260302,Switch,Unit Sarpras,Dewi Lestari,Gedung H,1.05,Selesai
+ARP-VLI-20260303,Bola Voli,UPT Jaringan,Budi Santoso,Gedung J,0.57,Diproses
+ARP-ARD-20260304,Modul Arduino,Biro Umum,Laila Rahma,Gedung I,0.26,Dibatalkan
+ARP-FLS-20260305,Flashdisk,Gudang Pusat,Budi Santoso,Gedung F,0.16,Dibatalkan
+ARP-VLI-20260306,Bola Voli,Fakultas Teknik,Nadia Putri,Gedung C,0.56,Dalam Pengiriman
+ARP-RTR-20260307,Router,Biro Umum,Ahmad Fauzi,Gedung B,1.02,Selesai
+ARP-RTR-20260308,Router,Unit Sarpras,Nadia Putri,Gedung L,0.73,Selesai
+ARP-INF-20260309,Infokus,Laboratorium Komputer,Dewi Lestari,Gedung K,4.89,Selesai
+ARP-RTR-20260310,Router,Fakultas Teknik,Rizky Pratama,Gedung J,1.03,Dalam Pengiriman
+ARP-FLS-20260311,Flashdisk,UPT Jaringan,Budi Santoso,Gedung C,0.17,Selesai
+ARP-FLS-20260312,Flashdisk,Gudang Pusat,Ahmad Fauzi,Gedung B,0.1,Selesai
+ARP-SWT-20260313,Switch,UPT Jaringan,Hendra Wijaya,Gedung J,2.15,Dibatalkan
+ARP-QRN-20260314,Al-Qur'an,Laboratorium Komputer,Rizky Pratama,Gedung H,0.6,Dibatalkan
+ARP-ARD-20260315,Modul Arduino,Biro Umum,Siti Aminah,Gedung L,0.12,Dibatalkan
+ARP-CTV-20260316,CCTV,Biro Umum,Laila Rahma,Gedung D,2.69,Dalam Pengiriman
+ARP-LAN-20260317,Kabel LAN,Fakultas Teknik,Nadia Putri,Gedung L,2.48,Selesai
+ARP-CTV-20260318,CCTV,Unit Sarpras,Nadia Putri,Gedung I,3.47,Selesai
+ARP-SWT-20260319,Switch,Biro Umum,Siti Aminah,Gedung E,1.81,Dalam Pengiriman
+ARP-INF-20260320,Infokus,Gudang Pusat,Rizky Pratama,Gedung G,4.66,Dibatalkan
+ARP-SWT-20260321,Switch,Unit Sarpras,Nadia Putri,Gedung J,2.3,Dalam Pengiriman
+ARP-RTR-20260322,Router,Biro Umum,Laila Rahma,Gedung H,1.38,Dibatalkan
+ARP-HDM-20260323,Kabel HDMI,Gudang Pusat,Hendra Wijaya,Gedung I,0.47,Dalam Pengiriman
+ARP-SWT-20260324,Switch,UPT Jaringan,Nadia Putri,Gedung A,1.09,Dibatalkan
+ARP-FLS-20260325,Flashdisk,Fakultas Teknik,Laila Rahma,Gedung E,0.15,Diproses
+ARP-CTV-20260326,CCTV,Unit Sarpras,Rizky Pratama,Gedung L,2.78,Dibatalkan
+ARP-LAN-20260327,Kabel LAN,Gudang Pusat,Hendra Wijaya,Gedung A,1.64,Dalam Pengiriman
+ARP-LAN-20260328,Kabel LAN,UPT Jaringan,Rizky Pratama,Gedung B,1.27,Dibatalkan
+ARP-QRN-20260329,Al-Qur'an,Laboratorium Komputer,Siti Aminah,Gedung C,1.18,Dibatalkan
+ARP-LAN-20260330,Kabel LAN,Laboratorium Komputer,Nadia Putri,Gedung C,0.9,Dibatalkan
+ARP-QRN-20260331,Al-Qur'an,Gudang Pusat,Ahmad Fauzi,Gedung A,0.51,Selesai
+ARP-VLI-20260332,Bola Voli,UPT Jaringan,Laila Rahma,Gedung C,0.48,Dalam Pengiriman
+ARP-LAN-20260333,Kabel LAN,UPT Jaringan,Nadia Putri,Gedung C,1.29,Selesai
+ARP-FLS-20260334,Flashdisk,Laboratorium Komputer,Laila Rahma,Gedung L,0.16,Dibatalkan
+ARP-HDM-20260335,Kabel HDMI,Laboratorium Komputer,Nadia Putri,Gedung K,0.27,Dibatalkan
+ARP-FLS-20260336,Flashdisk,Laboratorium Komputer,Ahmad Fauzi,Gedung J,0.15,Dalam Pengiriman
+ARP-HDM-20260337,Kabel HDMI,UPT Jaringan,Laila Rahma,Gedung C,0.51,Dibatalkan
+ARP-RTR-20260338,Router,Fakultas Teknik,Dewi Lestari,Gedung A,1.07,Diproses
+ARP-SWT-20260339,Switch,Gudang Pusat,Laila Rahma,Gedung F,1.75,Dibatalkan
+ARP-SWT-20260340,Switch,Biro Umum,Laila Rahma,Gedung L,2.31,Dalam Pengiriman
+ARP-QRN-20260341,Al-Qur'an,Unit Sarpras,Nadia Putri,Gedung K,0.78,Dibatalkan
+ARP-LAN-20260342,Kabel LAN,Unit Sarpras,Laila Rahma,Gedung I,1.18,Selesai
+ARP-ARD-20260343,Modul Arduino,UPT Jaringan,Laila Rahma,Gedung D,0.48,Selesai
+ARP-QRN-20260344,Al-Qur'an,Laboratorium Komputer,Dewi Lestari,Gedung E,1.02,Dalam Pengiriman
+ARP-VLI-20260345,Bola Voli,Laboratorium Komputer,Laila Rahma,Gedung F,0.47,Selesai
+ARP-ARD-20260346,Modul Arduino,Gudang Pusat,Hendra Wijaya,Gedung G,0.43,Dalam Pengiriman
+ARP-ARD-20260347,Modul Arduino,Gudang Pusat,Rizky Pratama,Gedung L,0.13,Dibatalkan
+ARP-ARD-20260348,Modul Arduino,Fakultas Teknik,Laila Rahma,Gedung D,0.18,Selesai
+ARP-QRN-20260349,Al-Qur'an,Fakultas Teknik,Rizky Pratama,Gedung C,0.49,Dalam Pengiriman
+ARP-SWT-20260350,Switch,Gudang Pusat,Dewi Lestari,Gedung K,1.42,Diproses
+ARP-CTV-20260351,CCTV,Laboratorium Komputer,Laila Rahma,Gedung B,3.88,Dalam Pengiriman
+ARP-HDM-20260352,Kabel HDMI,UPT Jaringan,Budi Santoso,Gedung G,0.59,Dibatalkan
+ARP-VLI-20260353,Bola Voli,Fakultas Teknik,Dewi Lestari,Gedung E,0.4,Diproses
+ARP-INF-20260354,Infokus,Fakultas Teknik,Dewi Lestari,Gedung I,4.35,Diproses
+ARP-RTR-20260355,Router,Biro Umum,Budi Santoso,Gedung A,1.5,Dibatalkan
+ARP-VLI-20260356,Bola Voli,Unit Sarpras,Rizky Pratama,Gedung A,0.3,Diproses
+ARP-LAN-20260357,Kabel LAN,Laboratorium Komputer,Laila Rahma,Gedung K,1.59,Dibatalkan
+ARP-RTR-20260358,Router,UPT Jaringan,Laila Rahma,Gedung E,0.69,Diproses
+ARP-LAN-20260359,Kabel LAN,Unit Sarpras,Laila Rahma,Gedung K,1.01,Dalam Pengiriman
+ARP-HDM-20260360,Kabel HDMI,Fakultas Teknik,Nadia Putri,Gedung E,0.54,Dalam Pengiriman
+ARP-RTR-20260361,Router,UPT Jaringan,Hendra Wijaya,Gedung G,1.02,Diproses
+ARP-CTV-20260362,CCTV,Fakultas Teknik,Siti Aminah,Gedung C,4.94,Dibatalkan
+ARP-LAN-20260363,Kabel LAN,Unit Sarpras,Ahmad Fauzi,Gedung E,1.27,Dibatalkan
+ARP-ARD-20260364,Modul Arduino,Laboratorium Komputer,Rizky Pratama,Gedung J,0.39,Diproses
+ARP-ARD-20260365,Modul Arduino,Fakultas Teknik,Nadia Putri,Gedung L,0.19,Diproses
+ARP-VLI-20260366,Bola Voli,Laboratorium Komputer,Budi Santoso,Gedung G,0.51,Selesai
+ARP-INF-20260367,Infokus,Fakultas Teknik,Rizky Pratama,Gedung F,4.04,Dalam Pengiriman
+ARP-RTR-20260368,Router,Biro Umum,Budi Santoso,Gedung H,1.25,Selesai
+ARP-CTV-20260369,CCTV,Fakultas Teknik,Laila Rahma,Gedung I,4.31,Dalam Pengiriman
+ARP-SWT-20260370,Switch,Fakultas Teknik,Siti Aminah,Gedung I,1.8,Selesai
+ARP-INF-20260371,Infokus,UPT Jaringan,Siti Aminah,Gedung A,4.57,Dalam Pengiriman
+ARP-FLS-20260372,Flashdisk,UPT Jaringan,Budi Santoso,Gedung C,0.13,Dibatalkan
+ARP-INF-20260373,Infokus,Fakultas Teknik,Dewi Lestari,Gedung L,3.96,Diproses
+ARP-QRN-20260374,Al-Qur'an,Biro Umum,Ahmad Fauzi,Gedung H,0.51,Dibatalkan
+ARP-VLI-20260375,Bola Voli,UPT Jaringan,Ahmad Fauzi,Gedung I,0.44,Selesai
+ARP-HDM-20260376,Kabel HDMI,Biro Umum,Rizky Pratama,Gedung A,0.65,Diproses
+ARP-HDM-20260377,Kabel HDMI,Biro Umum,Nadia Putri,Gedung L,0.24,Diproses
+ARP-INF-20260378,Infokus,Biro Umum,Ahmad Fauzi,Gedung E,3.52,Dalam Pengiriman
+ARP-CTV-20260379,CCTV,Laboratorium Komputer,Hendra Wijaya,Gedung H,4.54,Dibatalkan
+ARP-CTV-20260380,CCTV,Gudang Pusat,Budi Santoso,Gedung K,4.51,Diproses
+ARP-RTR-20260381,Router,UPT Jaringan,Hendra Wijaya,Gedung I,0.63,Dalam Pengiriman
+ARP-HDM-20260382,Kabel HDMI,Gudang Pusat,Rizky Pratama,Gedung H,0.6,Dibatalkan
+ARP-QRN-20260383,Al-Qur'an,Biro Umum,Dewi Lestari,Gedung D,0.77,Dalam Pengiriman
+ARP-ARD-20260384,Modul Arduino,Unit Sarpras,Siti Aminah,Gedung A,0.42,Dibatalkan
+ARP-FLS-20260385,Flashdisk,Gudang Pusat,Dewi Lestari,Gedung D,0.11,Diproses
+ARP-VLI-20260386,Bola Voli,UPT Jaringan,Ahmad Fauzi,Gedung D,0.52,Dibatalkan
+ARP-VLI-20260387,Bola Voli,Unit Sarpras,Dewi Lestari,Gedung A,0.34,Selesai
+ARP-SWT-20260388,Switch,Fakultas Teknik,Nadia Putri,Gedung J,2.08,Selesai
+ARP-SWT-20260389,Switch,Laboratorium Komputer,Budi Santoso,Gedung K,1.94,Dibatalkan
+ARP-ARD-20260390,Modul Arduino,Laboratorium Komputer,Ahmad Fauzi,Gedung I,0.48,Dalam Pengiriman
+ARP-CTV-20260391,CCTV,UPT Jaringan,Laila Rahma,Gedung A,4.9,Dibatalkan
+ARP-QRN-20260392,Al-Qur'an,Laboratorium Komputer,Hendra Wijaya,Gedung G,0.52,Dibatalkan
+ARP-RTR-20260393,Router,UPT Jaringan,Laila Rahma,Gedung D,1.35,Selesai
+ARP-RTR-20260394,Router,Biro Umum,Ahmad Fauzi,Gedung I,0.91,Dibatalkan
+ARP-QRN-20260395,Al-Qur'an,UPT Jaringan,Budi Santoso,Gedung G,0.59,Dalam Pengiriman
+ARP-LAN-20260396,Kabel LAN,Fakultas Teknik,Siti Aminah,Gedung H,2.19,Diproses
+ARP-QRN-20260397,Al-Qur'an,Fakultas Teknik,Dewi Lestari,Gedung A,0.61,Diproses
+ARP-INF-20260398,Infokus,Unit Sarpras,Dewi Lestari,Gedung H,3.02,Selesai
+ARP-ARD-20260399,Modul Arduino,Gudang Pusat,Dewi Lestari,Gedung D,0.48,Diproses
+ARP-VLI-20260400,Bola Voli,Unit Sarpras,Dewi Lestari,Gedung G,0.57,Selesai
+ARP-ARD-20260401,Modul Arduino,Biro Umum,Laila Rahma,Gedung I,0.36,Selesai
+ARP-ARD-20260402,Modul Arduino,Laboratorium Komputer,Laila Rahma,Gedung H,0.14,Dibatalkan
+ARP-LAN-20260403,Kabel LAN,Unit Sarpras,Nadia Putri,Gedung F,1.33,Dalam Pengiriman
+ARP-RTR-20260404,Router,Gudang Pusat,Rizky Pratama,Gedung I,1.43,Dibatalkan
+ARP-ARD-20260405,Modul Arduino,Unit Sarpras,Dewi Lestari,Gedung F,0.19,Dalam Pengiriman
+ARP-VLI-20260406,Bola Voli,UPT Jaringan,Nadia Putri,Gedung E,0.53,Dibatalkan
+ARP-VLI-20260407,Bola Voli,Biro Umum,Budi Santoso,Gedung L,0.54,Dalam Pengiriman
+ARP-RTR-20260408,Router,Fakultas Teknik,Laila Rahma,Gedung C,1.42,Diproses
+ARP-QRN-20260409,Al-Qur'an,Gudang Pusat,Siti Aminah,Gedung K,0.44,Diproses
+ARP-CTV-20260410,CCTV,Unit Sarpras,Dewi Lestari,Gedung B,3.98,Diproses
+ARP-SWT-20260411,Switch,UPT Jaringan,Laila Rahma,Gedung F,1.11,Dibatalkan
+ARP-VLI-20260412,Bola Voli,Gudang Pusat,Ahmad Fauzi,Gedung I,0.47,Diproses
+ARP-HDM-20260413,Kabel HDMI,UPT Jaringan,Rizky Pratama,Gedung I,0.79,Diproses
+ARP-QRN-20260414,Al-Qur'an,Fakultas Teknik,Hendra Wijaya,Gedung C,0.49,Diproses
+ARP-QRN-20260415,Al-Qur'an,Unit Sarpras,Dewi Lestari,Gedung D,0.9,Selesai
+ARP-LAN-20260416,Kabel LAN,Laboratorium Komputer,Hendra Wijaya,Gedung B,1.25,Dibatalkan
+ARP-VLI-20260417,Bola Voli,UPT Jaringan,Dewi Lestari,Gedung L,0.37,Diproses
+ARP-HDM-20260418,Kabel HDMI,Gudang Pusat,Hendra Wijaya,Gedung G,0.43,Dibatalkan
+ARP-HDM-20260419,Kabel HDMI,Fakultas Teknik,Ahmad Fauzi,Gedung L,0.3,Dibatalkan
+ARP-CTV-20260420,CCTV,Fakultas Teknik,Nadia Putri,Gedung J,4.92,Diproses
+ARP-QRN-20260421,Al-Qur'an,Gudang Pusat,Dewi Lestari,Gedung D,1.12,Dibatalkan
+ARP-ARD-20260422,Modul Arduino,Gudang Pusat,Siti Aminah,Gedung K,0.47,Diproses
+ARP-RTR-20260423,Router,Laboratorium Komputer,Ahmad Fauzi,Gedung D,1.09,Dibatalkan
+ARP-INF-20260424,Infokus,Laboratorium Komputer,Budi Santoso,Gedung J,3.1,Dibatalkan
+ARP-QRN-20260425,Al-Qur'an,Laboratorium Komputer,Hendra Wijaya,Gedung L,0.51,Diproses
+ARP-QRN-20260426,Al-Qur'an,Fakultas Teknik,Nadia Putri,Gedung A,0.48,Dalam Pengiriman
+ARP-INF-20260427,Infokus,Laboratorium Komputer,Hendra Wijaya,Gedung F,2.57,Selesai
+ARP-VLI-20260428,Bola Voli,Biro Umum,Dewi Lestari,Gedung F,0.47,Dibatalkan
+ARP-CTV-20260429,CCTV,Unit Sarpras,Hendra Wijaya,Gedung B,4.2,Selesai
+ARP-SWT-20260430,Switch,Fakultas Teknik,Siti Aminah,Gedung B,1.48,Dibatalkan
+ARP-RTR-20260431,Router,Fakultas Teknik,Hendra Wijaya,Gedung F,0.86,Diproses
+ARP-HDM-20260432,Kabel HDMI,Laboratorium Komputer,Laila Rahma,Gedung F,0.66,Diproses
+ARP-RTR-20260433,Router,Gudang Pusat,Budi Santoso,Gedung G,0.95,Dibatalkan
+ARP-INF-20260434,Infokus,Gudang Pusat,Siti Aminah,Gedung F,3.89,Selesai
+ARP-CTV-20260435,CCTV,Gudang Pusat,Rizky Pratama,Gedung G,2.86,Diproses
+ARP-QRN-20260436,Al-Qur'an,Unit Sarpras,Budi Santoso,Gedung K,0.7,Dalam Pengiriman
+ARP-ARD-20260437,Modul Arduino,Laboratorium Komputer,Rizky Pratama,Gedung H,0.16,Dalam Pengiriman
+ARP-CTV-20260438,CCTV,Laboratorium Komputer,Hendra Wijaya,Gedung E,3.19,Diproses
+ARP-LAN-20260439,Kabel LAN,Laboratorium Komputer,Dewi Lestari,Gedung L,1.75,Dalam Pengiriman
+ARP-VLI-20260440,Bola Voli,Gudang Pusat,Budi Santoso,Gedung E,0.3,Dibatalkan
+ARP-LAN-20260441,Kabel LAN,UPT Jaringan,Hendra Wijaya,Gedung F,1.38,Dibatalkan
+ARP-FLS-20260442,Flashdisk,Unit Sarpras,Rizky Pratama,Gedung F,0.16,Dalam Pengiriman
+ARP-VLI-20260443,Bola Voli,Laboratorium Komputer,Budi Santoso,Gedung G,0.59,Selesai
+ARP-VLI-20260444,Bola Voli,UPT Jaringan,Dewi Lestari,Gedung F,0.41,Dibatalkan
+ARP-LAN-20260445,Kabel LAN,Gudang Pusat,Dewi Lestari,Gedung J,2.49,Dalam Pengiriman
+ARP-QRN-20260446,Al-Qur'an,Gudang Pusat,Laila Rahma,Gedung L,0.57,Selesai
+ARP-INF-20260447,Infokus,Biro Umum,Laila Rahma,Gedung C,4.08,Dalam Pengiriman
+ARP-ARD-20260448,Modul Arduino,Fakultas Teknik,Budi Santoso,Gedung L,0.27,Dibatalkan
+ARP-INF-20260449,Infokus,Biro Umum,Laila Rahma,Gedung J,3.5,Dibatalkan
+ARP-QRN-20260450,Al-Qur'an,Gudang Pusat,Nadia Putri,Gedung L,1.12,Diproses
+ARP-INF-20260451,Infokus,Unit Sarpras,Nadia Putri,Gedung C,4.12,Diproses
+ARP-FLS-20260452,Flashdisk,Fakultas Teknik,Hendra Wijaya,Gedung F,0.2,Dibatalkan
+ARP-INF-20260453,Infokus,Gudang Pusat,Siti Aminah,Gedung E,3.06,Dalam Pengiriman
+ARP-VLI-20260454,Bola Voli,Laboratorium Komputer,Hendra Wijaya,Gedung H,0.53,Dalam Pengiriman
+ARP-LAN-20260455,Kabel LAN,Gudang Pusat,Laila Rahma,Gedung B,1.09,Diproses
+ARP-INF-20260456,Infokus,Fakultas Teknik,Budi Santoso,Gedung F,3.28,Dibatalkan
+ARP-SWT-20260457,Switch,UPT Jaringan,Laila Rahma,Gedung F,1.86,Dibatalkan
+ARP-VLI-20260458,Bola Voli,Laboratorium Komputer,Siti Aminah,Gedung E,0.31,Diproses
+ARP-HDM-20260459,Kabel HDMI,Laboratorium Komputer,Siti Aminah,Gedung K,0.68,Dalam Pengiriman
+ARP-QRN-20260460,Al-Qur'an,Unit Sarpras,Budi Santoso,Gedung F,0.85,Dibatalkan
+ARP-SWT-20260461,Switch,Biro Umum,Budi Santoso,Gedung C,2.15,Dibatalkan
+ARP-CTV-20260462,CCTV,Gudang Pusat,Dewi Lestari,Gedung H,3.57,Dibatalkan
+ARP-HDM-20260463,Kabel HDMI,Fakultas Teknik,Dewi Lestari,Gedung D,0.37,Diproses
+ARP-FLS-20260464,Flashdisk,Gudang Pusat,Budi Santoso,Gedung F,0.13,Dibatalkan
+ARP-INF-20260465,Infokus,Laboratorium Komputer,Laila Rahma,Gedung I,4.91,Selesai
+ARP-FLS-20260466,Flashdisk,Biro Umum,Hendra Wijaya,Gedung J,0.11,Selesai
+ARP-VLI-20260467,Bola Voli,UPT Jaringan,Budi Santoso,Gedung K,0.51,Selesai
+ARP-FLS-20260468,Flashdisk,UPT Jaringan,Siti Aminah,Gedung K,0.11,Diproses
+ARP-SWT-20260469,Switch,Laboratorium Komputer,Siti Aminah,Gedung C,1.67,Dalam Pengiriman
+ARP-QRN-20260470,Al-Qur'an,Biro Umum,Hendra Wijaya,Gedung J,0.51,Dibatalkan
+ARP-CTV-20260471,CCTV,Unit Sarpras,Laila Rahma,Gedung K,3.38,Dalam Pengiriman
+ARP-QRN-20260472,Al-Qur'an,Unit Sarpras,Laila Rahma,Gedung E,0.51,Selesai
+ARP-VLI-20260473,Bola Voli,UPT Jaringan,Ahmad Fauzi,Gedung F,0.59,Dibatalkan
+ARP-RTR-20260474,Router,Unit Sarpras,Hendra Wijaya,Gedung I,1.01,Dibatalkan
+ARP-CTV-20260475,CCTV,Fakultas Teknik,Laila Rahma,Gedung G,3.99,Dibatalkan
+ARP-VLI-20260476,Bola Voli,Unit Sarpras,Siti Aminah,Gedung J,0.31,Dalam Pengiriman
+ARP-ARD-20260477,Modul Arduino,Gudang Pusat,Rizky Pratama,Gedung D,0.32,Dalam Pengiriman
+ARP-VLI-20260478,Bola Voli,UPT Jaringan,Laila Rahma,Gedung I,0.45,Diproses
+ARP-ARD-20260479,Modul Arduino,UPT Jaringan,Nadia Putri,Gedung I,0.43,Diproses
+ARP-VLI-20260480,Bola Voli,UPT Jaringan,Dewi Lestari,Gedung G,0.33,Dalam Pengiriman
+ARP-ARD-20260481,Modul Arduino,Gudang Pusat,Laila Rahma,Gedung E,0.24,Diproses
+ARP-VLI-20260482,Bola Voli,Gudang Pusat,Dewi Lestari,Gedung D,0.54,Selesai
+ARP-FLS-20260483,Flashdisk,Fakultas Teknik,Hendra Wijaya,Gedung C,0.16,Dalam Pengiriman
+ARP-SWT-20260484,Switch,Gudang Pusat,Nadia Putri,Gedung I,1.51,Dalam Pengiriman
+ARP-LAN-20260485,Kabel LAN,Fakultas Teknik,Rizky Pratama,Gedung E,1.65,Diproses
+ARP-RTR-20260486,Router,Biro Umum,Ahmad Fauzi,Gedung E,1.37,Dalam Pengiriman
+ARP-RTR-20260487,Router,Unit Sarpras,Budi Santoso,Gedung L,0.82,Dalam Pengiriman
+ARP-CTV-20260488,CCTV,Biro Umum,Budi Santoso,Gedung J,3.71,Dibatalkan
+ARP-CTV-20260489,CCTV,Biro Umum,Siti Aminah,Gedung K,4.28,Diproses
+ARP-CTV-20260490,CCTV,UPT Jaringan,Rizky Pratama,Gedung L,4.78,Selesai
+ARP-VLI-20260491,Bola Voli,Biro Umum,Nadia Putri,Gedung J,0.3,Diproses
+ARP-VLI-20260492,Bola Voli,Fakultas Teknik,Nadia Putri,Gedung B,0.54,Dibatalkan
+ARP-SWT-20260493,Switch,Biro Umum,Dewi Lestari,Gedung H,1.48,Selesai
+ARP-LAN-20260494,Kabel LAN,UPT Jaringan,Budi Santoso,Gedung J,2.2,Selesai
+ARP-HDM-20260495,Kabel HDMI,Gudang Pusat,Siti Aminah,Gedung K,0.67,Dibatalkan
+ARP-HDM-20260496,Kabel HDMI,Gudang Pusat,Budi Santoso,Gedung H,0.47,Dibatalkan
+ARP-SWT-20260497,Switch,Fakultas Teknik,Budi Santoso,Gedung K,1.54,Selesai
+ARP-INF-20260498,Infokus,Fakultas Teknik,Nadia Putri,Gedung E,2.71,Dalam Pengiriman
+ARP-HDM-20260499,Kabel HDMI,Biro Umum,Rizky Pratama,Gedung L,0.62,Dalam Pengiriman
+ARP-CTV-20260500,CCTV,Fakultas Teknik,Siti Aminah,Gedung L,1.83,Dalam Pengiriman
+ARP-VLI-20260501,Bola Voli,Gudang Pusat,Budi Santoso,Gedung J,0.37,Dibatalkan
+ARP-HDM-20260502,Kabel HDMI,Gudang Pusat,Nadia Putri,Gedung B,0.79,Dibatalkan
+ARP-RTR-20260503,Router,Biro Umum,Siti Aminah,Gedung D,0.88,Diproses
+ARP-INF-20260504,Infokus,Laboratorium Komputer,Nadia Putri,Gedung E,2.84,Dalam Pengiriman
+ARP-RTR-20260505,Router,Gudang Pusat,Ahmad Fauzi,Gedung J,1.15,Dibatalkan
+ARP-LAN-20260506,Kabel LAN,Fakultas Teknik,Dewi Lestari,Gedung K,2.0,Dibatalkan
+ARP-FLS-20260507,Flashdisk,Fakultas Teknik,Laila Rahma,Gedung D,0.11,Diproses
+ARP-RTR-20260508,Router,Gudang Pusat,Hendra Wijaya,Gedung F,1.46,Selesai
+ARP-RTR-20260509,Router,Unit Sarpras,Rizky Pratama,Gedung K,0.58,Selesai
+ARP-HDM-20260510,Kabel HDMI,Fakultas Teknik,Rizky Pratama,Gedung D,0.51,Dalam Pengiriman
+ARP-CTV-20260511,CCTV,Laboratorium Komputer,Ahmad Fauzi,Gedung D,3.23,Diproses
+ARP-SWT-20260512,Switch,Biro Umum,Siti Aminah,Gedung I,2.6,Diproses
+ARP-LAN-20260513,Kabel LAN,Laboratorium Komputer,Budi Santoso,Gedung G,2.22,Dibatalkan
+ARP-LAN-20260514,Kabel LAN,UPT Jaringan,Budi Santoso,Gedung H,2.41,Diproses
+ARP-HDM-20260515,Kabel HDMI,UPT Jaringan,Siti Aminah,Gedung A,0.36,Diproses
+ARP-HDM-20260516,Kabel HDMI,Biro Umum,Rizky Pratama,Gedung K,0.63,Dibatalkan
+ARP-CTV-20260517,CCTV,Fakultas Teknik,Hendra Wijaya,Gedung B,3.74,Dalam Pengiriman
+ARP-ARD-20260518,Modul Arduino,Gudang Pusat,Rizky Pratama,Gedung B,0.3,Dalam Pengiriman
+ARP-RTR-20260519,Router,UPT Jaringan,Nadia Putri,Gedung G,1.09,Diproses
+ARP-ARD-20260520,Modul Arduino,Fakultas Teknik,Hendra Wijaya,Gedung L,0.48,Dalam Pengiriman
+ARP-HDM-20260521,Kabel HDMI,Unit Sarpras,Siti Aminah,Gedung G,0.27,Diproses
+ARP-ARD-20260522,Modul Arduino,Fakultas Teknik,Budi Santoso,Gedung B,0.11,Dalam Pengiriman
+ARP-HDM-20260523,Kabel HDMI,Unit Sarpras,Laila Rahma,Gedung F,0.51,Selesai
+ARP-RTR-20260524,Router,Laboratorium Komputer,Budi Santoso,Gedung L,1.28,Selesai
+ARP-INF-20260525,Infokus,Gudang Pusat,Nadia Putri,Gedung G,3.18,Diproses
+ARP-ARD-20260526,Modul Arduino,Fakultas Teknik,Siti Aminah,Gedung H,0.28,Selesai
+ARP-HDM-20260527,Kabel HDMI,Biro Umum,Budi Santoso,Gedung F,0.29,Diproses
+ARP-FLS-20260528,Flashdisk,Fakultas Teknik,Siti Aminah,Gedung D,0.17,Diproses
+ARP-HDM-20260529,Kabel HDMI,Gudang Pusat,Dewi Lestari,Gedung A,0.48,Dibatalkan
+ARP-RTR-20260530,Router,Unit Sarpras,Ahmad Fauzi,Gedung I,1.3,Dibatalkan
+ARP-SWT-20260531,Switch,Laboratorium Komputer,Dewi Lestari,Gedung G,2.65,Selesai
+ARP-ARD-20260532,Modul Arduino,Gudang Pusat,Nadia Putri,Gedung B,0.3,Diproses
+ARP-RTR-20260533,Router,Unit Sarpras,Ahmad Fauzi,Gedung G,0.57,Dibatalkan
+ARP-ARD-20260534,Modul Arduino,Laboratorium Komputer,Nadia Putri,Gedung B,0.32,Diproses
+ARP-LAN-20260535,Kabel LAN,Unit Sarpras,Rizky Pratama,Gedung J,2.07,Dalam Pengiriman
+ARP-VLI-20260536,Bola Voli,Laboratorium Komputer,Laila Rahma,Gedung D,0.52,Dalam Pengiriman
+ARP-RTR-20260537,Router,Gudang Pusat,Hendra Wijaya,Gedung A,0.73,Selesai
+ARP-HDM-20260538,Kabel HDMI,Laboratorium Komputer,Ahmad Fauzi,Gedung K,0.43,Selesai
+ARP-INF-20260539,Infokus,Unit Sarpras,Dewi Lestari,Gedung G,3.73,Diproses
+ARP-RTR-20260540,Router,Fakultas Teknik,Rizky Pratama,Gedung B,0.54,Dalam Pengiriman
+ARP-QRN-20260541,Al-Qur'an,Biro Umum,Nadia Putri,Gedung H,1.18,Diproses
+ARP-FLS-20260542,Flashdisk,Gudang Pusat,Budi Santoso,Gedung K,0.18,Diproses
+ARP-FLS-20260543,Flashdisk,UPT Jaringan,Ahmad Fauzi,Gedung G,0.17,Dalam Pengiriman
+ARP-SWT-20260544,Switch,Laboratorium Komputer,Rizky Pratama,Gedung F,2.67,Dibatalkan
+ARP-LAN-20260545,Kabel LAN,Laboratorium Komputer,Laila Rahma,Gedung E,0.97,Dalam Pengiriman
+ARP-RTR-20260546,Router,UPT Jaringan,Siti Aminah,Gedung C,0.61,Dibatalkan
+ARP-VLI-20260547,Bola Voli,Laboratorium Komputer,Hendra Wijaya,Gedung B,0.46,Dalam Pengiriman
+ARP-VLI-20260548,Bola Voli,Laboratorium Komputer,Laila Rahma,Gedung E,0.56,Diproses
+ARP-RTR-20260549,Router,Fakultas Teknik,Rizky Pratama,Gedung L,1.2,Diproses
+ARP-SWT-20260550,Switch,Laboratorium Komputer,Budi Santoso,Gedung B,2.28,Selesai
+ARP-CTV-20260551,CCTV,UPT Jaringan,Ahmad Fauzi,Gedung K,2.55,Dalam Pengiriman
+ARP-HDM-20260552,Kabel HDMI,Biro Umum,Laila Rahma,Gedung I,0.65,Dalam Pengiriman
+ARP-INF-20260553,Infokus,Biro Umum,Siti Aminah,Gedung C,2.8,Diproses
+ARP-SWT-20260554,Switch,Unit Sarpras,Dewi Lestari,Gedung G,1.67,Diproses
+ARP-FLS-20260555,Flashdisk,UPT Jaringan,Rizky Pratama,Gedung B,0.1,Diproses
+ARP-SWT-20260556,Switch,Fakultas Teknik,Laila Rahma,Gedung C,1.17,Selesai
+ARP-INF-20260557,Infokus,Gudang Pusat,Laila Rahma,Gedung A,2.92,Dibatalkan
+ARP-CTV-20260558,CCTV,Biro Umum,Ahmad Fauzi,Gedung G,3.89,Dalam Pengiriman
+ARP-LAN-20260559,Kabel LAN,Unit Sarpras,Budi Santoso,Gedung E,1.06,Dalam Pengiriman
+ARP-HDM-20260560,Kabel HDMI,UPT Jaringan,Dewi Lestari,Gedung K,0.38,Dibatalkan
+ARP-QRN-20260561,Al-Qur'an,Biro Umum,Ahmad Fauzi,Gedung B,0.62,Dalam Pengiriman
+ARP-CTV-20260562,CCTV,Unit Sarpras,Dewi Lestari,Gedung K,4.98,Diproses
+ARP-CTV-20260563,CCTV,Fakultas Teknik,Nadia Putri,Gedung H,3.41,Dibatalkan
+ARP-LAN-20260564,Kabel LAN,UPT Jaringan,Nadia Putri,Gedung G,1.04,Diproses
+ARP-LAN-20260565,Kabel LAN,UPT Jaringan,Dewi Lestari,Gedung A,2.29,Selesai
+ARP-HDM-20260566,Kabel HDMI,Biro Umum,Nadia Putri,Gedung J,0.8,Dalam Pengiriman
+ARP-INF-20260567,Infokus,Unit Sarpras,Dewi Lestari,Gedung E,3.83,Diproses
+ARP-SWT-20260568,Switch,UPT Jaringan,Hendra Wijaya,Gedung F,2.68,Dalam Pengiriman
+ARP-RTR-20260569,Router,Unit Sarpras,Nadia Putri,Gedung L,1.2,Diproses
+ARP-LAN-20260570,Kabel LAN,UPT Jaringan,Budi Santoso,Gedung J,2.4,Dibatalkan
+ARP-QRN-20260571,Al-Qur'an,Laboratorium Komputer,Budi Santoso,Gedung H,0.43,Diproses
+ARP-SWT-20260572,Switch,UPT Jaringan,Dewi Lestari,Gedung A,1.95,Diproses
+ARP-LAN-20260573,Kabel LAN,UPT Jaringan,Dewi Lestari,Gedung C,1.18,Dalam Pengiriman
+ARP-LAN-20260574,Kabel LAN,Gudang Pusat,Ahmad Fauzi,Gedung C,1.67,Dalam Pengiriman
+ARP-INF-20260575,Infokus,UPT Jaringan,Nadia Putri,Gedung B,3.43,Dibatalkan
+ARP-FLS-20260576,Flashdisk,Gudang Pusat,Nadia Putri,Gedung E,0.13,Dalam Pengiriman
+ARP-CTV-20260577,CCTV,Fakultas Teknik,Laila Rahma,Gedung K,2.61,Selesai
+ARP-SWT-20260578,Switch,Fakultas Teknik,Budi Santoso,Gedung G,1.55,Selesai
+ARP-RTR-20260579,Router,Unit Sarpras,Ahmad Fauzi,Gedung L,1.45,Dibatalkan
+ARP-FLS-20260580,Flashdisk,Gudang Pusat,Budi Santoso,Gedung J,0.13,Dalam Pengiriman
+ARP-FLS-20260581,Flashdisk,Gudang Pusat,Laila Rahma,Gedung C,0.13,Diproses
+ARP-SWT-20260582,Switch,Laboratorium Komputer,Nadia Putri,Gedung C,2.15,Diproses
+ARP-LAN-20260583,Kabel LAN,Biro Umum,Ahmad Fauzi,Gedung E,0.92,Diproses
+ARP-LAN-20260584,Kabel LAN,Laboratorium Komputer,Siti Aminah,Gedung L,0.5,Dibatalkan
+ARP-VLI-20260585,Bola Voli,Fakultas Teknik,Hendra Wijaya,Gedung C,0.57,Dibatalkan
+ARP-CTV-20260586,CCTV,Laboratorium Komputer,Hendra Wijaya,Gedung B,4.4,Dalam Pengiriman
+ARP-RTR-20260587,Router,Biro Umum,Siti Aminah,Gedung A,0.79,Selesai
+ARP-ARD-20260588,Modul Arduino,Gudang Pusat,Siti Aminah,Gedung F,0.17,Dibatalkan
+ARP-RTR-20260589,Router,Fakultas Teknik,Siti Aminah,Gedung I,1.44,Diproses
+ARP-LAN-20260590,Kabel LAN,UPT Jaringan,Laila Rahma,Gedung L,0.56,Dalam Pengiriman
+ARP-FLS-20260591,Flashdisk,Biro Umum,Budi Santoso,Gedung A,0.11,Dalam Pengiriman
+ARP-SWT-20260592,Switch,Biro Umum,Rizky Pratama,Gedung K,1.51,Dalam Pengiriman
+ARP-INF-20260593,Infokus,Gudang Pusat,Hendra Wijaya,Gedung J,3.87,Dibatalkan
+ARP-RTR-20260594,Router,Gudang Pusat,Nadia Putri,Gedung A,0.93,Selesai
+ARP-FLS-20260595,Flashdisk,Biro Umum,Dewi Lestari,Gedung B,0.1,Dalam Pengiriman
+ARP-ARD-20260596,Modul Arduino,Gudang Pusat,Laila Rahma,Gedung B,0.22,Dibatalkan
+ARP-VLI-20260597,Bola Voli,Biro Umum,Rizky Pratama,Gedung B,0.49,Dibatalkan
+ARP-RTR-20260598,Router,Laboratorium Komputer,Hendra Wijaya,Gedung F,0.69,Diproses
+ARP-ARD-20260599,Modul Arduino,Biro Umum,Laila Rahma,Gedung E,0.19,Selesai
+ARP-FLS-20260600,Flashdisk,Gudang Pusat,Budi Santoso,Gedung L,0.17,Diproses
+ARP-LAN-20260601,Kabel LAN,UPT Jaringan,Hendra Wijaya,Gedung J,0.96,Diproses
+ARP-CTV-20260602,CCTV,UPT Jaringan,Hendra Wijaya,Gedung I,3.9,Dibatalkan
+ARP-FLS-20260603,Flashdisk,Unit Sarpras,Laila Rahma,Gedung E,0.11,Diproses
+ARP-QRN-20260604,Al-Qur'an,UPT Jaringan,Budi Santoso,Gedung B,1.16,Dibatalkan
+ARP-RTR-20260605,Router,Unit Sarpras,Dewi Lestari,Gedung D,0.63,Dibatalkan
+ARP-INF-20260606,Infokus,Fakultas Teknik,Hendra Wijaya,Gedung D,4.99,Dalam Pengiriman
+ARP-FLS-20260607,Flashdisk,Laboratorium Komputer,Nadia Putri,Gedung L,0.19,Diproses
+ARP-INF-20260608,Infokus,Biro Umum,Hendra Wijaya,Gedung I,3.32,Selesai
+ARP-QRN-20260609,Al-Qur'an,Biro Umum,Ahmad Fauzi,Gedung L,0.9,Dibatalkan
+ARP-INF-20260610,Infokus,Biro Umum,Budi Santoso,Gedung C,3.92,Diproses
+ARP-INF-20260611,Infokus,UPT Jaringan,Siti Aminah,Gedung E,4.67,Selesai
+ARP-CTV-20260612,CCTV,Laboratorium Komputer,Hendra Wijaya,Gedung K,3.2,Dibatalkan
+ARP-HDM-20260613,Kabel HDMI,Unit Sarpras,Rizky Pratama,Gedung G,0.29,Dibatalkan
+ARP-HDM-20260614,Kabel HDMI,Biro Umum,Nadia Putri,Gedung L,0.34,Dibatalkan
+ARP-ARD-20260615,Modul Arduino,Laboratorium Komputer,Ahmad Fauzi,Gedung F,0.43,Selesai
+ARP-ARD-20260616,Modul Arduino,Laboratorium Komputer,Laila Rahma,Gedung L,0.37,Dalam Pengiriman
+ARP-RTR-20260617,Router,Laboratorium Komputer,Laila Rahma,Gedung F,0.77,Dibatalkan
+ARP-FLS-20260618,Flashdisk,Fakultas Teknik,Siti Aminah,Gedung D,0.14,Dibatalkan
+ARP-VLI-20260619,Bola Voli,UPT Jaringan,Nadia Putri,Gedung A,0.45,Dalam Pengiriman
+ARP-INF-20260620,Infokus,Laboratorium Komputer,Hendra Wijaya,Gedung C,4.45,Diproses
+ARP-RTR-20260621,Router,Unit Sarpras,Dewi Lestari,Gedung A,0.75,Dibatalkan
+ARP-HDM-20260622,Kabel HDMI,Laboratorium Komputer,Dewi Lestari,Gedung E,0.42,Dibatalkan
+ARP-QRN-20260623,Al-Qur'an,Biro Umum,Siti Aminah,Gedung K,0.42,Selesai
+ARP-VLI-20260624,Bola Voli,UPT Jaringan,Laila Rahma,Gedung C,0.59,Dibatalkan
+ARP-FLS-20260625,Flashdisk,UPT Jaringan,Nadia Putri,Gedung F,0.12,Selesai
+ARP-INF-20260626,Infokus,Laboratorium Komputer,Ahmad Fauzi,Gedung G,2.62,Dalam Pengiriman
+ARP-SWT-20260627,Switch,Fakultas Teknik,Dewi Lestari,Gedung K,1.37,Dibatalkan
+ARP-QRN-20260628,Al-Qur'an,Gudang Pusat,Ahmad Fauzi,Gedung H,1.13,Dalam Pengiriman
+ARP-FLS-20260629,Flashdisk,Gudang Pusat,Dewi Lestari,Gedung E,0.16,Selesai
+ARP-ARD-20260630,Modul Arduino,Biro Umum,Hendra Wijaya,Gedung F,0.28,Dalam Pengiriman
+ARP-VLI-20260631,Bola Voli,Laboratorium Komputer,Hendra Wijaya,Gedung J,0.33,Selesai
+ARP-QRN-20260632,Al-Qur'an,Fakultas Teknik,Rizky Pratama,Gedung E,0.95,Dibatalkan
+ARP-INF-20260633,Infokus,Laboratorium Komputer,Rizky Pratama,Gedung K,3.31,Selesai
+ARP-ARD-20260634,Modul Arduino,Fakultas Teknik,Rizky Pratama,Gedung D,0.16,Dalam Pengiriman
+ARP-HDM-20260635,Kabel HDMI,UPT Jaringan,Hendra Wijaya,Gedung K,0.39,Dalam Pengiriman
+ARP-HDM-20260636,Kabel HDMI,Fakultas Teknik,Laila Rahma,Gedung E,0.36,Dibatalkan
+ARP-CTV-20260637,CCTV,Biro Umum,Ahmad Fauzi,Gedung J,3.98,Dalam Pengiriman
+ARP-LAN-20260638,Kabel LAN,Fakultas Teknik,Dewi Lestari,Gedung K,1.57,Dibatalkan
+ARP-LAN-20260639,Kabel LAN,UPT Jaringan,Rizky Pratama,Gedung C,2.18,Dalam Pengiriman
+ARP-ARD-20260640,Modul Arduino,Gudang Pusat,Laila Rahma,Gedung C,0.4,Dalam Pengiriman
+ARP-LAN-20260641,Kabel LAN,Fakultas Teknik,Siti Aminah,Gedung D,1.21,Selesai
+ARP-CTV-20260642,CCTV,Laboratorium Komputer,Nadia Putri,Gedung E,3.55,Dibatalkan
+ARP-INF-20260643,Infokus,Biro Umum,Ahmad Fauzi,Gedung K,3.96,Diproses
+ARP-VLI-20260644,Bola Voli,Unit Sarpras,Siti Aminah,Gedung K,0.41,Selesai
+ARP-CTV-20260645,CCTV,Gudang Pusat,Budi Santoso,Gedung C,4.97,Selesai
+ARP-CTV-20260646,CCTV,UPT Jaringan,Laila Rahma,Gedung C,2.61,Dalam Pengiriman
+ARP-INF-20260647,Infokus,Biro Umum,Nadia Putri,Gedung K,4.97,Selesai
+ARP-HDM-20260648,Kabel HDMI,Gudang Pusat,Laila Rahma,Gedung E,0.33,Dalam Pengiriman
+ARP-FLS-20260649,Flashdisk,Unit Sarpras,Laila Rahma,Gedung B,0.11,Dibatalkan
+ARP-CTV-20260650,CCTV,Biro Umum,Hendra Wijaya,Gedung H,2.84,Diproses
+ARP-QRN-20260651,Al-Qur'an,Unit Sarpras,Nadia Putri,Gedung A,1.11,Dalam Pengiriman
+ARP-HDM-20260652,Kabel HDMI,Fakultas Teknik,Ahmad Fauzi,Gedung K,0.64,Dalam Pengiriman
+ARP-LAN-20260653,Kabel LAN,Laboratorium Komputer,Budi Santoso,Gedung B,1.27,Selesai
+ARP-RTR-20260654,Router,Gudang Pusat,Ahmad Fauzi,Gedung E,1.45,Dibatalkan
+ARP-QRN-20260655,Al-Qur'an,UPT Jaringan,Nadia Putri,Gedung G,1.11,Dalam Pengiriman
+ARP-LAN-20260656,Kabel LAN,Biro Umum,Nadia Putri,Gedung D,0.83,Dibatalkan
+ARP-HDM-20260657,Kabel HDMI,Unit Sarpras,Dewi Lestari,Gedung L,0.79,Dalam Pengiriman
+ARP-HDM-20260658,Kabel HDMI,UPT Jaringan,Budi Santoso,Gedung B,0.42,Diproses
+ARP-CTV-20260659,CCTV,Fakultas Teknik,Rizky Pratama,Gedung I,3.68,Diproses
+ARP-INF-20260660,Infokus,Fakultas Teknik,Ahmad Fauzi,Gedung A,4.22,Dibatalkan
+ARP-VLI-20260661,Bola Voli,Biro Umum,Siti Aminah,Gedung I,0.38,Dalam Pengiriman
+ARP-SWT-20260662,Switch,Fakultas Teknik,Ahmad Fauzi,Gedung E,1.76,Diproses
+ARP-QRN-20260663,Al-Qur'an,Laboratorium Komputer,Budi Santoso,Gedung G,1.06,Diproses
+ARP-QRN-20260664,Al-Qur'an,Fakultas Teknik,Siti Aminah,Gedung E,0.49,Diproses
+ARP-VLI-20260665,Bola Voli,Unit Sarpras,Dewi Lestari,Gedung E,0.55,Dalam Pengiriman
+ARP-LAN-20260666,Kabel LAN,Fakultas Teknik,Hendra Wijaya,Gedung E,0.82,Dibatalkan
+ARP-SWT-20260667,Switch,Fakultas Teknik,Laila Rahma,Gedung F,1.42,Diproses
+ARP-INF-20260668,Infokus,Gudang Pusat,Laila Rahma,Gedung C,4.87,Diproses
+ARP-INF-20260669,Infokus,Laboratorium Komputer,Dewi Lestari,Gedung H,4.97,Selesai
+ARP-ARD-20260670,Modul Arduino,Biro Umum,Ahmad Fauzi,Gedung B,0.43,Diproses
+ARP-ARD-20260671,Modul Arduino,Laboratorium Komputer,Nadia Putri,Gedung G,0.4,Diproses
+ARP-HDM-20260672,Kabel HDMI,Gudang Pusat,Budi Santoso,Gedung K,0.59,Selesai
+ARP-LAN-20260673,Kabel LAN,Biro Umum,Rizky Pratama,Gedung L,0.69,Selesai
+ARP-RTR-20260674,Router,Gudang Pusat,Hendra Wijaya,Gedung G,1.46,Selesai
+ARP-CTV-20260675,CCTV,Fakultas Teknik,Laila Rahma,Gedung G,3.77,Dalam Pengiriman
+ARP-INF-20260676,Infokus,Unit Sarpras,Ahmad Fauzi,Gedung C,2.76,Dibatalkan
+ARP-FLS-20260677,Flashdisk,Fakultas Teknik,Laila Rahma,Gedung C,0.16,Selesai
+ARP-FLS-20260678,Flashdisk,Gudang Pusat,Budi Santoso,Gedung H,0.19,Diproses
+ARP-CTV-20260679,CCTV,Biro Umum,Ahmad Fauzi,Gedung B,2.42,Selesai
+ARP-HDM-20260680,Kabel HDMI,Fakultas Teknik,Dewi Lestari,Gedung K,0.72,Diproses
+ARP-CTV-20260681,CCTV,Fakultas Teknik,Dewi Lestari,Gedung H,2.71,Dibatalkan
+ARP-RTR-20260682,Router,UPT Jaringan,Ahmad Fauzi,Gedung A,1.14,Dalam Pengiriman
+ARP-QRN-20260683,Al-Qur'an,Biro Umum,Laila Rahma,Gedung C,0.46,Dibatalkan
+ARP-LAN-20260684,Kabel LAN,Unit Sarpras,Nadia Putri,Gedung E,0.6,Dalam Pengiriman
+ARP-QRN-20260685,Al-Qur'an,Fakultas Teknik,Hendra Wijaya,Gedung G,1.05,Diproses
+ARP-VLI-20260686,Bola Voli,Biro Umum,Laila Rahma,Gedung B,0.56,Dibatalkan
+ARP-LAN-20260687,Kabel LAN,Gudang Pusat,Laila Rahma,Gedung L,1.81,Diproses
+ARP-CTV-20260688,CCTV,Biro Umum,Ahmad Fauzi,Gedung I,3.42,Diproses
+ARP-FLS-20260689,Flashdisk,UPT Jaringan,Rizky Pratama,Gedung I,0.16,Dibatalkan
+ARP-LAN-20260690,Kabel LAN,Laboratorium Komputer,Ahmad Fauzi,Gedung D,2.19,Selesai
+ARP-QRN-20260691,Al-Qur'an,UPT Jaringan,Laila Rahma,Gedung L,0.93,Dibatalkan
+ARP-INF-20260692,Infokus,Gudang Pusat,Dewi Lestari,Gedung A,3.35,Selesai
+ARP-QRN-20260693,Al-Qur'an,UPT Jaringan,Nadia Putri,Gedung L,0.49,Dalam Pengiriman
+ARP-VLI-20260694,Bola Voli,Unit Sarpras,Hendra Wijaya,Gedung B,0.38,Dalam Pengiriman
+ARP-SWT-20260695,Switch,Gudang Pusat,Hendra Wijaya,Gedung D,1.82,Dalam Pengiriman
+ARP-LAN-20260696,Kabel LAN,Gudang Pusat,Hendra Wijaya,Gedung A,2.35,Diproses
+ARP-VLI-20260697,Bola Voli,Biro Umum,Budi Santoso,Gedung H,0.3,Diproses
+ARP-QRN-20260698,Al-Qur'an,Biro Umum,Laila Rahma,Gedung I,1.02,Dalam Pengiriman
+ARP-FLS-20260699,Flashdisk,Unit Sarpras,Budi Santoso,Gedung B,0.14,Selesai
+ARP-QRN-20260700,Al-Qur'an,Biro Umum,Hendra Wijaya,Gedung J,1.13,Dalam Pengiriman
+ARP-ARD-20260701,Modul Arduino,Biro Umum,Nadia Putri,Gedung E,0.28,Dalam Pengiriman
+ARP-RTR-20260702,Router,Biro Umum,Rizky Pratama,Gedung L,1.05,Selesai
+ARP-QRN-20260703,Al-Qur'an,Fakultas Teknik,Dewi Lestari,Gedung D,0.57,Selesai
+ARP-LAN-20260704,Kabel LAN,Fakultas Teknik,Budi Santoso,Gedung L,1.8,Dalam Pengiriman
+ARP-QRN-20260705,Al-Qur'an,UPT Jaringan,Nadia Putri,Gedung L,0.49,Selesai
+ARP-QRN-20260706,Al-Qur'an,Biro Umum,Hendra Wijaya,Gedung K,1.0,Selesai
+ARP-CTV-20260707,CCTV,Gudang Pusat,Siti Aminah,Gedung A,2.83,Diproses
+ARP-HDM-20260708,Kabel HDMI,Unit Sarpras,Rizky Pratama,Gedung C,0.79,Selesai
+ARP-RTR-20260709,Router,Gudang Pusat,Rizky Pratama,Gedung D,1.25,Diproses
+ARP-LAN-20260710,Kabel LAN,Biro Umum,Siti Aminah,Gedung J,2.24,Dalam Pengiriman
+ARP-QRN-20260711,Al-Qur'an,Biro Umum,Dewi Lestari,Gedung I,1.03,Selesai
+ARP-HDM-20260712,Kabel HDMI,Biro Umum,Hendra Wijaya,Gedung G,0.77,Selesai
+ARP-QRN-20260713,Al-Qur'an,Gudang Pusat,Ahmad Fauzi,Gedung L,0.6,Dibatalkan
+ARP-SWT-20260714,Switch,Fakultas Teknik,Nadia Putri,Gedung J,1.98,Dalam Pengiriman
+ARP-SWT-20260715,Switch,Laboratorium Komputer,Laila Rahma,Gedung C,2.77,Diproses
+ARP-RTR-20260716,Router,Unit Sarpras,Siti Aminah,Gedung G,0.54,Selesai
+ARP-QRN-20260717,Al-Qur'an,Laboratorium Komputer,Budi Santoso,Gedung C,0.87,Selesai
+ARP-HDM-20260718,Kabel HDMI,Laboratorium Komputer,Laila Rahma,Gedung L,0.76,Diproses
+ARP-RTR-20260719,Router,Laboratorium Komputer,Ahmad Fauzi,Gedung K,1.12,Selesai
+ARP-VLI-20260720,Bola Voli,UPT Jaringan,Nadia Putri,Gedung B,0.54,Selesai
+ARP-QRN-20260721,Al-Qur'an,Unit Sarpras,Budi Santoso,Gedung I,0.45,Dalam Pengiriman
+ARP-CTV-20260722,CCTV,UPT Jaringan,Hendra Wijaya,Gedung B,2.72,Dalam Pengiriman
+ARP-LAN-20260723,Kabel LAN,Laboratorium Komputer,Nadia Putri,Gedung E,0.94,Dibatalkan
+ARP-QRN-20260724,Al-Qur'an,Fakultas Teknik,Ahmad Fauzi,Gedung B,0.94,Dibatalkan
+ARP-SWT-20260725,Switch,Fakultas Teknik,Dewi Lestari,Gedung A,2.23,Selesai
+ARP-CTV-20260726,CCTV,Gudang Pusat,Hendra Wijaya,Gedung E,3.39,Selesai
+ARP-HDM-20260727,Kabel HDMI,UPT Jaringan,Nadia Putri,Gedung I,0.68,Dibatalkan
+ARP-VLI-20260728,Bola Voli,Gudang Pusat,Rizky Pratama,Gedung K,0.36,Diproses
+ARP-INF-20260729,Infokus,Unit Sarpras,Ahmad Fauzi,Gedung K,2.66,Dalam Pengiriman
+ARP-CTV-20260730,CCTV,Gudang Pusat,Dewi Lestari,Gedung I,4.4,Dibatalkan
+ARP-INF-20260731,Infokus,Fakultas Teknik,Budi Santoso,Gedung A,3.65,Selesai
+ARP-HDM-20260732,Kabel HDMI,Gudang Pusat,Siti Aminah,Gedung A,0.31,Selesai
+ARP-QRN-20260733,Al-Qur'an,Gudang Pusat,Dewi Lestari,Gedung E,0.73,Dibatalkan
+ARP-CTV-20260734,CCTV,Biro Umum,Nadia Putri,Gedung A,2.86,Diproses
+ARP-QRN-20260735,Al-Qur'an,Gudang Pusat,Siti Aminah,Gedung L,0.87,Diproses
+ARP-LAN-20260736,Kabel LAN,UPT Jaringan,Siti Aminah,Gedung E,2.07,Selesai
+ARP-FLS-20260737,Flashdisk,Gudang Pusat,Rizky Pratama,Gedung H,0.14,Diproses
+ARP-VLI-20260738,Bola Voli,Unit Sarpras,Dewi Lestari,Gedung C,0.52,Selesai
+ARP-RTR-20260739,Router,Laboratorium Komputer,Nadia Putri,Gedung A,1.05,Dalam Pengiriman
+ARP-INF-20260740,Infokus,Gudang Pusat,Ahmad Fauzi,Gedung J,3.99,Diproses
+ARP-ARD-20260741,Modul Arduino,Unit Sarpras,Nadia Putri,Gedung D,0.27,Dalam Pengiriman
+ARP-RTR-20260742,Router,Unit Sarpras,Dewi Lestari,Gedung J,1.33,Dalam Pengiriman
+ARP-INF-20260743,Infokus,Unit Sarpras,Ahmad Fauzi,Gedung I,3.65,Diproses
+ARP-ARD-20260744,Modul Arduino,Fakultas Teknik,Siti Aminah,Gedung E,0.14,Dibatalkan
+ARP-LAN-20260745,Kabel LAN,Laboratorium Komputer,Budi Santoso,Gedung K,1.81,Diproses
+ARP-ARD-20260746,Modul Arduino,UPT Jaringan,Siti Aminah,Gedung D,0.23,Dibatalkan
+ARP-LAN-20260747,Kabel LAN,UPT Jaringan,Rizky Pratama,Gedung L,1.67,Selesai
+ARP-LAN-20260748,Kabel LAN,Biro Umum,Budi Santoso,Gedung A,1.13,Dalam Pengiriman
+ARP-CTV-20260749,CCTV,Laboratorium Komputer,Nadia Putri,Gedung C,3.88,Selesai
+ARP-VLI-20260750,Bola Voli,Biro Umum,Laila Rahma,Gedung F,0.53,Dibatalkan
+ARP-QRN-20260751,Al-Qur'an,Gudang Pusat,Budi Santoso,Gedung K,0.89,Selesai
+ARP-RTR-20260752,Router,UPT Jaringan,Dewi Lestari,Gedung E,1.23,Diproses
+ARP-INF-20260753,Infokus,Gudang Pusat,Ahmad Fauzi,Gedung J,3.95,Dalam Pengiriman
+ARP-HDM-20260754,Kabel HDMI,UPT Jaringan,Rizky Pratama,Gedung I,0.74,Dibatalkan
+ARP-RTR-20260755,Router,Laboratorium Komputer,Hendra Wijaya,Gedung D,1.39,Selesai
+ARP-RTR-20260756,Router,Biro Umum,Siti Aminah,Gedung G,0.86,Diproses
+ARP-SWT-20260757,Switch,UPT Jaringan,Budi Santoso,Gedung I,1.25,Dalam Pengiriman
+ARP-RTR-20260758,Router,UPT Jaringan,Budi Santoso,Gedung L,1.23,Selesai
+ARP-HDM-20260759,Kabel HDMI,Unit Sarpras,Laila Rahma,Gedung D,0.24,Selesai
+ARP-SWT-20260760,Switch,Gudang Pusat,Dewi Lestari,Gedung I,2.63,Selesai
+ARP-CTV-20260761,CCTV,Biro Umum,Laila Rahma,Gedung A,1.64,Selesai
+ARP-INF-20260762,Infokus,Fakultas Teknik,Rizky Pratama,Gedung L,3.16,Dalam Pengiriman
+ARP-CTV-20260763,CCTV,Fakultas Teknik,Hendra Wijaya,Gedung F,3.56,Diproses
+ARP-QRN-20260764,Al-Qur'an,Laboratorium Komputer,Hendra Wijaya,Gedung D,0.81,Selesai
+ARP-LAN-20260765,Kabel LAN,Biro Umum,Laila Rahma,Gedung J,0.51,Dalam Pengiriman
+ARP-VLI-20260766,Bola Voli,Unit Sarpras,Dewi Lestari,Gedung B,0.45,Selesai
+ARP-SWT-20260767,Switch,Unit Sarpras,Budi Santoso,Gedung C,1.65,Diproses
+ARP-SWT-20260768,Switch,Biro Umum,Nadia Putri,Gedung L,1.2,Dibatalkan
+ARP-VLI-20260769,Bola Voli,Unit Sarpras,Budi Santoso,Gedung K,0.55,Diproses
+ARP-SWT-20260770,Switch,Gudang Pusat,Budi Santoso,Gedung J,2.07,Dalam Pengiriman
+ARP-QRN-20260771,Al-Qur'an,Gudang Pusat,Budi Santoso,Gedung A,0.53,Dalam Pengiriman
+ARP-QRN-20260772,Al-Qur'an,Biro Umum,Ahmad Fauzi,Gedung L,0.98,Selesai
+ARP-INF-20260773,Infokus,Unit Sarpras,Laila Rahma,Gedung J,4.98,Dibatalkan
+ARP-RTR-20260774,Router,Unit Sarpras,Hendra Wijaya,Gedung J,0.64,Dalam Pengiriman
+ARP-FLS-20260775,Flashdisk,Fakultas Teknik,Rizky Pratama,Gedung C,0.17,Selesai
+ARP-VLI-20260776,Bola Voli,UPT Jaringan,Siti Aminah,Gedung D,0.41,Dalam Pengiriman
+ARP-INF-20260777,Infokus,Gudang Pusat,Dewi Lestari,Gedung I,4.65,Dibatalkan
+ARP-RTR-20260778,Router,UPT Jaringan,Siti Aminah,Gedung C,0.98,Diproses
+ARP-QRN-20260779,Al-Qur'an,UPT Jaringan,Siti Aminah,Gedung B,0.79,Dalam Pengiriman
+ARP-FLS-20260780,Flashdisk,UPT Jaringan,Ahmad Fauzi,Gedung K,0.16,Dibatalkan
+ARP-LAN-20260781,Kabel LAN,Gudang Pusat,Hendra Wijaya,Gedung D,2.38,Dibatalkan
+ARP-CTV-20260782,CCTV,Laboratorium Komputer,Siti Aminah,Gedung G,1.97,Dibatalkan
+ARP-SWT-20260783,Switch,Gudang Pusat,Rizky Pratama,Gedung J,2.58,Dibatalkan
+ARP-ARD-20260784,Modul Arduino,Unit Sarpras,Ahmad Fauzi,Gedung L,0.4,Diproses
+ARP-FLS-20260785,Flashdisk,UPT Jaringan,Siti Aminah,Gedung I,0.1,Dalam Pengiriman
+ARP-LAN-20260786,Kabel LAN,Biro Umum,Nadia Putri,Gedung B,0.81,Selesai
+ARP-ARD-20260787,Modul Arduino,UPT Jaringan,Hendra Wijaya,Gedung J,0.25,Selesai
+ARP-CTV-20260788,CCTV,Unit Sarpras,Hendra Wijaya,Gedung I,4.24,Dibatalkan
+ARP-RTR-20260789,Router,Laboratorium Komputer,Laila Rahma,Gedung E,1.49,Selesai
+ARP-CTV-20260790,CCTV,Fakultas Teknik,Budi Santoso,Gedung K,1.92,Dalam Pengiriman
+ARP-VLI-20260791,Bola Voli,Fakultas Teknik,Budi Santoso,Gedung B,0.36,Dibatalkan
+ARP-LAN-20260792,Kabel LAN,UPT Jaringan,Ahmad Fauzi,Gedung C,1.28,Diproses
+ARP-INF-20260793,Infokus,Unit Sarpras,Laila Rahma,Gedung J,3.59,Diproses
+ARP-ARD-20260794,Modul Arduino,Unit Sarpras,Nadia Putri,Gedung B,0.34,Dibatalkan
+ARP-CTV-20260795,CCTV,UPT Jaringan,Rizky Pratama,Gedung L,4.87,Diproses
+ARP-RTR-20260796,Router,Fakultas Teknik,Laila Rahma,Gedung H,0.51,Selesai
+ARP-SWT-20260797,Switch,Gudang Pusat,Dewi Lestari,Gedung J,1.31,Diproses
+ARP-LAN-20260798,Kabel LAN,Unit Sarpras,Ahmad Fauzi,Gedung C,0.67,Selesai
+ARP-CTV-20260799,CCTV,Laboratorium Komputer,Hendra Wijaya,Gedung G,3.55,Diproses
+ARP-INF-20260800,Infokus,Gudang Pusat,Rizky Pratama,Gedung L,4.57,Selesai
+ARP-LAN-20260801,Kabel LAN,Laboratorium Komputer,Dewi Lestari,Gedung J,2.43,Dibatalkan
+ARP-CTV-20260802,CCTV,UPT Jaringan,Ahmad Fauzi,Gedung E,2.11,Diproses
+ARP-QRN-20260803,Al-Qur'an,Gudang Pusat,Rizky Pratama,Gedung F,1.16,Selesai
+ARP-QRN-20260804,Al-Qur'an,UPT Jaringan,Rizky Pratama,Gedung L,0.75,Dibatalkan
+ARP-FLS-20260805,Flashdisk,Biro Umum,Dewi Lestari,Gedung F,0.2,Dibatalkan
+ARP-VLI-20260806,Bola Voli,UPT Jaringan,Ahmad Fauzi,Gedung H,0.33,Diproses
+ARP-CTV-20260807,CCTV,Fakultas Teknik,Dewi Lestari,Gedung K,3.95,Selesai
+ARP-CTV-20260808,CCTV,Laboratorium Komputer,Ahmad Fauzi,Gedung L,4.41,Dalam Pengiriman
+ARP-ARD-20260809,Modul Arduino,Gudang Pusat,Hendra Wijaya,Gedung K,0.4,Selesai
+ARP-INF-20260810,Infokus,UPT Jaringan,Budi Santoso,Gedung H,3.28,Dalam Pengiriman
+ARP-FLS-20260811,Flashdisk,Laboratorium Komputer,Budi Santoso,Gedung L,0.17,Dalam Pengiriman
+ARP-VLI-20260812,Bola Voli,Fakultas Teknik,Dewi Lestari,Gedung D,0.52,Selesai
+ARP-SWT-20260813,Switch,Unit Sarpras,Dewi Lestari,Gedung D,2.51,Selesai
+ARP-RTR-20260814,Router,Gudang Pusat,Siti Aminah,Gedung B,1.18,Dibatalkan
+ARP-FLS-20260815,Flashdisk,Gudang Pusat,Ahmad Fauzi,Gedung H,0.14,Selesai
+ARP-VLI-20260816,Bola Voli,UPT Jaringan,Rizky Pratama,Gedung H,0.35,Selesai
+ARP-CTV-20260817,CCTV,Unit Sarpras,Budi Santoso,Gedung A,3.34,Dibatalkan
+ARP-VLI-20260818,Bola Voli,UPT Jaringan,Ahmad Fauzi,Gedung I,0.4,Dalam Pengiriman
+ARP-VLI-20260819,Bola Voli,Gudang Pusat,Laila Rahma,Gedung F,0.51,Diproses
+ARP-SWT-20260820,Switch,Biro Umum,Siti Aminah,Gedung F,1.65,Selesai
+ARP-RTR-20260821,Router,UPT Jaringan,Rizky Pratama,Gedung D,0.77,Selesai
+ARP-LAN-20260822,Kabel LAN,Unit Sarpras,Laila Rahma,Gedung G,0.92,Selesai
+ARP-LAN-20260823,Kabel LAN,Biro Umum,Rizky Pratama,Gedung H,0.86,Dalam Pengiriman
+ARP-FLS-20260824,Flashdisk,Fakultas Teknik,Dewi Lestari,Gedung B,0.17,Dalam Pengiriman
+ARP-QRN-20260825,Al-Qur'an,Biro Umum,Hendra Wijaya,Gedung D,0.52,Dalam Pengiriman
+ARP-VLI-20260826,Bola Voli,Gudang Pusat,Budi Santoso,Gedung G,0.45,Selesai
+ARP-VLI-20260827,Bola Voli,Laboratorium Komputer,Rizky Pratama,Gedung I,0.56,Diproses
+ARP-CTV-20260828,CCTV,Gudang Pusat,Budi Santoso,Gedung A,2.25,Selesai
+ARP-VLI-20260829,Bola Voli,Fakultas Teknik,Siti Aminah,Gedung H,0.52,Selesai
+ARP-LAN-20260830,Kabel LAN,Laboratorium Komputer,Rizky Pratama,Gedung F,0.54,Diproses
+ARP-LAN-20260831,Kabel LAN,Fakultas Teknik,Dewi Lestari,Gedung J,1.65,Dalam Pengiriman
+ARP-ARD-20260832,Modul Arduino,Laboratorium Komputer,Nadia Putri,Gedung K,0.3,Dibatalkan
+ARP-INF-20260833,Infokus,Biro Umum,Rizky Pratama,Gedung H,4.08,Dalam Pengiriman
+ARP-RTR-20260834,Router,Fakultas Teknik,Nadia Putri,Gedung G,1.13,Dibatalkan
+ARP-INF-20260835,Infokus,Gudang Pusat,Budi Santoso,Gedung F,3.07,Selesai
+ARP-ARD-20260836,Modul Arduino,Fakultas Teknik,Rizky Pratama,Gedung J,0.36,Selesai
+ARP-VLI-20260837,Bola Voli,Laboratorium Komputer,Laila Rahma,Gedung G,0.35,Diproses
+ARP-RTR-20260838,Router,Fakultas Teknik,Dewi Lestari,Gedung K,0.75,Diproses
+ARP-SWT-20260839,Switch,Unit Sarpras,Hendra Wijaya,Gedung B,1.17,Dibatalkan
+ARP-QRN-20260840,Al-Qur'an,Gudang Pusat,Ahmad Fauzi,Gedung G,0.82,Diproses
+ARP-INF-20260841,Infokus,Laboratorium Komputer,Budi Santoso,Gedung B,4.14,Dibatalkan
+ARP-ARD-20260842,Modul Arduino,Unit Sarpras,Dewi Lestari,Gedung L,0.21,Dalam Pengiriman
+ARP-RTR-20260843,Router,UPT Jaringan,Budi Santoso,Gedung A,0.54,Selesai
+ARP-LAN-20260844,Kabel LAN,Biro Umum,Laila Rahma,Gedung I,2.37,Dibatalkan
+ARP-RTR-20260845,Router,Fakultas Teknik,Budi Santoso,Gedung J,1.1,Dibatalkan
+ARP-QRN-20260846,Al-Qur'an,Fakultas Teknik,Rizky Pratama,Gedung F,0.79,Dalam Pengiriman
+ARP-INF-20260847,Infokus,Biro Umum,Rizky Pratama,Gedung F,3.53,Dalam Pengiriman
+ARP-ARD-20260848,Modul Arduino,Gudang Pusat,Ahmad Fauzi,Gedung I,0.43,Dalam Pengiriman
+ARP-LAN-20260849,Kabel LAN,Laboratorium Komputer,Laila Rahma,Gedung I,0.52,Dibatalkan
+ARP-VLI-20260850,Bola Voli,Laboratorium Komputer,Ahmad Fauzi,Gedung G,0.54,Dalam Pengiriman
+ARP-HDM-20260851,Kabel HDMI,UPT Jaringan,Nadia Putri,Gedung D,0.45,Dibatalkan
+ARP-CTV-20260852,CCTV,Unit Sarpras,Budi Santoso,Gedung L,4.08,Dibatalkan
+ARP-CTV-20260853,CCTV,Unit Sarpras,Rizky Pratama,Gedung B,2.98,Dalam Pengiriman
+ARP-QRN-20260854,Al-Qur'an,UPT Jaringan,Rizky Pratama,Gedung E,0.92,Selesai
+ARP-CTV-20260855,CCTV,Unit Sarpras,Siti Aminah,Gedung C,1.98,Diproses
+ARP-VLI-20260856,Bola Voli,UPT Jaringan,Laila Rahma,Gedung E,0.51,Dibatalkan
+ARP-SWT-20260857,Switch,Laboratorium Komputer,Ahmad Fauzi,Gedung C,1.09,Diproses
+ARP-RTR-20260858,Router,Gudang Pusat,Rizky Pratama,Gedung E,0.63,Dibatalkan
+ARP-HDM-20260859,Kabel HDMI,Unit Sarpras,Siti Aminah,Gedung C,0.21,Dalam Pengiriman
+ARP-LAN-20260860,Kabel LAN,Biro Umum,Rizky Pratama,Gedung H,2.5,Dibatalkan
+ARP-HDM-20260861,Kabel HDMI,Laboratorium Komputer,Siti Aminah,Gedung C,0.23,Dibatalkan
+ARP-INF-20260862,Infokus,UPT Jaringan,Laila Rahma,Gedung C,2.98,Selesai
+ARP-CTV-20260863,CCTV,Gudang Pusat,Siti Aminah,Gedung L,2.37,Dibatalkan
+ARP-SWT-20260864,Switch,Fakultas Teknik,Ahmad Fauzi,Gedung D,1.83,Diproses
+ARP-QRN-20260865,Al-Qur'an,Fakultas Teknik,Dewi Lestari,Gedung H,0.71,Selesai
+ARP-LAN-20260866,Kabel LAN,Unit Sarpras,Ahmad Fauzi,Gedung L,2.37,Diproses
+ARP-ARD-20260867,Modul Arduino,Biro Umum,Rizky Pratama,Gedung D,0.24,Diproses
+ARP-SWT-20260868,Switch,Gudang Pusat,Dewi Lestari,Gedung K,1.78,Diproses
+ARP-RTR-20260869,Router,Laboratorium Komputer,Siti Aminah,Gedung G,1.29,Diproses
+ARP-HDM-20260870,Kabel HDMI,UPT Jaringan,Laila Rahma,Gedung L,0.56,Selesai
+ARP-INF-20260871,Infokus,Unit Sarpras,Budi Santoso,Gedung H,2.73,Selesai
+ARP-HDM-20260872,Kabel HDMI,Gudang Pusat,Nadia Putri,Gedung K,0.29,Diproses
+ARP-RTR-20260873,Router,Biro Umum,Dewi Lestari,Gedung F,1.48,Selesai
+ARP-VLI-20260874,Bola Voli,Fakultas Teknik,Dewi Lestari,Gedung A,0.51,Selesai
+ARP-RTR-20260875,Router,Laboratorium Komputer,Ahmad Fauzi,Gedung H,1.21,Selesai
+ARP-QRN-20260876,Al-Qur'an,Fakultas Teknik,Laila Rahma,Gedung D,0.85,Selesai
+ARP-LAN-20260877,Kabel LAN,Fakultas Teknik,Laila Rahma,Gedung E,2.24,Dalam Pengiriman
+ARP-INF-20260878,Infokus,UPT Jaringan,Budi Santoso,Gedung H,3.24,Selesai
+ARP-QRN-20260879,Al-Qur'an,Laboratorium Komputer,Laila Rahma,Gedung A,1.02,Dibatalkan
+ARP-RTR-20260880,Router,Gudang Pusat,Nadia Putri,Gedung J,0.74,Diproses
+ARP-QRN-20260881,Al-Qur'an,Biro Umum,Dewi Lestari,Gedung I,0.95,Dalam Pengiriman
+ARP-FLS-20260882,Flashdisk,Laboratorium Komputer,Nadia Putri,Gedung G,0.16,Diproses
+ARP-INF-20260883,Infokus,UPT Jaringan,Siti Aminah,Gedung A,4.59,Dalam Pengiriman
+ARP-RTR-20260884,Router,Gudang Pusat,Dewi Lestari,Gedung B,0.99,Diproses
+ARP-HDM-20260885,Kabel HDMI,UPT Jaringan,Hendra Wijaya,Gedung K,0.49,Selesai
+ARP-HDM-20260886,Kabel HDMI,Laboratorium Komputer,Dewi Lestari,Gedung J,0.63,Diproses
+ARP-SWT-20260887,Switch,Fakultas Teknik,Laila Rahma,Gedung B,1.84,Diproses
+ARP-LAN-20260888,Kabel LAN,UPT Jaringan,Hendra Wijaya,Gedung F,2.09,Diproses
+ARP-FLS-20260889,Flashdisk,Laboratorium Komputer,Ahmad Fauzi,Gedung L,0.11,Selesai
+ARP-INF-20260890,Infokus,Unit Sarpras,Siti Aminah,Gedung B,4.31,Dibatalkan
+ARP-SWT-20260891,Switch,Unit Sarpras,Dewi Lestari,Gedung J,2.13,Dalam Pengiriman
+ARP-QRN-20260892,Al-Qur'an,Fakultas Teknik,Hendra Wijaya,Gedung L,0.48,Selesai
+ARP-VLI-20260893,Bola Voli,Fakultas Teknik,Hendra Wijaya,Gedung B,0.35,Dalam Pengiriman
+ARP-QRN-20260894,Al-Qur'an,Biro Umum,Nadia Putri,Gedung K,0.53,Dibatalkan
+ARP-LAN-20260895,Kabel LAN,Laboratorium Komputer,Nadia Putri,Gedung F,1.32,Dibatalkan
+ARP-LAN-20260896,Kabel LAN,UPT Jaringan,Dewi Lestari,Gedung J,1.59,Dibatalkan
+ARP-QRN-20260897,Al-Qur'an,Fakultas Teknik,Rizky Pratama,Gedung F,1.17,Dibatalkan
+ARP-CTV-20260898,CCTV,Gudang Pusat,Ahmad Fauzi,Gedung E,3.59,Dalam Pengiriman
+ARP-ARD-20260899,Modul Arduino,Gudang Pusat,Rizky Pratama,Gedung D,0.19,Selesai
+ARP-HDM-20260900,Kabel HDMI,Fakultas Teknik,Rizky Pratama,Gedung I,0.51,Dalam Pengiriman
+ARP-INF-20260901,Infokus,Gudang Pusat,Laila Rahma,Gedung F,2.89,Selesai
+ARP-LAN-20260902,Kabel LAN,UPT Jaringan,Dewi Lestari,Gedung D,1.01,Selesai
+ARP-INF-20260903,Infokus,UPT Jaringan,Hendra Wijaya,Gedung J,4.79,Diproses
+ARP-LAN-20260904,Kabel LAN,Biro Umum,Budi Santoso,Gedung H,2.15,Diproses
+ARP-FLS-20260905,Flashdisk,Fakultas Teknik,Rizky Pratama,Gedung A,0.17,Dibatalkan
+ARP-INF-20260906,Infokus,Gudang Pusat,Nadia Putri,Gedung F,4.7,Dibatalkan
+ARP-CTV-20260907,CCTV,Gudang Pusat,Dewi Lestari,Gedung L,3.78,Diproses
+ARP-CTV-20260908,CCTV,Gudang Pusat,Rizky Pratama,Gedung I,1.64,Dalam Pengiriman
+ARP-LAN-20260909,Kabel LAN,UPT Jaringan,Dewi Lestari,Gedung C,0.6,Dibatalkan
+ARP-VLI-20260910,Bola Voli,UPT Jaringan,Siti Aminah,Gedung D,0.43,Dibatalkan
+ARP-RTR-20260911,Router,Unit Sarpras,Nadia Putri,Gedung B,0.98,Diproses
+ARP-QRN-20260912,Al-Qur'an,Biro Umum,Rizky Pratama,Gedung B,0.72,Dibatalkan
+ARP-RTR-20260913,Router,Unit Sarpras,Laila Rahma,Gedung I,0.7,Dibatalkan
+ARP-FLS-20260914,Flashdisk,Unit Sarpras,Dewi Lestari,Gedung D,0.11,Dibatalkan
+ARP-LAN-20260915,Kabel LAN,Fakultas Teknik,Siti Aminah,Gedung B,1.84,Dibatalkan
+ARP-LAN-20260916,Kabel LAN,Laboratorium Komputer,Dewi Lestari,Gedung F,1.19,Diproses
+ARP-ARD-20260917,Modul Arduino,Unit Sarpras,Nadia Putri,Gedung J,0.43,Dibatalkan
+ARP-FLS-20260918,Flashdisk,Unit Sarpras,Laila Rahma,Gedung A,0.19,Dalam Pengiriman
+ARP-SWT-20260919,Switch,Fakultas Teknik,Nadia Putri,Gedung C,2.36,Diproses
+ARP-INF-20260920,Infokus,Fakultas Teknik,Ahmad Fauzi,Gedung D,4.87,Dalam Pengiriman
+ARP-ARD-20260921,Modul Arduino,Gudang Pusat,Nadia Putri,Gedung L,0.42,Selesai
+ARP-VLI-20260922,Bola Voli,Biro Umum,Ahmad Fauzi,Gedung F,0.36,Dalam Pengiriman
+ARP-SWT-20260923,Switch,UPT Jaringan,Rizky Pratama,Gedung I,1.87,Dalam Pengiriman
+ARP-HDM-20260924,Kabel HDMI,Biro Umum,Ahmad Fauzi,Gedung E,0.3,Selesai
+ARP-SWT-20260925,Switch,Fakultas Teknik,Rizky Pratama,Gedung A,1.84,Diproses
+ARP-INF-20260926,Infokus,Biro Umum,Rizky Pratama,Gedung K,4.63,Selesai
+ARP-INF-20260927,Infokus,Gudang Pusat,Rizky Pratama,Gedung K,3.47,Dibatalkan
+ARP-QRN-20260928,Al-Qur'an,Fakultas Teknik,Siti Aminah,Gedung F,0.79,Diproses
+ARP-RTR-20260929,Router,Unit Sarpras,Laila Rahma,Gedung I,1.43,Diproses
+ARP-HDM-20260930,Kabel HDMI,Unit Sarpras,Rizky Pratama,Gedung F,0.49,Dalam Pengiriman
+ARP-HDM-20260931,Kabel HDMI,Laboratorium Komputer,Nadia Putri,Gedung F,0.58,Dalam Pengiriman
+ARP-QRN-20260932,Al-Qur'an,Laboratorium Komputer,Ahmad Fauzi,Gedung K,0.61,Dibatalkan
+ARP-HDM-20260933,Kabel HDMI,UPT Jaringan,Rizky Pratama,Gedung D,0.29,Dibatalkan
+ARP-RTR-20260934,Router,Gudang Pusat,Hendra Wijaya,Gedung I,1.46,Dalam Pengiriman
+ARP-CTV-20260935,CCTV,Unit Sarpras,Budi Santoso,Gedung G,4.9,Selesai
+ARP-VLI-20260936,Bola Voli,UPT Jaringan,Budi Santoso,Gedung D,0.5,Dalam Pengiriman
+ARP-RTR-20260937,Router,Laboratorium Komputer,Budi Santoso,Gedung G,1.5,Dalam Pengiriman
+ARP-FLS-20260938,Flashdisk,Unit Sarpras,Nadia Putri,Gedung B,0.16,Diproses
+ARP-RTR-20260939,Router,Laboratorium Komputer,Budi Santoso,Gedung L,0.53,Selesai
+ARP-CTV-20260940,CCTV,Biro Umum,Rizky Pratama,Gedung H,4.11,Selesai
+ARP-RTR-20260941,Router,Unit Sarpras,Siti Aminah,Gedung C,0.68,Selesai
+ARP-FLS-20260942,Flashdisk,UPT Jaringan,Dewi Lestari,Gedung J,0.12,Diproses
+ARP-LAN-20260943,Kabel LAN,Gudang Pusat,Laila Rahma,Gedung C,1.5,Dibatalkan
+ARP-LAN-20260944,Kabel LAN,Unit Sarpras,Hendra Wijaya,Gedung H,1.45,Dalam Pengiriman
+ARP-SWT-20260945,Switch,Unit Sarpras,Ahmad Fauzi,Gedung G,2.38,Diproses
+ARP-ARD-20260946,Modul Arduino,Biro Umum,Dewi Lestari,Gedung L,0.37,Dalam Pengiriman
+ARP-SWT-20260947,Switch,Gudang Pusat,Budi Santoso,Gedung H,2.56,Dibatalkan
+ARP-LAN-20260948,Kabel LAN,Biro Umum,Dewi Lestari,Gedung G,1.31,Diproses
+ARP-FLS-20260949,Flashdisk,Fakultas Teknik,Hendra Wijaya,Gedung L,0.13,Diproses
+ARP-QRN-20260950,Al-Qur'an,Gudang Pusat,Laila Rahma,Gedung H,1.06,Diproses
+ARP-SWT-20260951,Switch,UPT Jaringan,Hendra Wijaya,Gedung L,1.07,Dibatalkan
+ARP-QRN-20260952,Al-Qur'an,Fakultas Teknik,Ahmad Fauzi,Gedung D,0.63,Dibatalkan
+ARP-ARD-20260953,Modul Arduino,Laboratorium Komputer,Laila Rahma,Gedung C,0.27,Diproses
+ARP-QRN-20260954,Al-Qur'an,Unit Sarpras,Laila Rahma,Gedung K,0.76,Diproses
+ARP-RTR-20260955,Router,UPT Jaringan,Budi Santoso,Gedung G,0.91,Dibatalkan
+ARP-HDM-20260956,Kabel HDMI,Unit Sarpras,Laila Rahma,Gedung J,0.74,Dalam Pengiriman
+ARP-VLI-20260957,Bola Voli,Gudang Pusat,Rizky Pratama,Gedung F,0.51,Dalam Pengiriman
+ARP-INF-20260958,Infokus,Gudang Pusat,Siti Aminah,Gedung L,3.62,Selesai
+ARP-INF-20260959,Infokus,UPT Jaringan,Hendra Wijaya,Gedung L,4.48,Dalam Pengiriman
+ARP-CTV-20260960,CCTV,UPT Jaringan,Hendra Wijaya,Gedung A,4.19,Selesai
+ARP-FLS-20260961,Flashdisk,Fakultas Teknik,Budi Santoso,Gedung C,0.19,Dalam Pengiriman
+ARP-HDM-20260962,Kabel HDMI,Biro Umum,Rizky Pratama,Gedung E,0.64,Dibatalkan
+ARP-ARD-20260963,Modul Arduino,Fakultas Teknik,Budi Santoso,Gedung B,0.46,Dalam Pengiriman
+ARP-HDM-20260964,Kabel HDMI,UPT Jaringan,Rizky Pratama,Gedung A,0.48,Dibatalkan
+ARP-QRN-20260965,Al-Qur'an,Gudang Pusat,Laila Rahma,Gedung D,0.57,Dibatalkan
+ARP-VLI-20260966,Bola Voli,Biro Umum,Laila Rahma,Gedung B,0.48,Diproses
+ARP-SWT-20260967,Switch,UPT Jaringan,Rizky Pratama,Gedung J,2.13,Dalam Pengiriman
+ARP-HDM-20260968,Kabel HDMI,Unit Sarpras,Budi Santoso,Gedung A,0.59,Diproses
+ARP-RTR-20260969,Router,Gudang Pusat,Rizky Pratama,Gedung F,1.42,Diproses
+ARP-INF-20260970,Infokus,Biro Umum,Budi Santoso,Gedung C,4.18,Dalam Pengiriman
+ARP-VLI-20260971,Bola Voli,Fakultas Teknik,Nadia Putri,Gedung A,0.33,Selesai
+ARP-LAN-20260972,Kabel LAN,Laboratorium Komputer,Hendra Wijaya,Gedung B,2.02,Diproses
+ARP-ARD-20260973,Modul Arduino,Biro Umum,Budi Santoso,Gedung B,0.38,Selesai
+ARP-LAN-20260974,Kabel LAN,UPT Jaringan,Hendra Wijaya,Gedung I,0.92,Dalam Pengiriman
+ARP-FLS-20260975,Flashdisk,Gudang Pusat,Siti Aminah,Gedung J,0.17,Diproses
+ARP-VLI-20260976,Bola Voli,Fakultas Teknik,Rizky Pratama,Gedung G,0.48,Selesai
+ARP-ARD-20260977,Modul Arduino,UPT Jaringan,Nadia Putri,Gedung C,0.35,Dibatalkan
+ARP-QRN-20260978,Al-Qur'an,Fakultas Teknik,Laila Rahma,Gedung H,1.05,Dalam Pengiriman
+ARP-ARD-20260979,Modul Arduino,Unit Sarpras,Ahmad Fauzi,Gedung B,0.11,Diproses
+ARP-SWT-20260980,Switch,UPT Jaringan,Hendra Wijaya,Gedung G,1.08,Selesai
+ARP-QRN-20260981,Al-Qur'an,Fakultas Teknik,Dewi Lestari,Gedung A,0.91,Selesai
+ARP-ARD-20260982,Modul Arduino,Gudang Pusat,Rizky Pratama,Gedung E,0.3,Selesai
+ARP-HDM-20260983,Kabel HDMI,Gudang Pusat,Nadia Putri,Gedung F,0.44,Diproses
+ARP-RTR-20260984,Router,Unit Sarpras,Nadia Putri,Gedung F,1.42,Dibatalkan
+ARP-VLI-20260985,Bola Voli,Gudang Pusat,Budi Santoso,Gedung H,0.35,Dibatalkan
+ARP-QRN-20260986,Al-Qur'an,Laboratorium Komputer,Laila Rahma,Gedung G,1.14,Diproses
+ARP-QRN-20260987,Al-Qur'an,Laboratorium Komputer,Nadia Putri,Gedung I,0.83,Dalam Pengiriman
+ARP-FLS-20260988,Flashdisk,Fakultas Teknik,Nadia Putri,Gedung F,0.11,Dalam Pengiriman
+ARP-ARD-20260989,Modul Arduino,Gudang Pusat,Nadia Putri,Gedung G,0.35,Dalam Pengiriman
+ARP-FLS-20260990,Flashdisk,UPT Jaringan,Hendra Wijaya,Gedung C,0.16,Selesai
+ARP-LAN-20260991,Kabel LAN,Fakultas Teknik,Ahmad Fauzi,Gedung E,1.33,Dibatalkan
+ARP-SWT-20260992,Switch,Laboratorium Komputer,Laila Rahma,Gedung E,1.39,Selesai
+ARP-RTR-20260993,Router,Gudang Pusat,Nadia Putri,Gedung A,1.28,Diproses
+ARP-VLI-20260994,Bola Voli,UPT Jaringan,Ahmad Fauzi,Gedung H,0.57,Dalam Pengiriman
+ARP-SWT-20260995,Switch,Laboratorium Komputer,Laila Rahma,Gedung L,2.57,Selesai
+ARP-LAN-20260996,Kabel LAN,Unit Sarpras,Siti Aminah,Gedung I,1.85,Dalam Pengiriman
+ARP-SWT-20260997,Switch,Fakultas Teknik,Ahmad Fauzi,Gedung H,1.7,Diproses
+ARP-HDM-20260998,Kabel HDMI,Laboratorium Komputer,Ahmad Fauzi,Gedung K,0.71,Diproses
+ARP-LAN-20260999,Kabel LAN,Biro Umum,Ahmad Fauzi,Gedung B,1.54,Selesai
+ARP-HDM-20261000,Kabel HDMI,UPT Jaringan,Rizky Pratama,Gedung K,0.74,Selesai
+ARP-SWT-20261001,Switch,Unit Sarpras,Rizky Pratama,Gedung E,1.96,Dibatalkan
+ARP-INF-20261002,Infokus,Laboratorium Komputer,Budi Santoso,Gedung C,3.18,Diproses
+ARP-FLS-20261003,Flashdisk,UPT Jaringan,Siti Aminah,Gedung D,0.15,Selesai
+ARP-ARD-20261004,Modul Arduino,Unit Sarpras,Rizky Pratama,Gedung J,0.2,Diproses
+ARP-ARD-20261005,Modul Arduino,UPT Jaringan,Nadia Putri,Gedung I,0.28,Dalam Pengiriman
+ARP-HDM-20261006,Kabel HDMI,Biro Umum,Ahmad Fauzi,Gedung B,0.43,Diproses
+ARP-CTV-20261007,CCTV,Biro Umum,Budi Santoso,Gedung L,3.59,Dibatalkan
+ARP-FLS-20261008,Flashdisk,Laboratorium Komputer,Rizky Pratama,Gedung F,0.18,Diproses
+ARP-VLI-20261009,Bola Voli,UPT Jaringan,Budi Santoso,Gedung B,0.54,Dibatalkan
+ARP-INF-20261010,Infokus,Biro Umum,Rizky Pratama,Gedung K,4.11,Dibatalkan
+ARP-VLI-20261011,Bola Voli,Unit Sarpras,Dewi Lestari,Gedung C,0.56,Selesai
+ARP-LAN-20261012,Kabel LAN,Biro Umum,Budi Santoso,Gedung L,2.33,Selesai
+ARP-LAN-20261013,Kabel LAN,Biro Umum,Laila Rahma,Gedung A,0.63,Diproses
+ARP-LAN-20261014,Kabel LAN,Biro Umum,Laila Rahma,Gedung C,1.06,Selesai
+ARP-FLS-20261015,Flashdisk,UPT Jaringan,Budi Santoso,Gedung I,0.11,Diproses
+ARP-LAN-20261016,Kabel LAN,UPT Jaringan,Siti Aminah,Gedung E,1.57,Dibatalkan
+ARP-FLS-20261017,Flashdisk,Biro Umum,Dewi Lestari,Gedung J,0.12,Dalam Pengiriman
+ARP-VLI-20261018,Bola Voli,Biro Umum,Siti Aminah,Gedung F,0.36,Dibatalkan
+ARP-CTV-20261019,CCTV,UPT Jaringan,Nadia Putri,Gedung I,3.93,Dalam Pengiriman
+ARP-INF-20261020,Infokus,Fakultas Teknik,Laila Rahma,Gedung B,3.98,Dibatalkan
+ARP-LAN-20261021,Kabel LAN,UPT Jaringan,Siti Aminah,Gedung H,0.85,Dibatalkan
+ARP-INF-20261022,Infokus,UPT Jaringan,Siti Aminah,Gedung K,4.54,Dibatalkan
+ARP-LAN-20261023,Kabel LAN,Biro Umum,Ahmad Fauzi,Gedung B,0.94,Dalam Pengiriman
+ARP-FLS-20261024,Flashdisk,Fakultas Teknik,Ahmad Fauzi,Gedung C,0.17,Dibatalkan
+ARP-QRN-20261025,Al-Qur'an,Laboratorium Komputer,Hendra Wijaya,Gedung J,0.86,Dalam Pengiriman
+ARP-SWT-20261026,Switch,Fakultas Teknik,Nadia Putri,Gedung E,2.03,Selesai
+ARP-CTV-20261027,CCTV,Fakultas Teknik,Nadia Putri,Gedung B,3.54,Dibatalkan
+ARP-RTR-20261028,Router,Laboratorium Komputer,Ahmad Fauzi,Gedung F,1.4,Diproses
+ARP-HDM-20261029,Kabel HDMI,Fakultas Teknik,Nadia Putri,Gedung B,0.72,Diproses
+ARP-SWT-20261030,Switch,Biro Umum,Hendra Wijaya,Gedung K,1.57,Dibatalkan
+ARP-CTV-20261031,CCTV,Biro Umum,Hendra Wijaya,Gedung I,2.24,Dalam Pengiriman
+ARP-VLI-20261032,Bola Voli,Unit Sarpras,Dewi Lestari,Gedung I,0.42,Selesai
+ARP-CTV-20261033,CCTV,Unit Sarpras,Rizky Pratama,Gedung K,1.94,Diproses
+ARP-INF-20261034,Infokus,Fakultas Teknik,Ahmad Fauzi,Gedung C,4.3,Dibatalkan
+ARP-CTV-20261035,CCTV,Unit Sarpras,Siti Aminah,Gedung C,3.75,Dibatalkan
+ARP-VLI-20261036,Bola Voli,Fakultas Teknik,Hendra Wijaya,Gedung J,0.35,Dibatalkan
+ARP-QRN-20261037,Al-Qur'an,Biro Umum,Hendra Wijaya,Gedung F,0.58,Dibatalkan
+ARP-FLS-20261038,Flashdisk,Gudang Pusat,Laila Rahma,Gedung L,0.12,Selesai
+ARP-CTV-20261039,CCTV,UPT Jaringan,Nadia Putri,Gedung A,4.92,Dibatalkan
+ARP-LAN-20261040,Kabel LAN,Gudang Pusat,Laila Rahma,Gedung L,0.66,Selesai
+ARP-VLI-20261041,Bola Voli,UPT Jaringan,Siti Aminah,Gedung I,0.57,Diproses
+ARP-SWT-20261042,Switch,Biro Umum,Siti Aminah,Gedung K,2.14,Selesai
+ARP-FLS-20261043,Flashdisk,Gudang Pusat,Nadia Putri,Gedung I,0.18,Dibatalkan
+ARP-VLI-20261044,Bola Voli,UPT Jaringan,Laila Rahma,Gedung J,0.52,Dibatalkan
+ARP-LAN-20261045,Kabel LAN,Laboratorium Komputer,Rizky Pratama,Gedung C,0.57,Selesai
+ARP-FLS-20261046,Flashdisk,Laboratorium Komputer,Ahmad Fauzi,Gedung K,0.15,Dalam Pengiriman
+ARP-FLS-20261047,Flashdisk,Gudang Pusat,Rizky Pratama,Gedung L,0.16,Selesai
+ARP-VLI-20261048,Bola Voli,Gudang Pusat,Budi Santoso,Gedung I,0.32,Selesai
+ARP-ARD-20261049,Modul Arduino,Unit Sarpras,Rizky Pratama,Gedung E,0.44,Diproses
+ARP-INF-20261050,Infokus,UPT Jaringan,Budi Santoso,Gedung J,4.35,Dibatalkan
+ARP-LAN-20261051,Kabel LAN,Unit Sarpras,Rizky Pratama,Gedung L,0.97,Dalam Pengiriman
+ARP-QRN-20261052,Al-Qur'an,Gudang Pusat,Nadia Putri,Gedung B,1.17,Dalam Pengiriman
+ARP-VLI-20261053,Bola Voli,Biro Umum,Hendra Wijaya,Gedung D,0.5,Dalam Pengiriman
+ARP-SWT-20261054,Switch,UPT Jaringan,Nadia Putri,Gedung A,2.16,Diproses
+ARP-HDM-20261055,Kabel HDMI,Unit Sarpras,Laila Rahma,Gedung G,0.49,Dibatalkan
+ARP-QRN-20261056,Al-Qur'an,Unit Sarpras,Hendra Wijaya,Gedung K,0.96,Dibatalkan
+ARP-ARD-20261057,Modul Arduino,Unit Sarpras,Hendra Wijaya,Gedung A,0.22,Dibatalkan
+ARP-CTV-20261058,CCTV,Fakultas Teknik,Nadia Putri,Gedung I,3.89,Diproses
+ARP-INF-20261059,Infokus,UPT Jaringan,Nadia Putri,Gedung G,4.03,Selesai
+ARP-LAN-20261060,Kabel LAN,Laboratorium Komputer,Rizky Pratama,Gedung B,1.01,Dibatalkan
+ARP-VLI-20261061,Bola Voli,Fakultas Teknik,Dewi Lestari,Gedung L,0.5,Dalam Pengiriman
+ARP-QRN-20261062,Al-Qur'an,Laboratorium Komputer,Budi Santoso,Gedung F,0.84,Diproses
+ARP-INF-20261063,Infokus,Gudang Pusat,Hendra Wijaya,Gedung B,3.81,Dibatalkan
+ARP-LAN-20261064,Kabel LAN,Unit Sarpras,Rizky Pratama,Gedung E,0.89,Diproses
+ARP-FLS-20261065,Flashdisk,Gudang Pusat,Ahmad Fauzi,Gedung J,0.17,Dalam Pengiriman
+ARP-FLS-20261066,Flashdisk,Fakultas Teknik,Siti Aminah,Gedung L,0.2,Diproses
+ARP-FLS-20261067,Flashdisk,Unit Sarpras,Hendra Wijaya,Gedung K,0.18,Dalam Pengiriman
+ARP-INF-20261068,Infokus,Fakultas Teknik,Budi Santoso,Gedung E,3.24,Diproses
+ARP-VLI-20261069,Bola Voli,Laboratorium Komputer,Hendra Wijaya,Gedung L,0.57,Selesai
+ARP-ARD-20261070,Modul Arduino,Unit Sarpras,Siti Aminah,Gedung E,0.41,Dibatalkan
+ARP-CTV-20261071,CCTV,Laboratorium Komputer,Ahmad Fauzi,Gedung E,4.84,Selesai
+ARP-RTR-20261072,Router,Biro Umum,Siti Aminah,Gedung H,1.48,Dalam Pengiriman
+ARP-FLS-20261073,Flashdisk,Biro Umum,Budi Santoso,Gedung K,0.15,Dalam Pengiriman
+ARP-QRN-20261074,Al-Qur'an,Biro Umum,Dewi Lestari,Gedung J,0.91,Dibatalkan
+ARP-ARD-20261075,Modul Arduino,Gudang Pusat,Ahmad Fauzi,Gedung B,0.13,Selesai
+ARP-VLI-20261076,Bola Voli,Gudang Pusat,Laila Rahma,Gedung C,0.5,Diproses
+ARP-HDM-20261077,Kabel HDMI,Fakultas Teknik,Hendra Wijaya,Gedung E,0.29,Selesai
+ARP-CTV-20261078,CCTV,UPT Jaringan,Ahmad Fauzi,Gedung I,3.98,Dibatalkan
+ARP-VLI-20261079,Bola Voli,Biro Umum,Hendra Wijaya,Gedung L,0.53,Diproses
+ARP-QRN-20261080,Al-Qur'an,Unit Sarpras,Ahmad Fauzi,Gedung G,1.16,Dibatalkan
+ARP-INF-20261081,Infokus,UPT Jaringan,Nadia Putri,Gedung F,4.2,Dibatalkan
+ARP-HDM-20261082,Kabel HDMI,Fakultas Teknik,Siti Aminah,Gedung F,0.52,Selesai
+ARP-INF-20261083,Infokus,Biro Umum,Rizky Pratama,Gedung K,3.01,Diproses
+ARP-CTV-20261084,CCTV,Fakultas Teknik,Dewi Lestari,Gedung E,3.94,Diproses
+ARP-LAN-20261085,Kabel LAN,Biro Umum,Siti Aminah,Gedung K,1.38,Dalam Pengiriman
+ARP-RTR-20261086,Router,Gudang Pusat,Dewi Lestari,Gedung A,1.22,Dalam Pengiriman
+ARP-VLI-20261087,Bola Voli,Biro Umum,Siti Aminah,Gedung I,0.49,Dibatalkan
+ARP-QRN-20261088,Al-Qur'an,Biro Umum,Ahmad Fauzi,Gedung A,0.67,Selesai
+ARP-HDM-20261089,Kabel HDMI,Biro Umum,Siti Aminah,Gedung D,0.68,Dibatalkan
+ARP-QRN-20261090,Al-Qur'an,Unit Sarpras,Dewi Lestari,Gedung B,0.43,Dalam Pengiriman
+ARP-VLI-20261091,Bola Voli,Fakultas Teknik,Ahmad Fauzi,Gedung H,0.57,Diproses
+ARP-SWT-20261092,Switch,Fakultas Teknik,Budi Santoso,Gedung A,1.31,Diproses
+ARP-ARD-20261093,Modul Arduino,Gudang Pusat,Laila Rahma,Gedung J,0.17,Diproses
+ARP-INF-20261094,Infokus,Gudang Pusat,Laila Rahma,Gedung J,4.5,Dalam Pengiriman
+ARP-INF-20261095,Infokus,Unit Sarpras,Hendra Wijaya,Gedung F,4.53,Dibatalkan
+ARP-LAN-20261096,Kabel LAN,Gudang Pusat,Budi Santoso,Gedung F,2.17,Dalam Pengiriman
+ARP-HDM-20261097,Kabel HDMI,UPT Jaringan,Budi Santoso,Gedung F,0.24,Selesai
+ARP-RTR-20261098,Router,Biro Umum,Budi Santoso,Gedung L,0.87,Dalam Pengiriman
+ARP-VLI-20261099,Bola Voli,Unit Sarpras,Ahmad Fauzi,Gedung C,0.33,Dibatalkan
+ARP-RTR-20261100,Router,Gudang Pusat,Laila Rahma,Gedung B,0.51,Dalam Pengiriman
+ARP-INF-20261101,Infokus,Fakultas Teknik,Rizky Pratama,Gedung G,4.23,Dibatalkan
+ARP-RTR-20261102,Router,Unit Sarpras,Budi Santoso,Gedung K,0.77,Dibatalkan
+ARP-CTV-20261103,CCTV,Unit Sarpras,Budi Santoso,Gedung J,3.92,Dalam Pengiriman
+ARP-VLI-20261104,Bola Voli,UPT Jaringan,Siti Aminah,Gedung K,0.55,Selesai
+ARP-LAN-20261105,Kabel LAN,Biro Umum,Ahmad Fauzi,Gedung I,0.97,Diproses
+ARP-QRN-20261106,Al-Qur'an,Gudang Pusat,Nadia Putri,Gedung I,0.81,Dibatalkan
+ARP-SWT-20261107,Switch,Laboratorium Komputer,Ahmad Fauzi,Gedung D,1.2,Dalam Pengiriman
+ARP-VLI-20261108,Bola Voli,Biro Umum,Budi Santoso,Gedung C,0.5,Diproses
+ARP-HDM-20261109,Kabel HDMI,Fakultas Teknik,Nadia Putri,Gedung E,0.33,Selesai
+ARP-LAN-20261110,Kabel LAN,UPT Jaringan,Laila Rahma,Gedung A,0.71,Diproses
+ARP-QRN-20261111,Al-Qur'an,Unit Sarpras,Budi Santoso,Gedung A,0.79,Diproses
+ARP-INF-20261112,Infokus,Unit Sarpras,Laila Rahma,Gedung J,3.95,Dibatalkan
+ARP-SWT-20261113,Switch,Fakultas Teknik,Nadia Putri,Gedung D,2.4,Selesai
+ARP-SWT-20261114,Switch,Gudang Pusat,Dewi Lestari,Gedung L,1.74,Dalam Pengiriman
+ARP-CTV-20261115,CCTV,Unit Sarpras,Siti Aminah,Gedung H,3.55,Diproses
+ARP-CTV-20261116,CCTV,Unit Sarpras,Dewi Lestari,Gedung J,3.09,Dibatalkan
+ARP-LAN-20261117,Kabel LAN,Unit Sarpras,Laila Rahma,Gedung L,0.89,Selesai
+ARP-ARD-20261118,Modul Arduino,Unit Sarpras,Nadia Putri,Gedung C,0.11,Diproses
+ARP-ARD-20261119,Modul Arduino,Unit Sarpras,Siti Aminah,Gedung H,0.28,Dalam Pengiriman
+ARP-LAN-20261120,Kabel LAN,Unit Sarpras,Rizky Pratama,Gedung J,0.81,Dalam Pengiriman
+ARP-FLS-20261121,Flashdisk,UPT Jaringan,Dewi Lestari,Gedung B,0.14,Dibatalkan
+ARP-SWT-20261122,Switch,UPT Jaringan,Laila Rahma,Gedung H,1.5,Dibatalkan
+ARP-SWT-20261123,Switch,Unit Sarpras,Nadia Putri,Gedung G,2.04,Dalam Pengiriman
+ARP-FLS-20261124,Flashdisk,Gudang Pusat,Hendra Wijaya,Gedung A,0.1,Dibatalkan
+ARP-QRN-20261125,Al-Qur'an,Gudang Pusat,Hendra Wijaya,Gedung I,0.72,Diproses
+ARP-VLI-20261126,Bola Voli,Biro Umum,Dewi Lestari,Gedung B,0.47,Diproses
+ARP-CTV-20261127,CCTV,Unit Sarpras,Budi Santoso,Gedung F,2.54,Diproses
+ARP-HDM-20261128,Kabel HDMI,Biro Umum,Rizky Pratama,Gedung C,0.62,Diproses
+ARP-VLI-20261129,Bola Voli,Biro Umum,Budi Santoso,Gedung L,0.42,Selesai
+ARP-VLI-20261130,Bola Voli,Fakultas Teknik,Ahmad Fauzi,Gedung K,0.32,Selesai
+ARP-QRN-20261131,Al-Qur'an,Gudang Pusat,Rizky Pratama,Gedung G,1.0,Dalam Pengiriman
+ARP-INF-20261132,Infokus,UPT Jaringan,Nadia Putri,Gedung L,4.83,Selesai
+ARP-HDM-20261133,Kabel HDMI,Gudang Pusat,Hendra Wijaya,Gedung F,0.48,Diproses
+ARP-LAN-20261134,Kabel LAN,Laboratorium Komputer,Budi Santoso,Gedung K,1.62,Diproses
+ARP-QRN-20261135,Al-Qur'an,Fakultas Teknik,Dewi Lestari,Gedung C,1.19,Dalam Pengiriman
+ARP-QRN-20261136,Al-Qur'an,Gudang Pusat,Laila Rahma,Gedung L,1.15,Dalam Pengiriman
+ARP-SWT-20261137,Switch,Laboratorium Komputer,Nadia Putri,Gedung E,1.91,Dibatalkan
+ARP-ARD-20261138,Modul Arduino,Gudang Pusat,Siti Aminah,Gedung F,0.24,Dibatalkan
+ARP-QRN-20261139,Al-Qur'an,UPT Jaringan,Siti Aminah,Gedung H,0.97,Selesai
+ARP-VLI-20261140,Bola Voli,UPT Jaringan,Nadia Putri,Gedung K,0.58,Diproses
+ARP-SWT-20261141,Switch,Biro Umum,Siti Aminah,Gedung B,1.7,Dalam Pengiriman
+ARP-ARD-20261142,Modul Arduino,Gudang Pusat,Siti Aminah,Gedung C,0.21,Dalam Pengiriman
+ARP-VLI-20261143,Bola Voli,Unit Sarpras,Dewi Lestari,Gedung I,0.59,Diproses
+ARP-ARD-20261144,Modul Arduino,Biro Umum,Budi Santoso,Gedung H,0.24,Dibatalkan
+ARP-HDM-20261145,Kabel HDMI,Laboratorium Komputer,Dewi Lestari,Gedung B,0.21,Dalam Pengiriman
+ARP-QRN-20261146,Al-Qur'an,Fakultas Teknik,Nadia Putri,Gedung G,0.86,Selesai
+ARP-VLI-20261147,Bola Voli,UPT Jaringan,Laila Rahma,Gedung H,0.39,Dalam Pengiriman
+ARP-ARD-20261148,Modul Arduino,Unit Sarpras,Rizky Pratama,Gedung D,0.29,Selesai
+ARP-HDM-20261149,Kabel HDMI,Unit Sarpras,Nadia Putri,Gedung E,0.47,Dalam Pengiriman
+ARP-FLS-20261150,Flashdisk,Unit Sarpras,Rizky Pratama,Gedung C,0.2,Dalam Pengiriman
+ARP-RTR-20261151,Router,Unit Sarpras,Siti Aminah,Gedung A,1.49,Dalam Pengiriman
+ARP-VLI-20261152,Bola Voli,Laboratorium Komputer,Nadia Putri,Gedung C,0.36,Diproses
+ARP-LAN-20261153,Kabel LAN,Laboratorium Komputer,Budi Santoso,Gedung F,1.4,Dalam Pengiriman
+ARP-QRN-20261154,Al-Qur'an,Laboratorium Komputer,Siti Aminah,Gedung A,0.72,Dibatalkan
+ARP-RTR-20261155,Router,Biro Umum,Nadia Putri,Gedung C,0.5,Selesai
+ARP-ARD-20261156,Modul Arduino,Biro Umum,Rizky Pratama,Gedung J,0.37,Dibatalkan
+ARP-LAN-20261157,Kabel LAN,Fakultas Teknik,Siti Aminah,Gedung L,1.46,Diproses
+ARP-RTR-20261158,Router,Fakultas Teknik,Siti Aminah,Gedung E,0.52,Dalam Pengiriman
+ARP-VLI-20261159,Bola Voli,Laboratorium Komputer,Siti Aminah,Gedung F,0.32,Dalam Pengiriman
+ARP-FLS-20261160,Flashdisk,UPT Jaringan,Dewi Lestari,Gedung E,0.12,Diproses
+ARP-QRN-20261161,Al-Qur'an,Biro Umum,Siti Aminah,Gedung I,0.72,Dibatalkan
+ARP-LAN-20261162,Kabel LAN,UPT Jaringan,Ahmad Fauzi,Gedung K,1.22,Dalam Pengiriman
+ARP-CTV-20261163,CCTV,Laboratorium Komputer,Hendra Wijaya,Gedung F,1.54,Selesai
+ARP-LAN-20261164,Kabel LAN,Laboratorium Komputer,Laila Rahma,Gedung I,0.68,Dibatalkan
+ARP-CTV-20261165,CCTV,Biro Umum,Rizky Pratama,Gedung C,4.32,Dibatalkan
+ARP-CTV-20261166,CCTV,Unit Sarpras,Siti Aminah,Gedung C,2.23,Dibatalkan
+ARP-QRN-20261167,Al-Qur'an,Laboratorium Komputer,Siti Aminah,Gedung J,1.0,Diproses
+ARP-HDM-20261168,Kabel HDMI,Biro Umum,Rizky Pratama,Gedung G,0.3,Dibatalkan
+ARP-FLS-20261169,Flashdisk,Unit Sarpras,Dewi Lestari,Gedung C,0.18,Selesai
+ARP-QRN-20261170,Al-Qur'an,Biro Umum,Ahmad Fauzi,Gedung E,1.07,Selesai
+ARP-VLI-20261171,Bola Voli,UPT Jaringan,Laila Rahma,Gedung D,0.31,Diproses
+ARP-RTR-20261172,Router,Laboratorium Komputer,Rizky Pratama,Gedung K,1.33,Dibatalkan
+ARP-INF-20261173,Infokus,Fakultas Teknik,Rizky Pratama,Gedung G,2.95,Dalam Pengiriman
+ARP-HDM-20261174,Kabel HDMI,Gudang Pusat,Rizky Pratama,Gedung H,0.8,Diproses
+ARP-FLS-20261175,Flashdisk,Fakultas Teknik,Nadia Putri,Gedung J,0.15,Dibatalkan
+ARP-ARD-20261176,Modul Arduino,Fakultas Teknik,Laila Rahma,Gedung L,0.43,Selesai
+ARP-QRN-20261177,Al-Qur'an,Fakultas Teknik,Ahmad Fauzi,Gedung E,0.53,Diproses
+ARP-RTR-20261178,Router,Laboratorium Komputer,Laila Rahma,Gedung L,0.64,Dalam Pengiriman
+ARP-HDM-20261179,Kabel HDMI,Laboratorium Komputer,Nadia Putri,Gedung G,0.58,Selesai
+ARP-HDM-20261180,Kabel HDMI,Laboratorium Komputer,Rizky Pratama,Gedung I,0.58,Diproses
+ARP-QRN-20261181,Al-Qur'an,Unit Sarpras,Budi Santoso,Gedung B,0.88,Dalam Pengiriman
+ARP-QRN-20261182,Al-Qur'an,Laboratorium Komputer,Nadia Putri,Gedung K,1.04,Selesai
+ARP-LAN-20261183,Kabel LAN,Gudang Pusat,Nadia Putri,Gedung C,0.53,Selesai
+ARP-LAN-20261184,Kabel LAN,Biro Umum,Hendra Wijaya,Gedung F,2.34,Dalam Pengiriman
+ARP-INF-20261185,Infokus,Unit Sarpras,Budi Santoso,Gedung I,3.05,Dalam Pengiriman
+ARP-QRN-20261186,Al-Qur'an,UPT Jaringan,Siti Aminah,Gedung G,0.77,Diproses
+ARP-INF-20261187,Infokus,Unit Sarpras,Ahmad Fauzi,Gedung H,3.37,Selesai
+ARP-RTR-20261188,Router,Biro Umum,Nadia Putri,Gedung C,1.21,Diproses
+ARP-INF-20261189,Infokus,Unit Sarpras,Budi Santoso,Gedung L,2.86,Dalam Pengiriman
+ARP-ARD-20261190,Modul Arduino,Unit Sarpras,Dewi Lestari,Gedung C,0.49,Dibatalkan
+ARP-INF-20261191,Infokus,Gudang Pusat,Ahmad Fauzi,Gedung H,4.39,Diproses
+ARP-SWT-20261192,Switch,Gudang Pusat,Ahmad Fauzi,Gedung K,1.92,Diproses
+ARP-VLI-20261193,Bola Voli,Gudang Pusat,Rizky Pratama,Gedung A,0.32,Diproses
+ARP-INF-20261194,Infokus,Gudang Pusat,Dewi Lestari,Gedung J,4.75,Dalam Pengiriman
+ARP-LAN-20261195,Kabel LAN,Gudang Pusat,Siti Aminah,Gedung C,2.19,Selesai
+ARP-FLS-20261196,Flashdisk,Laboratorium Komputer,Nadia Putri,Gedung C,0.19,Dalam Pengiriman
+ARP-QRN-20261197,Al-Qur'an,UPT Jaringan,Siti Aminah,Gedung B,1.06,Diproses
+ARP-QRN-20261198,Al-Qur'an,Unit Sarpras,Dewi Lestari,Gedung E,0.54,Diproses
+ARP-INF-20261199,Infokus,Unit Sarpras,Laila Rahma,Gedung F,4.25,Dalam Pengiriman
+ARP-VLI-20261200,Bola Voli,Fakultas Teknik,Siti Aminah,Gedung C,0.55,Dibatalkan
+ARP-CTV-20261201,CCTV,Unit Sarpras,Dewi Lestari,Gedung G,1.89,Selesai
+ARP-INF-20261202,Infokus,Biro Umum,Siti Aminah,Gedung I,2.84,Selesai
+ARP-ARD-20261203,Modul Arduino,UPT Jaringan,Ahmad Fauzi,Gedung B,0.23,Diproses
+ARP-CTV-20261204,CCTV,Laboratorium Komputer,Laila Rahma,Gedung J,4.08,Dibatalkan
+ARP-SWT-20261205,Switch,UPT Jaringan,Hendra Wijaya,Gedung E,2.77,Dibatalkan
+ARP-SWT-20261206,Switch,Gudang Pusat,Laila Rahma,Gedung K,1.66,Diproses
+ARP-VLI-20261207,Bola Voli,Fakultas Teknik,Siti Aminah,Gedung G,0.43,Diproses
+ARP-INF-20261208,Infokus,Unit Sarpras,Hendra Wijaya,Gedung G,4.24,Diproses
+ARP-RTR-20261209,Router,Gudang Pusat,Nadia Putri,Gedung D,0.84,Dibatalkan
+ARP-INF-20261210,Infokus,Unit Sarpras,Hendra Wijaya,Gedung L,3.75,Selesai
+ARP-CTV-20261211,CCTV,Laboratorium Komputer,Laila Rahma,Gedung K,3.61,Dibatalkan
+ARP-VLI-20261212,Bola Voli,UPT Jaringan,Rizky Pratama,Gedung C,0.53,Diproses
+ARP-INF-20261213,Infokus,Laboratorium Komputer,Laila Rahma,Gedung H,3.08,Dalam Pengiriman
+ARP-HDM-20261214,Kabel HDMI,Gudang Pusat,Ahmad Fauzi,Gedung B,0.5,Diproses
+ARP-RTR-20261215,Router,Biro Umum,Nadia Putri,Gedung C,0.8,Diproses
+ARP-INF-20261216,Infokus,Fakultas Teknik,Laila Rahma,Gedung H,3.0,Dibatalkan
+ARP-VLI-20261217,Bola Voli,UPT Jaringan,Rizky Pratama,Gedung I,0.4,Diproses
+ARP-HDM-20261218,Kabel HDMI,Biro Umum,Siti Aminah,Gedung G,0.47,Dibatalkan
+ARP-VLI-20261219,Bola Voli,Biro Umum,Ahmad Fauzi,Gedung A,0.35,Selesai
+ARP-RTR-20261220,Router,Biro Umum,Hendra Wijaya,Gedung C,0.81,Dibatalkan
+ARP-VLI-20261221,Bola Voli,Gudang Pusat,Laila Rahma,Gedung K,0.47,Dibatalkan
+ARP-VLI-20261222,Bola Voli,UPT Jaringan,Budi Santoso,Gedung I,0.32,Selesai
+ARP-VLI-20261223,Bola Voli,UPT Jaringan,Hendra Wijaya,Gedung J,0.5,Selesai
+ARP-LAN-20261224,Kabel LAN,Gudang Pusat,Ahmad Fauzi,Gedung J,0.59,Selesai
+ARP-LAN-20261225,Kabel LAN,Fakultas Teknik,Ahmad Fauzi,Gedung K,1.18,Diproses
+ARP-CTV-20261226,CCTV,Laboratorium Komputer,Nadia Putri,Gedung G,2.73,Dalam Pengiriman
+ARP-SWT-20261227,Switch,Unit Sarpras,Rizky Pratama,Gedung J,1.15,Diproses
+ARP-ARD-20261228,Modul Arduino,Gudang Pusat,Nadia Putri,Gedung C,0.11,Selesai
+ARP-HDM-20261229,Kabel HDMI,Biro Umum,Hendra Wijaya,Gedung J,0.51,Dibatalkan
+ARP-ARD-20261230,Modul Arduino,Gudang Pusat,Laila Rahma,Gedung J,0.11,Selesai
+ARP-CTV-20261231,CCTV,UPT Jaringan,Hendra Wijaya,Gedung F,3.5,Dibatalkan
+ARP-INF-20261232,Infokus,Fakultas Teknik,Dewi Lestari,Gedung F,3.74,Selesai
+ARP-RTR-20261233,Router,UPT Jaringan,Rizky Pratama,Gedung F,1.47,Dalam Pengiriman
+ARP-VLI-20261234,Bola Voli,Fakultas Teknik,Siti Aminah,Gedung I,0.36,Selesai
+ARP-HDM-20261235,Kabel HDMI,Laboratorium Komputer,Hendra Wijaya,Gedung D,0.57,Diproses
+ARP-FLS-20261236,Flashdisk,Gudang Pusat,Nadia Putri,Gedung E,0.11,Dibatalkan
+ARP-CTV-20261237,CCTV,Unit Sarpras,Nadia Putri,Gedung B,3.78,Selesai
+ARP-QRN-20261238,Al-Qur'an,Laboratorium Komputer,Hendra Wijaya,Gedung K,0.83,Dalam Pengiriman
+ARP-CTV-20261239,CCTV,Biro Umum,Rizky Pratama,Gedung J,3.3,Dalam Pengiriman
+ARP-HDM-20261240,Kabel HDMI,Fakultas Teknik,Budi Santoso,Gedung J,0.5,Dibatalkan
+ARP-ARD-20261241,Modul Arduino,Fakultas Teknik,Hendra Wijaya,Gedung J,0.39,Diproses
+ARP-QRN-20261242,Al-Qur'an,Unit Sarpras,Nadia Putri,Gedung H,0.52,Dalam Pengiriman
+ARP-ARD-20261243,Modul Arduino,Biro Umum,Hendra Wijaya,Gedung F,0.44,Diproses
+ARP-SWT-20261244,Switch,Biro Umum,Rizky Pratama,Gedung E,2.16,Selesai
+ARP-FLS-20261245,Flashdisk,Unit Sarpras,Hendra Wijaya,Gedung D,0.11,Dalam Pengiriman
+ARP-HDM-20261246,Kabel HDMI,Unit Sarpras,Rizky Pratama,Gedung H,0.49,Dibatalkan
+ARP-CTV-20261247,CCTV,Fakultas Teknik,Ahmad Fauzi,Gedung D,2.06,Dalam Pengiriman
+ARP-HDM-20261248,Kabel HDMI,Laboratorium Komputer,Rizky Pratama,Gedung K,0.53,Diproses
+ARP-VLI-20261249,Bola Voli,Gudang Pusat,Ahmad Fauzi,Gedung B,0.39,Selesai
+ARP-INF-20261250,Infokus,Biro Umum,Nadia Putri,Gedung K,4.14,Diproses
+ARP-CTV-20261251,CCTV,Fakultas Teknik,Budi Santoso,Gedung D,1.89,Diproses
+ARP-QRN-20261252,Al-Qur'an,Fakultas Teknik,Rizky Pratama,Gedung H,1.11,Dalam Pengiriman
+ARP-FLS-20261253,Flashdisk,Gudang Pusat,Nadia Putri,Gedung F,0.18,Dibatalkan
+ARP-SWT-20261254,Switch,Biro Umum,Dewi Lestari,Gedung C,1.19,Dalam Pengiriman
+ARP-ARD-20261255,Modul Arduino,Biro Umum,Hendra Wijaya,Gedung E,0.45,Diproses
+ARP-VLI-20261256,Bola Voli,UPT Jaringan,Nadia Putri,Gedung L,0.58,Selesai
+ARP-QRN-20261257,Al-Qur'an,Biro Umum,Laila Rahma,Gedung K,0.6,Selesai
+ARP-RTR-20261258,Router,Laboratorium Komputer,Laila Rahma,Gedung L,0.87,Selesai
+ARP-HDM-20261259,Kabel HDMI,Fakultas Teknik,Ahmad Fauzi,Gedung L,0.6,Diproses
+ARP-SWT-20261260,Switch,Laboratorium Komputer,Hendra Wijaya,Gedung E,2.15,Selesai
+ARP-INF-20261261,Infokus,UPT Jaringan,Dewi Lestari,Gedung H,3.47,Dibatalkan
+ARP-ARD-20261262,Modul Arduino,Laboratorium Komputer,Siti Aminah,Gedung D,0.22,Dalam Pengiriman
+ARP-VLI-20261263,Bola Voli,Fakultas Teknik,Nadia Putri,Gedung K,0.42,Diproses
+ARP-ARD-20261264,Modul Arduino,Gudang Pusat,Laila Rahma,Gedung H,0.39,Selesai
+ARP-CTV-20261265,CCTV,Gudang Pusat,Budi Santoso,Gedung L,2.41,Diproses
+ARP-LAN-20261266,Kabel LAN,Biro Umum,Nadia Putri,Gedung H,1.89,Diproses
+ARP-RTR-20261267,Router,Fakultas Teknik,Laila Rahma,Gedung K,0.64,Dibatalkan
+ARP-SWT-20261268,Switch,Fakultas Teknik,Rizky Pratama,Gedung F,2.04,Diproses
+ARP-RTR-20261269,Router,Unit Sarpras,Budi Santoso,Gedung J,1.19,Selesai
+ARP-VLI-20261270,Bola Voli,Biro Umum,Budi Santoso,Gedung E,0.35,Selesai
+ARP-ARD-20261271,Modul Arduino,Unit Sarpras,Siti Aminah,Gedung G,0.25,Dibatalkan
+ARP-CTV-20261272,CCTV,UPT Jaringan,Dewi Lestari,Gedung A,4.82,Dalam Pengiriman
+ARP-INF-20261273,Infokus,Biro Umum,Dewi Lestari,Gedung E,4.25,Dalam Pengiriman
+ARP-HDM-20261274,Kabel HDMI,Biro Umum,Hendra Wijaya,Gedung J,0.36,Diproses
+ARP-LAN-20261275,Kabel LAN,Unit Sarpras,Siti Aminah,Gedung A,1.94,Dibatalkan
+ARP-VLI-20261276,Bola Voli,Fakultas Teknik,Laila Rahma,Gedung B,0.37,Dalam Pengiriman
+ARP-SWT-20261277,Switch,Laboratorium Komputer,Rizky Pratama,Gedung L,1.89,Dalam Pengiriman
+ARP-CTV-20261278,CCTV,Unit Sarpras,Dewi Lestari,Gedung E,4.04,Dalam Pengiriman
+ARP-CTV-20261279,CCTV,Unit Sarpras,Hendra Wijaya,Gedung C,1.6,Selesai
+ARP-SWT-20261280,Switch,UPT Jaringan,Laila Rahma,Gedung D,1.67,Dibatalkan
+ARP-INF-20261281,Infokus,Gudang Pusat,Laila Rahma,Gedung C,4.68,Dibatalkan
+ARP-SWT-20261282,Switch,Fakultas Teknik,Hendra Wijaya,Gedung L,1.76,Selesai
+ARP-INF-20261283,Infokus,Gudang Pusat,Ahmad Fauzi,Gedung A,3.33,Dalam Pengiriman
+ARP-VLI-20261284,Bola Voli,Laboratorium Komputer,Ahmad Fauzi,Gedung A,0.38,Dibatalkan
+ARP-ARD-20261285,Modul Arduino,Biro Umum,Nadia Putri,Gedung C,0.49,Diproses
+ARP-FLS-20261286,Flashdisk,Unit Sarpras,Rizky Pratama,Gedung C,0.15,Selesai
+ARP-VLI-20261287,Bola Voli,Unit Sarpras,Siti Aminah,Gedung F,0.51,Dibatalkan
+ARP-RTR-20261288,Router,Laboratorium Komputer,Siti Aminah,Gedung F,0.54,Dalam Pengiriman
+ARP-VLI-20261289,Bola Voli,Laboratorium Komputer,Nadia Putri,Gedung G,0.38,Selesai
+ARP-FLS-20261290,Flashdisk,Laboratorium Komputer,Nadia Putri,Gedung G,0.19,Selesai
+ARP-VLI-20261291,Bola Voli,Unit Sarpras,Laila Rahma,Gedung A,0.36,Diproses
+ARP-SWT-20261292,Switch,Unit Sarpras,Ahmad Fauzi,Gedung H,1.47,Dibatalkan
+ARP-CTV-20261293,CCTV,Gudang Pusat,Laila Rahma,Gedung A,3.05,Dibatalkan
+ARP-VLI-20261294,Bola Voli,Biro Umum,Siti Aminah,Gedung L,0.56,Diproses
+ARP-LAN-20261295,Kabel LAN,Gudang Pusat,Dewi Lestari,Gedung E,0.86,Dalam Pengiriman
+ARP-QRN-20261296,Al-Qur'an,Laboratorium Komputer,Dewi Lestari,Gedung J,1.2,Diproses
+ARP-QRN-20261297,Al-Qur'an,UPT Jaringan,Budi Santoso,Gedung G,1.14,Dalam Pengiriman
+ARP-VLI-20261298,Bola Voli,Fakultas Teknik,Siti Aminah,Gedung F,0.31,Diproses
+ARP-CTV-20261299,CCTV,Laboratorium Komputer,Siti Aminah,Gedung F,2.04,Diproses
+ARP-VLI-20261300,Bola Voli,Fakultas Teknik,Laila Rahma,Gedung H,0.49,Selesai
+ARP-FLS-20261301,Flashdisk,Fakultas Teknik,Ahmad Fauzi,Gedung F,0.2,Dibatalkan
+ARP-LAN-20261302,Kabel LAN,Fakultas Teknik,Budi Santoso,Gedung D,2.23,Selesai
+ARP-LAN-20261303,Kabel LAN,Gudang Pusat,Siti Aminah,Gedung I,2.4,Dibatalkan
+ARP-INF-20261304,Infokus,Biro Umum,Rizky Pratama,Gedung C,3.1,Dibatalkan
+ARP-INF-20261305,Infokus,Gudang Pusat,Dewi Lestari,Gedung C,3.47,Dibatalkan
+ARP-ARD-20261306,Modul Arduino,Fakultas Teknik,Budi Santoso,Gedung B,0.22,Dibatalkan
+ARP-ARD-20261307,Modul Arduino,Fakultas Teknik,Budi Santoso,Gedung F,0.37,Selesai
+ARP-QRN-20261308,Al-Qur'an,Unit Sarpras,Laila Rahma,Gedung H,1.11,Dibatalkan
+ARP-ARD-20261309,Modul Arduino,UPT Jaringan,Hendra Wijaya,Gedung B,0.4,Selesai
+ARP-FLS-20261310,Flashdisk,Unit Sarpras,Hendra Wijaya,Gedung K,0.14,Diproses
+ARP-QRN-20261311,Al-Qur'an,Laboratorium Komputer,Laila Rahma,Gedung K,0.58,Dalam Pengiriman
+ARP-VLI-20261312,Bola Voli,UPT Jaringan,Siti Aminah,Gedung E,0.44,Diproses
+ARP-VLI-20261313,Bola Voli,Laboratorium Komputer,Budi Santoso,Gedung C,0.51,Selesai
+ARP-SWT-20261314,Switch,UPT Jaringan,Hendra Wijaya,Gedung E,2.02,Diproses
+ARP-HDM-20261315,Kabel HDMI,UPT Jaringan,Siti Aminah,Gedung I,0.45,Diproses
+ARP-VLI-20261316,Bola Voli,Fakultas Teknik,Rizky Pratama,Gedung F,0.38,Diproses
+ARP-QRN-20261317,Al-Qur'an,Gudang Pusat,Siti Aminah,Gedung L,0.93,Dalam Pengiriman
+ARP-RTR-20261318,Router,Biro Umum,Ahmad Fauzi,Gedung B,0.92,Selesai
+ARP-LAN-20261319,Kabel LAN,UPT Jaringan,Laila Rahma,Gedung K,1.4,Selesai
+ARP-LAN-20261320,Kabel LAN,Unit Sarpras,Dewi Lestari,Gedung C,0.66,Selesai
+ARP-INF-20261321,Infokus,Biro Umum,Ahmad Fauzi,Gedung A,3.49,Diproses
+ARP-RTR-20261322,Router,Fakultas Teknik,Laila Rahma,Gedung H,1.19,Dibatalkan
+ARP-ARD-20261323,Modul Arduino,UPT Jaringan,Nadia Putri,Gedung L,0.37,Dibatalkan
+ARP-ARD-20261324,Modul Arduino,Gudang Pusat,Budi Santoso,Gedung C,0.11,Diproses
+ARP-HDM-20261325,Kabel HDMI,Fakultas Teknik,Dewi Lestari,Gedung A,0.33,Dalam Pengiriman
+ARP-SWT-20261326,Switch,Biro Umum,Dewi Lestari,Gedung B,1.54,Dibatalkan
+ARP-RTR-20261327,Router,Biro Umum,Hendra Wijaya,Gedung A,0.62,Dalam Pengiriman
+ARP-VLI-20261328,Bola Voli,Biro Umum,Laila Rahma,Gedung A,0.56,Dalam Pengiriman
+ARP-SWT-20261329,Switch,Laboratorium Komputer,Hendra Wijaya,Gedung A,1.6,Diproses
+ARP-CTV-20261330,CCTV,Biro Umum,Laila Rahma,Gedung L,3.53,Selesai
+ARP-HDM-20261331,Kabel HDMI,Biro Umum,Hendra Wijaya,Gedung H,0.51,Dibatalkan
+ARP-SWT-20261332,Switch,Fakultas Teknik,Ahmad Fauzi,Gedung I,1.03,Selesai
+ARP-QRN-20261333,Al-Qur'an,Gudang Pusat,Rizky Pratama,Gedung K,0.73,Dibatalkan
+ARP-INF-20261334,Infokus,Biro Umum,Nadia Putri,Gedung H,4.24,Diproses
+ARP-RTR-20261335,Router,Laboratorium Komputer,Dewi Lestari,Gedung H,0.84,Dalam Pengiriman
+ARP-QRN-20261336,Al-Qur'an,Unit Sarpras,Nadia Putri,Gedung J,1.08,Dibatalkan
+ARP-RTR-20261337,Router,Laboratorium Komputer,Hendra Wijaya,Gedung G,1.33,Selesai
+ARP-VLI-20261338,Bola Voli,Unit Sarpras,Dewi Lestari,Gedung E,0.51,Diproses
+ARP-VLI-20261339,Bola Voli,Unit Sarpras,Budi Santoso,Gedung D,0.35,Dibatalkan
+ARP-INF-20261340,Infokus,Biro Umum,Laila Rahma,Gedung E,3.09,Diproses
+ARP-HDM-20261341,Kabel HDMI,Laboratorium Komputer,Rizky Pratama,Gedung F,0.61,Dalam Pengiriman
+ARP-QRN-20261342,Al-Qur'an,Gudang Pusat,Siti Aminah,Gedung F,0.74,Dalam Pengiriman
+ARP-INF-20261343,Infokus,UPT Jaringan,Dewi Lestari,Gedung H,3.14,Selesai
+ARP-LAN-20261344,Kabel LAN,Gudang Pusat,Rizky Pratama,Gedung C,2.21,Diproses
+ARP-HDM-20261345,Kabel HDMI,Biro Umum,Laila Rahma,Gedung B,0.78,Diproses
+ARP-QRN-20261346,Al-Qur'an,Gudang Pusat,Siti Aminah,Gedung C,0.9,Dalam Pengiriman
+ARP-LAN-20261347,Kabel LAN,Unit Sarpras,Rizky Pratama,Gedung L,1.38,Dibatalkan
+ARP-INF-20261348,Infokus,Unit Sarpras,Nadia Putri,Gedung F,4.55,Diproses
+ARP-SWT-20261349,Switch,Biro Umum,Hendra Wijaya,Gedung A,1.44,Dibatalkan
+ARP-LAN-20261350,Kabel LAN,Laboratorium Komputer,Budi Santoso,Gedung B,1.03,Dibatalkan
+ARP-LAN-20261351,Kabel LAN,Fakultas Teknik,Dewi Lestari,Gedung C,2.01,Dibatalkan
+ARP-SWT-20261352,Switch,Unit Sarpras,Hendra Wijaya,Gedung G,2.65,Dibatalkan
+ARP-QRN-20261353,Al-Qur'an,Fakultas Teknik,Nadia Putri,Gedung A,0.75,Diproses
+ARP-QRN-20261354,Al-Qur'an,Gudang Pusat,Siti Aminah,Gedung F,0.65,Dalam Pengiriman
+ARP-CTV-20261355,CCTV,Gudang Pusat,Hendra Wijaya,Gedung A,3.81,Dalam Pengiriman
+ARP-FLS-20261356,Flashdisk,Gudang Pusat,Rizky Pratama,Gedung G,0.14,Selesai
+ARP-LAN-20261357,Kabel LAN,Laboratorium Komputer,Ahmad Fauzi,Gedung E,2.3,Dalam Pengiriman
+ARP-CTV-20261358,CCTV,Biro Umum,Dewi Lestari,Gedung I,3.69,Dibatalkan
+ARP-LAN-20261359,Kabel LAN,Fakultas Teknik,Hendra Wijaya,Gedung D,2.26,Diproses
+ARP-HDM-20261360,Kabel HDMI,UPT Jaringan,Nadia Putri,Gedung G,0.64,Dalam Pengiriman
+ARP-QRN-20261361,Al-Qur'an,UPT Jaringan,Rizky Pratama,Gedung D,0.47,Selesai
+ARP-QRN-20261362,Al-Qur'an,Laboratorium Komputer,Budi Santoso,Gedung A,0.42,Selesai
+ARP-SWT-20261363,Switch,Laboratorium Komputer,Hendra Wijaya,Gedung I,1.2,Diproses
+ARP-LAN-20261364,Kabel LAN,Laboratorium Komputer,Nadia Putri,Gedung B,0.6,Diproses
+ARP-VLI-20261365,Bola Voli,Laboratorium Komputer,Ahmad Fauzi,Gedung H,0.4,Dalam Pengiriman
+ARP-FLS-20261366,Flashdisk,UPT Jaringan,Dewi Lestari,Gedung F,0.13,Dalam Pengiriman
+ARP-CTV-20261367,CCTV,UPT Jaringan,Dewi Lestari,Gedung B,2.65,Dalam Pengiriman
+ARP-LAN-20261368,Kabel LAN,Biro Umum,Siti Aminah,Gedung C,1.92,Dibatalkan
+ARP-INF-20261369,Infokus,Gudang Pusat,Ahmad Fauzi,Gedung G,4.72,Dibatalkan
+ARP-SWT-20261370,Switch,Biro Umum,Siti Aminah,Gedung F,2.22,Dibatalkan
+ARP-FLS-20261371,Flashdisk,UPT Jaringan,Hendra Wijaya,Gedung E,0.16,Dibatalkan
+ARP-VLI-20261372,Bola Voli,Fakultas Teknik,Laila Rahma,Gedung L,0.59,Dalam Pengiriman
+ARP-RTR-20261373,Router,UPT Jaringan,Budi Santoso,Gedung H,1.21,Dalam Pengiriman
+ARP-QRN-20261374,Al-Qur'an,UPT Jaringan,Siti Aminah,Gedung L,0.57,Dibatalkan
+ARP-HDM-20261375,Kabel HDMI,Fakultas Teknik,Budi Santoso,Gedung I,0.42,Diproses
+ARP-FLS-20261376,Flashdisk,Biro Umum,Siti Aminah,Gedung B,0.14,Selesai
+ARP-HDM-20261377,Kabel HDMI,UPT Jaringan,Budi Santoso,Gedung B,0.42,Selesai
+ARP-ARD-20261378,Modul Arduino,Laboratorium Komputer,Laila Rahma,Gedung A,0.42,Dalam Pengiriman
+ARP-FLS-20261379,Flashdisk,Biro Umum,Ahmad Fauzi,Gedung E,0.19,Dalam Pengiriman
+ARP-RTR-20261380,Router,Fakultas Teknik,Laila Rahma,Gedung A,0.62,Selesai
+ARP-INF-20261381,Infokus,Gudang Pusat,Hendra Wijaya,Gedung H,3.93,Dibatalkan
+ARP-LAN-20261382,Kabel LAN,Biro Umum,Laila Rahma,Gedung L,2.17,Dalam Pengiriman
+ARP-RTR-20261383,Router,UPT Jaringan,Laila Rahma,Gedung H,1.17,Dalam Pengiriman
+ARP-LAN-20261384,Kabel LAN,Gudang Pusat,Hendra Wijaya,Gedung G,0.97,Dibatalkan
+ARP-LAN-20261385,Kabel LAN,UPT Jaringan,Ahmad Fauzi,Gedung K,2.28,Selesai
+ARP-INF-20261386,Infokus,Unit Sarpras,Ahmad Fauzi,Gedung J,4.08,Selesai
+ARP-QRN-20261387,Al-Qur'an,Fakultas Teknik,Siti Aminah,Gedung K,0.85,Dalam Pengiriman
+ARP-FLS-20261388,Flashdisk,UPT Jaringan,Ahmad Fauzi,Gedung J,0.15,Dibatalkan
+ARP-QRN-20261389,Al-Qur'an,Gudang Pusat,Siti Aminah,Gedung K,1.15,Dalam Pengiriman
+ARP-HDM-20261390,Kabel HDMI,Laboratorium Komputer,Dewi Lestari,Gedung D,0.7,Dibatalkan
+ARP-INF-20261391,Infokus,UPT Jaringan,Nadia Putri,Gedung G,3.97,Dibatalkan
+ARP-HDM-20261392,Kabel HDMI,Laboratorium Komputer,Hendra Wijaya,Gedung C,0.45,Selesai
+ARP-CTV-20261393,CCTV,Laboratorium Komputer,Siti Aminah,Gedung B,4.93,Dalam Pengiriman
+ARP-ARD-20261394,Modul Arduino,Unit Sarpras,Budi Santoso,Gedung E,0.41,Dalam Pengiriman
+ARP-ARD-20261395,Modul Arduino,Biro Umum,Budi Santoso,Gedung A,0.35,Selesai
+ARP-RTR-20261396,Router,Gudang Pusat,Ahmad Fauzi,Gedung E,0.89,Selesai
+ARP-RTR-20261397,Router,Biro Umum,Nadia Putri,Gedung E,0.88,Diproses
+ARP-HDM-20261398,Kabel HDMI,Unit Sarpras,Dewi Lestari,Gedung J,0.55,Dibatalkan
+ARP-QRN-20261399,Al-Qur'an,UPT Jaringan,Hendra Wijaya,Gedung B,0.62,Selesai
+ARP-VLI-20261400,Bola Voli,UPT Jaringan,Hendra Wijaya,Gedung B,0.45,Dibatalkan
+ARP-SWT-20261401,Switch,Gudang Pusat,Rizky Pratama,Gedung I,2.73,Diproses
+ARP-SWT-20261402,Switch,UPT Jaringan,Budi Santoso,Gedung E,2.02,Dibatalkan
+ARP-INF-20261403,Infokus,Fakultas Teknik,Dewi Lestari,Gedung C,3.43,Dalam Pengiriman
+ARP-SWT-20261404,Switch,UPT Jaringan,Hendra Wijaya,Gedung I,1.81,Diproses
+ARP-VLI-20261405,Bola Voli,UPT Jaringan,Rizky Pratama,Gedung K,0.59,Diproses
+ARP-HDM-20261406,Kabel HDMI,Biro Umum,Rizky Pratama,Gedung J,0.35,Dibatalkan
+ARP-LAN-20261407,Kabel LAN,Fakultas Teknik,Dewi Lestari,Gedung J,2.18,Selesai
+ARP-HDM-20261408,Kabel HDMI,Unit Sarpras,Siti Aminah,Gedung E,0.25,Diproses
+ARP-RTR-20261409,Router,Fakultas Teknik,Rizky Pratama,Gedung G,0.71,Selesai
+ARP-LAN-20261410,Kabel LAN,Fakultas Teknik,Rizky Pratama,Gedung L,1.41,Dalam Pengiriman
+ARP-LAN-20261411,Kabel LAN,Laboratorium Komputer,Dewi Lestari,Gedung H,2.42,Selesai
+ARP-HDM-20261412,Kabel HDMI,Fakultas Teknik,Budi Santoso,Gedung K,0.75,Dibatalkan
+ARP-HDM-20261413,Kabel HDMI,Gudang Pusat,Budi Santoso,Gedung G,0.53,Dibatalkan
+ARP-CTV-20261414,CCTV,UPT Jaringan,Siti Aminah,Gedung K,3.78,Diproses
+ARP-VLI-20261415,Bola Voli,Fakultas Teknik,Siti Aminah,Gedung F,0.59,Dibatalkan
+ARP-FLS-20261416,Flashdisk,Laboratorium Komputer,Hendra Wijaya,Gedung C,0.18,Diproses
+ARP-INF-20261417,Infokus,Biro Umum,Nadia Putri,Gedung D,3.61,Dalam Pengiriman
+ARP-HDM-20261418,Kabel HDMI,Laboratorium Komputer,Nadia Putri,Gedung D,0.25,Selesai
+ARP-SWT-20261419,Switch,Unit Sarpras,Laila Rahma,Gedung F,1.07,Dibatalkan
+ARP-FLS-20261420,Flashdisk,Unit Sarpras,Ahmad Fauzi,Gedung D,0.2,Dibatalkan
+ARP-INF-20261421,Infokus,Laboratorium Komputer,Laila Rahma,Gedung C,3.88,Dalam Pengiriman
+ARP-INF-20261422,Infokus,UPT Jaringan,Budi Santoso,Gedung L,2.66,Selesai
+ARP-FLS-20261423,Flashdisk,Unit Sarpras,Rizky Pratama,Gedung D,0.18,Diproses
+ARP-QRN-20261424,Al-Qur'an,UPT Jaringan,Rizky Pratama,Gedung K,0.85,Dibatalkan
+ARP-HDM-20261425,Kabel HDMI,Biro Umum,Ahmad Fauzi,Gedung F,0.46,Dibatalkan
+ARP-ARD-20261426,Modul Arduino,Gudang Pusat,Laila Rahma,Gedung H,0.24,Diproses
+ARP-SWT-20261427,Switch,Gudang Pusat,Rizky Pratama,Gedung G,1.96,Selesai
+ARP-HDM-20261428,Kabel HDMI,Biro Umum,Dewi Lestari,Gedung F,0.25,Diproses
+ARP-SWT-20261429,Switch,Fakultas Teknik,Hendra Wijaya,Gedung B,2.65,Dalam Pengiriman
+ARP-RTR-20261430,Router,Laboratorium Komputer,Rizky Pratama,Gedung B,1.13,Diproses
+ARP-HDM-20261431,Kabel HDMI,Biro Umum,Hendra Wijaya,Gedung A,0.56,Selesai
+ARP-ARD-20261432,Modul Arduino,Unit Sarpras,Siti Aminah,Gedung H,0.2,Selesai
+ARP-HDM-20261433,Kabel HDMI,Laboratorium Komputer,Dewi Lestari,Gedung B,0.67,Dibatalkan
+ARP-INF-20261434,Infokus,Fakultas Teknik,Laila Rahma,Gedung J,2.81,Diproses
+ARP-HDM-20261435,Kabel HDMI,Biro Umum,Nadia Putri,Gedung L,0.24,Dalam Pengiriman
+ARP-HDM-20261436,Kabel HDMI,Biro Umum,Ahmad Fauzi,Gedung E,0.57,Dibatalkan
+ARP-INF-20261437,Infokus,Gudang Pusat,Ahmad Fauzi,Gedung I,2.63,Dibatalkan
+ARP-CTV-20261438,CCTV,Gudang Pusat,Hendra Wijaya,Gedung D,4.53,Diproses
+ARP-VLI-20261439,Bola Voli,Biro Umum,Laila Rahma,Gedung G,0.56,Diproses
+ARP-LAN-20261440,Kabel LAN,Fakultas Teknik,Ahmad Fauzi,Gedung H,1.53,Dalam Pengiriman
+ARP-INF-20261441,Infokus,Gudang Pusat,Ahmad Fauzi,Gedung J,4.28,Dalam Pengiriman
+ARP-FLS-20261442,Flashdisk,Unit Sarpras,Rizky Pratama,Gedung F,0.14,Dibatalkan
+ARP-RTR-20261443,Router,Unit Sarpras,Budi Santoso,Gedung A,0.56,Selesai
+ARP-FLS-20261444,Flashdisk,Biro Umum,Nadia Putri,Gedung E,0.16,Dalam Pengiriman
+ARP-RTR-20261445,Router,Biro Umum,Rizky Pratama,Gedung J,0.84,Selesai
+ARP-HDM-20261446,Kabel HDMI,UPT Jaringan,Budi Santoso,Gedung A,0.34,Diproses
+ARP-CTV-20261447,CCTV,Laboratorium Komputer,Dewi Lestari,Gedung D,3.74,Dalam Pengiriman
+ARP-INF-20261448,Infokus,Laboratorium Komputer,Dewi Lestari,Gedung K,3.69,Dibatalkan
+ARP-FLS-20261449,Flashdisk,Fakultas Teknik,Nadia Putri,Gedung J,0.16,Selesai
+ARP-FLS-20261450,Flashdisk,Laboratorium Komputer,Hendra Wijaya,Gedung F,0.12,Dibatalkan
+ARP-HDM-20261451,Kabel HDMI,Biro Umum,Dewi Lestari,Gedung A,0.58,Dalam Pengiriman
+ARP-VLI-20261452,Bola Voli,UPT Jaringan,Dewi Lestari,Gedung D,0.44,Selesai
+ARP-CTV-20261453,CCTV,Unit Sarpras,Hendra Wijaya,Gedung C,4.39,Diproses
+ARP-LAN-20261454,Kabel LAN,Gudang Pusat,Siti Aminah,Gedung F,0.56,Diproses
+ARP-RTR-20261455,Router,Laboratorium Komputer,Laila Rahma,Gedung D,1.13,Selesai
+ARP-HDM-20261456,Kabel HDMI,Gudang Pusat,Dewi Lestari,Gedung D,0.37,Dalam Pengiriman
+ARP-ARD-20261457,Modul Arduino,Fakultas Teknik,Budi Santoso,Gedung F,0.44,Dalam Pengiriman
+ARP-RTR-20261458,Router,Unit Sarpras,Ahmad Fauzi,Gedung C,1.34,Diproses
+ARP-HDM-20261459,Kabel HDMI,Fakultas Teknik,Budi Santoso,Gedung G,0.59,Diproses
+ARP-LAN-20261460,Kabel LAN,Unit Sarpras,Rizky Pratama,Gedung H,0.98,Selesai
+ARP-RTR-20261461,Router,UPT Jaringan,Hendra Wijaya,Gedung L,0.57,Dalam Pengiriman
+ARP-RTR-20261462,Router,Unit Sarpras,Dewi Lestari,Gedung I,0.88,Selesai
+ARP-LAN-20261463,Kabel LAN,UPT Jaringan,Hendra Wijaya,Gedung K,0.99,Diproses
+ARP-FLS-20261464,Flashdisk,UPT Jaringan,Dewi Lestari,Gedung I,0.13,Dalam Pengiriman
+ARP-LAN-20261465,Kabel LAN,Unit Sarpras,Ahmad Fauzi,Gedung K,2.09,Dalam Pengiriman
+ARP-QRN-20261466,Al-Qur'an,UPT Jaringan,Laila Rahma,Gedung D,0.98,Dibatalkan
+ARP-FLS-20261467,Flashdisk,Gudang Pusat,Budi Santoso,Gedung I,0.14,Selesai
+ARP-VLI-20261468,Bola Voli,UPT Jaringan,Laila Rahma,Gedung C,0.4,Selesai
+ARP-QRN-20261469,Al-Qur'an,Fakultas Teknik,Laila Rahma,Gedung L,1.16,Dibatalkan
+ARP-ARD-20261470,Modul Arduino,UPT Jaringan,Hendra Wijaya,Gedung K,0.47,Diproses
+ARP-SWT-20261471,Switch,Unit Sarpras,Dewi Lestari,Gedung H,2.55,Dibatalkan
+ARP-SWT-20261472,Switch,Laboratorium Komputer,Hendra Wijaya,Gedung G,2.03,Selesai
+ARP-ARD-20261473,Modul Arduino,UPT Jaringan,Siti Aminah,Gedung C,0.4,Selesai
+ARP-VLI-20261474,Bola Voli,UPT Jaringan,Nadia Putri,Gedung D,0.48,Dibatalkan
+ARP-QRN-20261475,Al-Qur'an,UPT Jaringan,Nadia Putri,Gedung G,0.76,Dibatalkan
+ARP-CTV-20261476,CCTV,Laboratorium Komputer,Laila Rahma,Gedung F,2.46,Diproses
+ARP-RTR-20261477,Router,Biro Umum,Dewi Lestari,Gedung E,1.15,Selesai
+ARP-INF-20261478,Infokus,Laboratorium Komputer,Siti Aminah,Gedung E,4.82,Diproses
+ARP-INF-20261479,Infokus,Gudang Pusat,Nadia Putri,Gedung A,3.87,Selesai
+ARP-SWT-20261480,Switch,Fakultas Teknik,Nadia Putri,Gedung E,1.54,Selesai
+ARP-SWT-20261481,Switch,Fakultas Teknik,Budi Santoso,Gedung L,2.33,Selesai
+ARP-HDM-20261482,Kabel HDMI,Laboratorium Komputer,Rizky Pratama,Gedung F,0.67,Dibatalkan
+ARP-CTV-20261483,CCTV,UPT Jaringan,Ahmad Fauzi,Gedung H,3.79,Dalam Pengiriman
+ARP-CTV-20261484,CCTV,Unit Sarpras,Dewi Lestari,Gedung L,4.12,Dibatalkan
+ARP-SWT-20261485,Switch,UPT Jaringan,Laila Rahma,Gedung L,2.47,Selesai
+ARP-INF-20261486,Infokus,Laboratorium Komputer,Dewi Lestari,Gedung G,4.43,Dibatalkan
+ARP-SWT-20261487,Switch,Biro Umum,Laila Rahma,Gedung I,1.05,Dalam Pengiriman
+ARP-FLS-20261488,Flashdisk,Unit Sarpras,Rizky Pratama,Gedung L,0.1,Selesai
+ARP-LAN-20261489,Kabel LAN,Unit Sarpras,Hendra Wijaya,Gedung G,1.87,Dibatalkan
+ARP-QRN-20261490,Al-Qur'an,Laboratorium Komputer,Nadia Putri,Gedung J,0.42,Diproses
+ARP-RTR-20261491,Router,Unit Sarpras,Nadia Putri,Gedung J,1.13,Dibatalkan
+ARP-CTV-20261492,CCTV,Unit Sarpras,Hendra Wijaya,Gedung B,3.37,Dalam Pengiriman
+ARP-VLI-20261493,Bola Voli,Gudang Pusat,Nadia Putri,Gedung J,0.59,Selesai
+ARP-INF-20261494,Infokus,Unit Sarpras,Siti Aminah,Gedung K,3.88,Diproses
+ARP-FLS-20261495,Flashdisk,Biro Umum,Ahmad Fauzi,Gedung C,0.12,Dibatalkan
+ARP-ARD-20261496,Modul Arduino,Unit Sarpras,Dewi Lestari,Gedung E,0.36,Diproses
+ARP-VLI-20261497,Bola Voli,Gudang Pusat,Nadia Putri,Gedung I,0.3,Selesai
+ARP-CTV-20261498,CCTV,Biro Umum,Budi Santoso,Gedung B,1.95,Dibatalkan
+ARP-VLI-20261499,Bola Voli,Fakultas Teknik,Siti Aminah,Gedung G,0.59,Dalam Pengiriman
+ARP-RTR-20261500,Router,Unit Sarpras,Rizky Pratama,Gedung G,1.32,Dibatalkan

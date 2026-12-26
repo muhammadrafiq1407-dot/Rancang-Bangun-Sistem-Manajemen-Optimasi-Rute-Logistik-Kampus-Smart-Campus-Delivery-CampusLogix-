@@ -1,0 +1,12 @@
+# CampusLogix - Dependencies Inti Proyek (UAS Struktur Data)
+#
+# Modul A (Hash Table - From Scratch):
+# Murni menggunakan Python Standard Library (Python 3.10+):
+# - csv
+# - datetime
+# - random
+# - time
+# - typing
+# - unittest (pengujian unit)
+#
+# Tidak ada library pihak ketiga (seperti pandas/numpy) yang dibutuhkan untuk Modul A.
