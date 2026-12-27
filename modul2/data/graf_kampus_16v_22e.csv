@@ -1,0 +1,23 @@
+src,dst,weight
+Gerbang,G. Dekom,350
+Gerbang,Rektor,100
+Gerbang,Lab,300
+Rektor,Perpus,150
+Rektor,Mesjid,220
+Perpus,Mesjid,100
+G. Dekom,G. Fekonsos,80
+G. Dekom,Mesjid,150
+G. Fekonsos,G. FEIS,80
+G. FEIS,G. Psikolog,90
+G. Psikolog,Lap. Voly,100
+Lap. Voly,R. Hantu,70
+R. Hantu,G. Tarbiyah,150
+R. Hantu,G. Fashum,90
+G. Fashum,GB FST,200
+G. Fashum,G. Tarbiyah,100
+Mesjid,Lab,90
+Mesjid,G. Tarbiyah,200
+Lab,IC,80
+IC,G. Tarbiyah,150
+G. Tarbiyah,Kedai Gopal,80
+Kedai Gopal,GB FST,120

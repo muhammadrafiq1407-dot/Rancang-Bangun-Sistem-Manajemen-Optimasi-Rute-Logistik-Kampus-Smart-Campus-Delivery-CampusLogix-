@@ -4,9 +4,9 @@ from modul_a.benchmark import BenchmarkRunner
 from modul_a.generator import PaketGenerator
 from modul_a.hash_table import (
     AMBANG_LOAD_FACTOR,
+    FAKTOR_RESIZE,
     HASH_PRIME,
     KAPASITAS_AWAL,
-    TAMBAHAN_KAPASITAS,
     HashTable,
     Node,
 )
@@ -21,7 +21,7 @@ __all__ = [
     "HashTable",
     "KAPASITAS_AWAL",
     "AMBANG_LOAD_FACTOR",
-    "TAMBAHAN_KAPASITAS",
+    "FAKTOR_RESIZE",
     "HASH_PRIME",
     "PaketGenerator",
     "BenchmarkRunner",

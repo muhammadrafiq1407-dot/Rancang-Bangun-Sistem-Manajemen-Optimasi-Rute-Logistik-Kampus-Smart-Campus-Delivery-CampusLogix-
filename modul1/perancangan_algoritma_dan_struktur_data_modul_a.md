@@ -121,28 +121,20 @@ Misal `key = "ARP-HDM-20260001"` (panjang 16 karakter) dengan `prime = 31` dan `
 ### 5.1 Spesifikasi Ketentuan
 * **Kapasitas awal ($m_0$):** `250`
 * **Ambang batas *load factor* ($\alpha$):** $\alpha = \frac{n}{m} > 0.80$
-* **Penambahan kapasitas (*incremental step*):** `+150` slot setiap kali *resize* terpicu ($60\%$ dari kapasitas awal `250`).
-  * Rumus: `new_capacity = self.capacity + 150`
+* **Strategi penambahan kapasitas (*doubling*):** Menggandakan kapasitas menjadi `2x` lipat setiap kali *resize* terpicu.
+  * Rumus: `new_capacity = self.capacity * 2`
 * **Waktu pengecekan:** Dilakukan **setelah** proses `insert` berhasil menambahkan node baru dan menaikkan `self.size += 1`.
 * **Kebijakan penyusutan (*shrinking*):** Tidak diterapkan (*upsizing only*) untuk menjaga stabilitas operasi dan menghindari *thrashing* (naik-turun *resize* berulang) saat paket selesai dihapus.
 
 ### 5.2 Peta Perjalanan *Resizing* untuk 1.500 Data Dummy
-Dengan kapasitas awal `250`, ambang $\alpha > 0.80$, dan kenaikan tetap `+150`:
+Dengan kapasitas awal `250`, ambang $\alpha > 0.80$, dan strategi *doubling* `2x`:
 
 | Tahap | Kapasitas ($m$) | Batas Elemen ($\lfloor 0.80 \times m \rfloor$) | Pemicu *Resize* (pada $n$) | Aksi |
 | :-- | :--: | :--: | :--: | :--- |
-| Awal | `250` | `200` | `n = 201` ($\alpha = 0.804$) | Resize #1 $\rightarrow$ `400` |
-| Resize #1 | `400` | `320` | `n = 321` ($\alpha = 0.8025$) | Resize #2 $\rightarrow$ `550` |
-| Resize #2 | `550` | `440` | `n = 441` ($\alpha = 0.8018$) | Resize #3 $\rightarrow$ `700` |
-| Resize #3 | `700` | `560` | `n = 561` ($\alpha = 0.8014$) | Resize #4 $\rightarrow$ `850` |
-| Resize #4 | `850` | `680` | `n = 681` ($\alpha = 0.8012$) | Resize #5 $\rightarrow$ `1000` |
-| Resize #5 | `1000` | `800` | `n = 801` ($\alpha = 0.8010$) | Resize #6 $\rightarrow$ `1150` |
-| Resize #6 | `1150` | `920` | `n = 921` ($\alpha = 0.8009$) | Resize #7 $\rightarrow$ `1300` |
-| Resize #7 | `1300` | `1040` | `n = 1041` ($\alpha = 0.8008$) | Resize #8 $\rightarrow$ `1450` |
-| Resize #8 | `1450` | `1160` | `n = 1161` ($\alpha = 0.8007$) | Resize #9 $\rightarrow$ `1600` |
-| Resize #9 | `1600` | `1280` | `n = 1281` ($\alpha = 0.8006$) | Resize #10 $\rightarrow$ `1750` |
-| Resize #10 | `1750` | `1400` | `n = 1401` ($\alpha = 0.8006$) | Resize #11 $\rightarrow$ `1900` |
-| Akhir | `1900` | `1520` | *Berhenti pada `n = 1500`* | $\alpha_{\text{akhir}} = \frac{1500}{1900} \approx \mathbf{0.7895}$ |
+| Awal | `250` | `200` | `n = 201` ($\alpha = 0.8040$) | Resize #1 $\rightarrow$ `500` |
+| Resize #1 | `500` | `400` | `n = 401` ($\alpha = 0.8020$) | Resize #2 $\rightarrow$ `1000` |
+| Resize #2 | `1000` | `800` | `n = 801` ($\alpha = 0.8010$) | Resize #3 $\rightarrow$ `2000` |
+| Akhir | `2000` | `1600` | *Berhenti pada `n = 1500`* | $\alpha_{\text{akhir}} = \frac{1500}{2000} = \mathbf{0.7500}$ |
 
 ---
 
@@ -151,14 +143,14 @@ Dengan kapasitas awal `250`, ambang $\alpha > 0.80$, dan kenaikan tetap `+150`:
 * **Definisi 1 *Collision*:** Terjadi ketika saat `insert(paket)` dijalankan, *bucket* `self.buckets[index]` **sudah tidak `None`** (sudah ada minimal satu `Node` di indeks tersebut).
 * **Desain Perbandingan (Sebelum vs Sesudah *Resizing*):**
   1. **Tabel Statis (tanpa *resize*, $m = 250$):** Seluruh 1.500 data dipaksa masuk ke 250 slot ($\alpha = 6.0$), sehingga rata-rata panjang rantai adalah 6 node dan jumlah *collision* membengkak.
-  2. **Tabel Dinamis (dengan *resize*, $m_0 = 250 \rightarrow 1900$):** Catat jumlah *collision* dan rata-rata waktu pencarian `search` untuk seluruh 1.500 resi, lalu bandingkan dengan tabel statis serta catat *snapshot* sebelum dan sesudah *rehash* terjadi.
+  2. **Tabel Dinamis (dengan *resize*, $m_0 = 250 \rightarrow 2000$):** Catat jumlah *collision* dan rata-rata waktu pencarian `search` untuk seluruh 1.500 resi, lalu bandingkan dengan tabel statis serta catat *snapshot* sebelum dan sesudah *rehash* terjadi.
 
 ---
 
 ## 7. Catatan Antisipasi Pertanyaan Dosen (Wajib Dipahami)
 
-1. **"Kenapa naiknya +150 tetap, bukan dikali 2 ($2m$) atau bilangan prima?"**
-   * *Jawaban jujur & logis:* Penambahan `+150` ($+60\%$ kapasitas awal) dipilih agar pertumbuhan memori lebih terkendali dan tidak langsung melompat terlalu besar pada skala kampus. Namun kami menyadari *trade-off*-nya: untuk mencapai `n = 1500` diperlukan **11 kali *rehashing*** (kompleksitas *insert* total menjadi sedikit lebih tinggi dibanding strategi penggandaan $2m$ yang hanya membutuhkan 3 kali *rehashing*: $250 \rightarrow 500 \rightarrow 1000 \rightarrow 2000$). Selain itu, kapasitas seperti `250`, `400`, `1000` bukan bilangan prima sehingga kualitas penyebaran sangat bergantung pada basis prima `31` di *Polynomial Rolling Hash*.
+1. **"Kenapa memilih strategi *doubling* `2x` ($2m$), bukan penambahan tetap (misalnya `+150`) atau bilangan prima?"**
+   * *Jawaban jujur & logis:* Strategi *doubling* `2x` (`new_capacity = self.capacity * 2`) dipilih agar kompleksitas operasi `insert` tetap **$O(1)$ *amortized*** dan frekuensi *rehashing* dapat diminimalkan. Untuk mencapai `n = 1500` dari kapasitas awal `250`, strategi `2x` hanya membutuhkan **3 kali *rehashing*** ($250 \rightarrow 500 \rightarrow 1000 \rightarrow 2000$), jauh lebih efisien dibanding penambahan tetap `+150` yang memicu 11 kali *rehashing* (biaya total menjadi kuadratik $O(n^2)$ pada skala besar). *Trade-off*-nya adalah ada sedikit ruang kosong berlebih pada akhir pemuatan (`500` slot kosong dengan $\alpha = 0.7500$) serta kapasitas bukan bilangan prima, sehingga penyebaran *bucket* tetap dijaga oleh basis prima `31` pada *Polynomial Rolling Hash*.
 2. **"Apakah `insert` di `HashTable` kamu selalu $O(1)$?"**
    * *Jawaban tepat:* **Tidak selalu.** Rata-rata (*average case*) dan *amortized*-nya $O(1)$, tetapi pada saat *load factor* melewati `0.80` dan memicu *rehashing*, kompleksitas *worst-case*-nya adalah $O(n)$ karena seluruh elemen harus dihitung ulang indeksnya dan dipindahkan ke *bucket* baru.
 3. **"Di dalam `HashTable`, ada pakai `dict` Python?"**

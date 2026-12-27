@@ -5,8 +5,8 @@ from typing import Dict, List
 
 from modul_a.hash_table import (
     AMBANG_LOAD_FACTOR,
+    FAKTOR_RESIZE,
     KAPASITAS_AWAL,
-    TAMBAHAN_KAPASITAS,
     HashTable,
 )
 from modul_a.paket import Paket
@@ -64,7 +64,7 @@ class BenchmarkRunner:
         tabel_statis = HashTable(
             capacity=KAPASITAS_AWAL,
             load_factor_threshold=AMBANG_LOAD_FACTOR,
-            resize_step=TAMBAHAN_KAPASITAS,
+            resize_factor=FAKTOR_RESIZE,
             auto_resize=False,
         )
         for paket in self._data:
@@ -74,11 +74,11 @@ class BenchmarkRunner:
         stats_statis["kapasitas_awal"] = KAPASITAS_AWAL
         stats_statis["avg_search_us"] = self.ukur_waktu_search(tabel_statis, iterasi=10)
 
-        # Skenario B: Dinamis (kapasitas awal 250, ambang 0.80, tambah +150).
+        # Skenario B: Dinamis (kapasitas awal 250, ambang 0.80, doubling 2x).
         tabel_dinamis = HashTable(
             capacity=KAPASITAS_AWAL,
             load_factor_threshold=AMBANG_LOAD_FACTOR,
-            resize_step=TAMBAHAN_KAPASITAS,
+            resize_factor=FAKTOR_RESIZE,
             auto_resize=True,
         )
         for paket in self._data:

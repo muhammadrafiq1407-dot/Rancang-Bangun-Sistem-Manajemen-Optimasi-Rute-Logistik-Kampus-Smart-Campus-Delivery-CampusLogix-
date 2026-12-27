@@ -6,7 +6,7 @@ from typing import List
 
 from modul_a.benchmark import BenchmarkRunner
 from modul_a.generator import PaketGenerator
-from modul_a.hash_table import KAPASITAS_AWAL, TAMBAHAN_KAPASITAS, HashTable
+from modul_a.hash_table import FAKTOR_RESIZE, KAPASITAS_AWAL, HashTable
 from modul_a.paket import KATALOG_BARANG, STATUS_VALID, Paket, ResiGenerator
 
 CSV_PATH = Path("data") / "paket_dummy_1500.csv"
@@ -52,7 +52,7 @@ class CampusLogixCLI:
         print(f"╠{'═' * (LEBAR_GARIS - 2)}╣")
         status_1 = (
             f"Data: {self._tabel.size:<5} │ Kapasitas: {self._tabel.capacity:<5} "
-            f"│ Resize: {self._tabel.resize_count}x (+{TAMBAHAN_KAPASITAS})"
+            f"│ Resize: {self._tabel.resize_count}x (x{FAKTOR_RESIZE})"
         )
         status_2 = (
             f"Load Factor: [{bar_lf}] {lf * 100:5.2f}%  │ Collision: {self._tabel.collision_count}"
@@ -119,7 +119,7 @@ class CampusLogixCLI:
         )
         print(f"  {'─' * 2}─┼─{'─' * 9}─┼─{'─' * 21}─┼─{'─' * 9}─┼─{'─' * 9}─┼─{'─' * 9}")
         for tahap, trigger_n, cap_lama, cap_baru, lf_lama, lf_baru, coll in riwayat:
-            transisi = f"{cap_lama:>4} → {cap_baru:<4} (+{cap_baru - cap_lama})"
+            transisi = f"{cap_lama:>4} → {cap_baru:<4} (x{cap_baru // cap_lama})"
             print(
                 f"  {tahap:>2} │ {trigger_n:>9} │ {transisi:^21} │ "
                 f"{lf_lama:>9.4f} │ {lf_baru:>9.4f} │ {coll:>9}"
@@ -257,7 +257,7 @@ class CampusLogixCLI:
             if terjadi_resize:
                 print(
                     f"    • Resize       : YA! Kapasitas {cap_sebelum} → {self._tabel.capacity} "
-                    f"(+{self._tabel.capacity - cap_sebelum} slot)"
+                    f"(x{self._tabel.capacity // cap_sebelum})"
                 )
                 print(
                     f"    • Bucket Akhir : [{idx_sesudah:03d}] (setelah rehashing), "
@@ -366,7 +366,7 @@ class CampusLogixCLI:
             rasio = s_us / d_us
             print(f"\n  Kesimpulan: Hash Table Dinamis ~{rasio:.2f}x lebih cepat saat pencarian.")
         print(
-            "  Dengan auto-resize (+150 tiap α > 0.80), panjang rantai tetap pendek\n"
+            f"  Dengan auto-resize (x{FAKTOR_RESIZE} tiap α > 0.80), panjang rantai tetap pendek\n"
             "  sehingga waktu pencarian tetap mendekati O(1)."
         )
 

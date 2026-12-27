@@ -19,8 +19,8 @@ class TestHashTable(unittest.TestCase):
             self.assertTrue(tabel.insert(paket))
 
         self.assertEqual(tabel.size, 1500)
-        self.assertEqual(tabel.resize_count, 11)
-        self.assertEqual(tabel.capacity, 1900)
+        self.assertEqual(tabel.resize_count, 3)
+        self.assertEqual(tabel.capacity, 2000)
 
         for paket in dataset:
             hasil = tabel.search(paket.nomor_resi)
@@ -87,7 +87,7 @@ class TestHashTable(unittest.TestCase):
         self.assertEqual(tabel.size, 1)
 
     def test_batas_resizing_tepat(self) -> None:
-        """Data ke-200 belum resize (0.80), data ke-201 langsung resize ke 400 (0.804)."""
+        """Data ke-200 belum resize (0.80), data ke-201 langsung resize ke 500 (0.804)."""
         dataset = PaketGenerator(seed=42).generate_dataset(201)
         tabel = HashTable(capacity=250, auto_resize=True)
 
@@ -99,7 +99,7 @@ class TestHashTable(unittest.TestCase):
         self.assertAlmostEqual(tabel.get_load_factor(), 0.80, places=4)
 
         self.assertTrue(tabel.insert(dataset[200]))
-        self.assertEqual(tabel.capacity, 400)
+        self.assertEqual(tabel.capacity, 500)
         self.assertEqual(tabel.resize_count, 1)
 
 

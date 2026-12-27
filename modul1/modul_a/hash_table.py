@@ -6,7 +6,7 @@ from modul_a.paket import Paket, _validasi_dan_normalisasi_resi
 
 KAPASITAS_AWAL: int = 250
 AMBANG_LOAD_FACTOR: float = 0.80
-TAMBAHAN_KAPASITAS: int = 150
+FAKTOR_RESIZE: int = 2
 HASH_PRIME: int = 31
 
 
@@ -41,7 +41,7 @@ class HashTable:
         self,
         capacity: int = KAPASITAS_AWAL,
         load_factor_threshold: float = AMBANG_LOAD_FACTOR,
-        resize_step: int = TAMBAHAN_KAPASITAS,
+        resize_factor: int = FAKTOR_RESIZE,
         auto_resize: bool = True,
     ) -> None:
         """Menginisialisasi Hash Table dengan array statis berisi Node.
@@ -49,22 +49,22 @@ class HashTable:
         Args:
             capacity: Kapasitas awal jumlah slot bucket.
             load_factor_threshold: Ambang batas load factor pemicu resize.
-            resize_step: Penambahan jumlah slot setiap kali resize terjadi.
+            resize_factor: Faktor pengali kapasitas setiap kali resize terjadi.
             auto_resize: Aktifkan dynamic resizing jika True.
 
         Raises:
-            ValueError: Jika capacity atau resize_step tidak bernilai positif.
+            ValueError: Jika capacity <= 0 atau resize_factor < 2.
         """
         if capacity <= 0:
             raise ValueError("Kapasitas awal harus lebih dari 0.")
-        if resize_step <= 0:
-            raise ValueError("Tambahan kapasitas resize harus lebih dari 0.")
+        if resize_factor < 2:
+            raise ValueError("Faktor resize harus minimal 2.")
 
         self._capacity: int = capacity
         self._buckets: List[Optional[Node]] = [None] * capacity
         self._size: int = 0
         self._load_factor_threshold: float = load_factor_threshold
-        self._resize_step: int = resize_step
+        self._resize_factor: int = resize_factor
         self._collision_count: int = 0
         self._resize_count: int = 0
         self._auto_resize: bool = auto_resize
@@ -116,13 +116,13 @@ class HashTable:
         return hash_value % self._capacity
 
     def _resize(self) -> None:
-        """Menambah kapasitas bucket secara tetap lalu melakukan rehashing."""
+        """Menggandakan kapasitas bucket sesuai faktor resize lalu melakukan rehashing."""
         buckets_lama = self._buckets
         kapasitas_lama = self._capacity
         lf_sebelum = self._size / kapasitas_lama
         collision_sebelum = self._collision_count
 
-        self._capacity += self._resize_step
+        self._capacity *= self._resize_factor
         self._buckets = [None] * self._capacity
         self._resize_count += 1
         self._rehash(buckets_lama)

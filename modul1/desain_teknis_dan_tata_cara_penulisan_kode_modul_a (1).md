@@ -52,7 +52,7 @@ campuslogix/
 | `paket.py` | `ResiGenerator` | `_counter: int`, `_tahun: int` | `generate(kode_barang: str) -> str`, `reset() -> None` |
 | `paket.py` | `Paket` | `nomor_resi`, `nama_barang`, `pengirim`, `penerima`, `gedung_tujuan`, `berat`, `status` | `update_status(status_baru: str) -> None`, `to_dict() -> dict`, `from_dict(data: dict) -> Paket` (`@classmethod`) |
 | `hash_table.py` | `Node` | `key: str`, `value: Paket`, `next: Optional[Node]` | `__repr__() -> str` |
-| `hash_table.py` | `HashTable` | `_buckets`, `_capacity`, `_size`, `_load_factor_threshold`, `_resize_step`, `_collision_count`, `_resize_count`, `_auto_resize` | `insert(paket: Paket) -> bool`, `search(nomor_resi: str) -> Optional[Paket]`, `delete(nomor_resi: str) -> bool`, `update_status(nomor_resi: str, status_baru: str) -> bool`, `get_load_factor() -> float`, `get_stats() -> dict`, `display_bucket_summary(limit: int = 10) -> str` |
+| `hash_table.py` | `HashTable` | `_buckets`, `_capacity`, `_size`, `_load_factor_threshold`, `_resize_factor`, `_collision_count`, `_resize_count`, `_auto_resize` | `insert(paket: Paket) -> bool`, `search(nomor_resi: str) -> Optional[Paket]`, `delete(nomor_resi: str) -> bool`, `update_status(nomor_resi: str, status_baru: str) -> bool`, `get_load_factor() -> float`, `get_stats() -> dict`, `display_bucket_summary(limit: int = 10) -> str` |
 | `generator.py` | `PaketGenerator` | `_seed: int`, `_resi_gen: ResiGenerator` | `generate_dataset(jumlah: int = 1500) -> list[Paket]`, `simpan_ke_csv(path: str, data: list[Paket]) -> None` |
 | `benchmark.py` | `BenchmarkRunner` | `_data: list[Paket]` | `jalankan_semua() -> dict`, `ukur_waktu_search(tabel: HashTable, iterasi: int = 10) -> float` |
 
@@ -63,7 +63,7 @@ campuslogix/
 * **Aturan Penamaan:**
   * Nama kelas: `PascalCase` (`Paket`, `Node`, `HashTable`, `ResiGenerator`).
   * Nama fungsi/method & variabel: `snake_case` (`nomor_resi`, `_hash_function`, `get_load_factor`).
-  * Konstanta global: `UPPER_SNAKE_CASE` (`KAPASITAS_AWAL = 250`, `AMBANG_LOAD_FACTOR = 0.80`, `TAMBAHAN_KAPASITAS = 150`, `HASH_PRIME = 31`).
+  * Konstanta global: `UPPER_SNAKE_CASE` (`KAPASITAS_AWAL = 250`, `AMBANG_LOAD_FACTOR = 0.80`, `FAKTOR_RESIZE = 2`, `HASH_PRIME = 31`).
 * **Dokumentasi Kode:**
   * Wajib menyertakan **type hints** pada seluruh parameter dan nilai balik method.
   * Gunakan *docstring* ringkas bergaya Google Style (deskripsi, `Args`, `Returns`).
@@ -101,22 +101,22 @@ campuslogix/
 ## 8. Standar *Benchmarking* Performa (`BenchmarkRunner`)
 
 1. **Skenario A (Statis):** Buat `HashTable(capacity=250, auto_resize=False)` dan masukkan 1.500 data dari CSV.
-2. **Skenario B (Dinamis):** Buat `HashTable(capacity=250, auto_resize=True)` dengan `AMBANG_LOAD_FACTOR = 0.80` dan `TAMBAHAN_KAPASITAS = 150`, lalu masukkan 1.500 data yang sama persis.
+2. **Skenario B (Dinamis):** Buat `HashTable(capacity=250, auto_resize=True)` dengan `AMBANG_LOAD_FACTOR = 0.80` dan `FAKTOR_RESIZE = 2`, lalu masukkan 1.500 data yang sama persis.
 3. **Pengukuran Waktu Pencarian:**
    * Gunakan `time.perf_counter_ns()` (nanodetik) untuk akurasi tinggi.
    * Lakukan *warm-up* 1 kali sebelum pengukuran inti.
    * Cari seluruh 1.500 resi dan ulangi sebanyak **10 iterasi**, lalu hitung **rata-rata waktu pencarian per paket (dalam mikrodetik / $\mu\text{s}$)**.
 4. **Metrik yang Wajib Dicetak:**
-   * Kapasitas awal vs kapasitas akhir (`250` vs `1900`).
-   * Jumlah *resize* yang terjadi (`11 kali`).
+   * Kapasitas awal vs kapasitas akhir (`250` vs `2000`).
+   * Jumlah *resize* yang terjadi (`3 kali`).
    * Total *collision* saat proses `insert` (statis vs dinamis).
    * Panjang rantai terpanjang (*max chain length*).
    * Rata-rata waktu pencarian per paket (statis vs dinamis).
 
 ## 9. Daftar Uji Wajib (`test_hash_table.py`)
 
-1. **Insert & Search normal:** Semua 1.500 data berhasil disimpan (`table.size == 1500`) dan seluruhnya dapat ditemukan kembali tanpa satu pun data hilang pasca-11 kali *rehashing*.
+1. **Insert & Search normal:** Semua 1.500 data berhasil disimpan (`table.size == 1500`) dan seluruhnya dapat ditemukan kembali tanpa satu pun data hilang pasca-3 kali *rehashing*.
 2. **Penolakan duplikat:** Memasukkan resi yang sudah ada mengembalikan `False` dan tidak menambah `size`.
 3. **Penanganan *collision* disengaja:** Uji dengan `capacity = 1` agar semua node menumpuk dalam satu *Linked List*, lalu pastikan `search` dan `delete` di posisi **head**, **tengah**, dan **tail** berjalan benar.
 4. **Delete resi tidak ada:** Mengembalikan `False` dan tidak mengubah `size`.
-5. **Batas *resizing* tepat:** Pada kapasitas `250`, data ke-`200` ($\alpha = 0.80$) **belum** memicu *resize*, sedangkan data ke-`201` ($\alpha = 0.804$) **langsung** memicu *resize* ke `400`.
+5. **Batas *resizing* tepat:** Pada kapasitas `250`, data ke-`200` ($\alpha = 0.80$) **belum** memicu *resize*, sedangkan data ke-`201` ($\alpha = 0.804$) **langsung** memicu *resize* ke `500`.
