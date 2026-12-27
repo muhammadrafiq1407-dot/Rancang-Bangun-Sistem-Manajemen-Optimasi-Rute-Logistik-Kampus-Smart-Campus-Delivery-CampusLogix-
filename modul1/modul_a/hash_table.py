@@ -218,6 +218,43 @@ class HashTable:
 
         return None
 
+    def search_by_keyword(self, keyword: str = "", limit: int = 15) -> List[Paket]:
+        """Mencari daftar paket berdasarkan kata kunci bebas atau mengambil sebagian data.
+
+        Args:
+            keyword: Potongan resi, nama barang, pengirim, penerima, gedung, atau status.
+                Jika kosong, mengembalikan hingga ``limit`` paket pertama yang tersimpan.
+            limit: Batas maksimum hasil yang dikembalikan.
+
+        Returns:
+            Daftar objek Paket yang cocok dengan kata kunci.
+        """
+        batas = max(0, limit)
+        if batas == 0:
+            return []
+
+        kata = keyword.strip().lower()
+        hasil: List[Paket] = []
+
+        for head in self._buckets:
+            current = head
+            while current is not None:
+                paket = current.value
+                if not kata or (
+                    kata in paket.nomor_resi.lower()
+                    or kata in paket.nama_barang.lower()
+                    or kata in paket.pengirim.lower()
+                    or kata in paket.penerima.lower()
+                    or kata in paket.gedung_tujuan.lower()
+                    or kata in paket.status.lower()
+                ):
+                    hasil.append(paket)
+                    if len(hasil) >= batas:
+                        return hasil
+                current = current.next
+
+        return hasil
+
     def delete(self, nomor_resi: str) -> bool:
         """Menghapus paket dari Hash Table berdasarkan nomor resi.
 

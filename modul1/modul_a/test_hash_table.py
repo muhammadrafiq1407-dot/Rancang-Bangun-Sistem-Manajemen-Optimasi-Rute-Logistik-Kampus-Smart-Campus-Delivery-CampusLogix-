@@ -86,6 +86,21 @@ class TestHashTable(unittest.TestCase):
         self.assertFalse(tabel.delete("ARP-FLS-20269999"))
         self.assertEqual(tabel.size, 1)
 
+    def test_search_by_keyword(self) -> None:
+        """Pencarian kata kunci bebas bekerja untuk resi parsial, barang, penerima, dan limit."""
+        tabel = HashTable(capacity=10)
+        p1 = Paket("ARP-HDM-20260001", "Kabel HDMI", "Gudang", "Budi Santoso", "Gedung A", 0.5, "Diproses")
+        p2 = Paket("ARP-INF-20260002", "Infokus", "Gudang", "Siti Aminah", "Gedung B", 3.0, "Selesai")
+        p3 = Paket("ARP-RTR-20260003", "Router", "Lab", "Budi Hartono", "Gedung A", 1.2, "Diproses")
+        for p in (p1, p2, p3):
+            tabel.insert(p)
+
+        self.assertEqual(len(tabel.search_by_keyword("", limit=2)), 2)
+        self.assertEqual(len(tabel.search_by_keyword("budi")), 2)
+        self.assertEqual(len(tabel.search_by_keyword("infokus")), 1)
+        self.assertEqual(len(tabel.search_by_keyword("0003")), 1)
+        self.assertEqual(tabel.search_by_keyword("tidak-ada"), [])
+
     def test_batas_resizing_tepat(self) -> None:
         """Data ke-200 belum resize (0.80), data ke-201 langsung resize ke 500 (0.804)."""
         dataset = PaketGenerator(seed=42).generate_dataset(201)

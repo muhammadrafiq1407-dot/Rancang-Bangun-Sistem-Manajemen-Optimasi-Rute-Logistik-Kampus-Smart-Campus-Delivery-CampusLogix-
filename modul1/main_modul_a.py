@@ -68,7 +68,7 @@ class CampusLogixCLI:
         print(f"║ {'  3. Cari Paket (Nomor Resi + Letak Bucket)':<{LEBAR_GARIS - 4}} ║")
         print(f"║ {'  4. Tambah Paket Baru (Deteksi Collision & Resize)':<{LEBAR_GARIS - 4}} ║")
         print(f"║ {'  5. Update Status Paket':<{LEBAR_GARIS - 4}} ║")
-        print(f"║ {'  6. Hapus Paket':<{LEBAR_GARIS - 4}} ║")
+        print(f"║ {'  6. Hapus Paket (Cari / Pilih dari Daftar)':<{LEBAR_GARIS - 4}} ║")
         print(f"╠{'─' * (LEBAR_GARIS - 2)}╣")
         print(f"║ {'[ VISUALISASI & ANALISIS HASH TABLE ]':<{LEBAR_GARIS - 4}} ║")
         print(f"║ {'  7. Statistik, Distribusi Rantai & Peta Bucket':<{LEBAR_GARIS - 4}} ║")
@@ -164,10 +164,12 @@ class CampusLogixCLI:
 
         data = muat_dari_csv(self._dataset_path)
         self._tabel = HashTable()
+        self._resi_gen.reset()
         berhasil = 0
         for paket in data:
             if self._tabel.insert(paket):
                 berhasil += 1
+        self._resi_gen.sync_from_resi(p.nomor_resi for p in data)
 
         print(f"\n  ✔ Berhasil memuat {berhasil}/{len(data)} paket ke Hash Table Dinamis.")
         stats = self._tabel.get_stats()
@@ -198,6 +200,8 @@ class CampusLogixCLI:
             print(f"    Rantai bucket : {chain[0]} ──▶ None  (tanpa collision)")
         print("  Detail paket:")
         for key, val in paket.to_dict().items():
+            if key == "berat" and val is None:
+                continue
             print(f"    • {key:<13}: {val}")
 
     def _tambah_paket(self) -> None:
@@ -217,7 +221,6 @@ class CampusLogixCLI:
             pengirim = input("  Pengirim     : ").strip()
             penerima = input("  Penerima     : ").strip()
             gedung = input("  Gedung tujuan: ").strip()
-            berat = float(input("  Berat (kg)   : "))
             status = input(f"  Status {STATUS_VALID}: ").strip()
 
             paket = Paket(
@@ -226,7 +229,6 @@ class CampusLogixCLI:
                 pengirim=pengirim,
                 penerima=penerima,
                 gedung_tujuan=gedung,
-                berat=berat,
                 status=status,
             )
 
@@ -242,32 +244,68 @@ class CampusLogixCLI:
             terjadi_collision = self._tabel.collision_count > coll_sebelum
             terjadi_resize = self._tabel.resize_count > resize_sebelum
             idx_sesudah = self._tabel.get_bucket_index(paket.nomor_resi)
+            chain = self._tabel.get_bucket_chain(idx_sesudah)
+            posisi = chain.index(paket.nomor_resi) + 1
+            lebar_idx = max(3, len(str(self._tabel.capacity - 1)))
 
-            print(f"\n  ✔ Paket berhasil ditambahkan!")
-            print(f"    • Nomor Resi   : {paket.nomor_resi}")
-            print(f"    • Bucket Awal  : [{idx_sebelum:03d}]")
-            if terjadi_collision:
+            self._judul_section("BERHASIL: Paket Baru Telah Ditambahkan")
+            print("  Ringkasan Data Paket:")
+            print(f"    • Nomor Resi    : {paket.nomor_resi}")
+            print(f"    • Nama Barang   : {paket.nama_barang}")
+            print(f"    • Pengirim      : {paket.pengirim}")
+            print(f"    • Penerima      : {paket.penerima}")
+            print(f"    • Gedung Tujuan : {paket.gedung_tujuan}")
+            print(f"    • Status        : {paket.status}")
+
+            print("\n  Lokasi Penyimpanan di Hash Table:")
+            if terjadi_resize:
                 print(
-                    f"    • Collision    : YA (bucket [{idx_sebelum:03d}] sudah terisi, "
-                    "ditambahkan ke Linked List)"
+                    f"    • Bucket Awal   : [{idx_sebelum:0{lebar_idx}d}] "
+                    "(sebelum rehashing)"
+                )
+                print(
+                    f"    • Bucket Lokasi : [{idx_sesudah:0{lebar_idx}d}] "
+                    "(lokasi akhir setelah rehashing)"
                 )
             else:
-                print("    • Collision    : TIDAK (slot bucket kosong)")
+                print(
+                    f"    • Bucket Lokasi : [{idx_sesudah:0{lebar_idx}d}] "
+                    f"(dari {self._tabel.capacity} bucket)"
+                )
+            print(
+                f"    • Posisi Node   : posisi {posisi}/{len(chain)} pada rantai bucket"
+            )
+            rantai_tampil = [
+                f"{resi} [BARU]" if resi == paket.nomor_resi else resi
+                for resi in chain
+            ]
+            print(
+                "    • Rantai Bucket : "
+                + " ──▶ ".join(rantai_tampil)
+                + " ──▶ None"
+            )
+
+            print("\n  Info Hash Table:")
+            if terjadi_collision:
+                print(
+                    f"    • Collision     : YA (bucket [{idx_sebelum:0{lebar_idx}d}] "
+                    "sudah terisi, ditambahkan ke Linked List)"
+                )
+            else:
+                print("    • Collision     : TIDAK (slot bucket kosong)")
 
             if terjadi_resize:
                 print(
-                    f"    • Resize       : YA! Kapasitas {cap_sebelum} → {self._tabel.capacity} "
-                    f"(x{self._tabel.capacity // cap_sebelum})"
-                )
-                print(
-                    f"    • Bucket Akhir : [{idx_sesudah:03d}] (setelah rehashing), "
-                    f"α = {self._tabel.get_load_factor():.4f}"
+                    f"    • Resize        : YA! Kapasitas {cap_sebelum} → "
+                    f"{self._tabel.capacity} (x{self._tabel.capacity // cap_sebelum})"
                 )
             else:
-                print(
-                    f"    • Load Factor  : {self._tabel.get_load_factor():.4f} "
-                    f"(resize aktif saat α > 0.80)"
-                )
+                print("    • Resize        : TIDAK")
+            print(
+                f"    • Load Factor   : {self._tabel.get_load_factor():.4f} "
+                f"(resize aktif saat α > 0.80)"
+            )
+            input("\n  Tekan Enter untuk kembali ke menu...")
         except (ValueError, TypeError) as err:
             print(f"  [!] Gagal menambahkan paket: {err}")
 
@@ -285,14 +323,75 @@ class CampusLogixCLI:
 
     def _hapus_paket(self) -> None:
         self._judul_section("Hapus Paket")
-        resi = input("  Masukkan nomor resi: ")
+        if self._tabel.size == 0:
+            print("  Hash Table masih kosong. Belum ada paket yang bisa dihapus.")
+            return
+
+        keyword = input(
+            "  Cari resi / nama barang / penerima / gedung\n"
+            "  (kosongkan & Enter untuk lihat daftar): "
+        ).strip()
+
+        kandidat: List[Paket] = []
+        if keyword:
+            try:
+                paket_tepat = self._tabel.search(keyword)
+                if paket_tepat is not None:
+                    kandidat = [paket_tepat]
+            except ValueError:
+                pass
+
+        if not kandidat:
+            kandidat = self._tabel.search_by_keyword(keyword, limit=15)
+
+        if not kandidat:
+            print("  ✖ Tidak ada paket yang cocok dengan kata kunci tersebut.")
+            return
+
+        print(
+            f"\n  {'No':>2} │ {'Nomor Resi':<16} │ {'Nama Barang':<14} │ "
+            f"{'Penerima':<15} │ {'Gedung':<10} │ Status"
+        )
+        print(
+            f"  {'─' * 2}─┼─{'─' * 16}─┼─{'─' * 14}─┼─"
+            f"{'─' * 15}─┼─{'─' * 10}─┼─{'─' * 16}"
+        )
+        for no, paket in enumerate(kandidat, start=1):
+            print(
+                f"  {no:>2} │ {paket.nomor_resi:<16} │ {paket.nama_barang[:14]:<14} │ "
+                f"{paket.penerima[:15]:<15} │ {paket.gedung_tujuan[:10]:<10} │ {paket.status}"
+            )
+        if len(kandidat) == 15 and self._tabel.size > 15:
+            print("  (Menampilkan hingga 15 paket pertama. Ketik kata kunci untuk mempersempit.)")
+
+        raw_pilih = input("\n  Pilih nomor paket yang ingin dihapus (0 untuk batal): ").strip()
+        if not raw_pilih or raw_pilih == "0":
+            print("  Penghapusan dibatalkan.")
+            return
+
         try:
-            if self._tabel.delete(resi):
-                print("  ✔ Paket berhasil dihapus dari rantai bucket.")
-            else:
-                print("  ✖ Paket tidak ditemukan.")
-        except ValueError as err:
-            print(f"  [!] Gagal menghapus paket: {err}")
+            nomor_pilih = int(raw_pilih)
+        except ValueError:
+            print("  [!] Input harus berupa angka nomor urut.")
+            return
+
+        if not (1 <= nomor_pilih <= len(kandidat)):
+            print("  [!] Nomor urut tidak valid.")
+            return
+
+        paket_terpilih = kandidat[nomor_pilih - 1]
+        konfirmasi = input(
+            f"  Hapus {paket_terpilih.nomor_resi} "
+            f"({paket_terpilih.nama_barang} - {paket_terpilih.penerima})? (y/n): "
+        ).strip().lower()
+        if konfirmasi not in ("y", "ya"):
+            print("  Penghapusan dibatalkan.")
+            return
+
+        if self._tabel.delete(paket_terpilih.nomor_resi):
+            print(f"  ✔ Paket {paket_terpilih.nomor_resi} berhasil dihapus dari rantai bucket.")
+        else:
+            print("  ✖ Paket tidak ditemukan.")
 
     def _tampilkan_statistik(self) -> None:
         stats = self._tabel.get_stats()

@@ -1,7 +1,7 @@
 """Entitas data Paket dan generator Nomor Resi dinamis untuk Modul A."""
 
 from datetime import datetime
-from typing import Dict
+from typing import Dict, Iterable, Optional
 
 KATALOG_BARANG: Dict[str, str] = {
     "Kabel HDMI": "HDM",
@@ -79,6 +79,30 @@ class ResiGenerator:
         self._counter = 0
         self._tahun = datetime.now().year
 
+    def sync_from_resi(self, daftar_resi: Iterable[str]) -> None:
+        """Menyelaraskan counter dengan nomor urut resi tertinggi pada tahun aktif.
+
+        Args:
+            daftar_resi: Kumpulan nomor resi yang sudah ada di Hash Table.
+        """
+        prefix_tahun = str(self._tahun)
+        max_urutan = self._counter
+
+        for resi in daftar_resi:
+            try:
+                normal = _validasi_dan_normalisasi_resi(resi)
+            except ValueError:
+                continue
+            bagian_terakhir = normal.split("-")[-1]
+            if bagian_terakhir.startswith(prefix_tahun):
+                sisa = bagian_terakhir[len(prefix_tahun):]
+                if sisa.isdigit():
+                    urutan = int(sisa)
+                    if urutan > max_urutan:
+                        max_urutan = urutan
+
+        self._counter = max_urutan
+
 
 class Paket:
     """Merepresentasikan satu data paket inventaris kampus."""
@@ -90,7 +114,7 @@ class Paket:
         pengirim: str,
         penerima: str,
         gedung_tujuan: str,
-        berat: float,
+        berat: Optional[float] = None,
         status: str = "Diproses",
     ) -> None:
         """Membuat objek Paket sekaligus memvalidasi atribut utamanya.
@@ -101,7 +125,7 @@ class Paket:
             pengirim: Nama pengirim atau unit asal.
             penerima: Nama penerima paket.
             gedung_tujuan: Gedung tujuan di area kampus.
-            berat: Berat paket dalam kg (> 0).
+            berat: Berat paket dalam kg (> 0), opsional.
             status: Status awal paket yang valid.
 
         Raises:
@@ -112,7 +136,7 @@ class Paket:
         self.pengirim: str = pengirim
         self.penerima: str = penerima
         self.gedung_tujuan: str = gedung_tujuan
-        self.berat: float = berat
+        self.berat: Optional[float] = berat
         self.status: str = status
 
     @property
@@ -125,12 +149,15 @@ class Paket:
         self._nomor_resi = _validasi_dan_normalisasi_resi(value)
 
     @property
-    def berat(self) -> float:
-        """Berat paket dalam satuan kilogram."""
+    def berat(self) -> Optional[float]:
+        """Berat paket dalam satuan kilogram (opsional)."""
         return self._berat
 
     @berat.setter
-    def berat(self, value: float) -> None:
+    def berat(self, value: Optional[float]) -> None:
+        if value is None or value == "":
+            self._berat = None
+            return
         berat_float = float(value)
         if berat_float <= 0:
             raise ValueError("Berat paket harus lebih dari 0 kg.")
@@ -184,13 +211,17 @@ class Paket:
         Returns:
             Objek Paket baru yang sudah tervalidasi.
         """
+        berat_raw = data.get("berat")
+        berat_val = (
+            None if berat_raw is None or str(berat_raw).strip() == "" else float(berat_raw)
+        )
         return cls(
             nomor_resi=str(data["nomor_resi"]),
             nama_barang=str(data["nama_barang"]),
             pengirim=str(data["pengirim"]),
             penerima=str(data["penerima"]),
             gedung_tujuan=str(data["gedung_tujuan"]),
-            berat=float(data["berat"]),
+            berat=berat_val,
             status=str(data["status"]),
         )
 
