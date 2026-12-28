@@ -1,4 +1,3 @@
-"""Pembangkit dataset dummy CSV 1.500 paket yang reprodusibel untuk Modul A."""
 
 import csv
 import random
@@ -7,7 +6,7 @@ from typing import Dict, List, Tuple
 
 from modul_a.paket import KATALOG_BARANG, STATUS_VALID, Paket, ResiGenerator
 
-DAFTAR_GEDUNG: List[str] = [f"Gedung {chr(ord('A') + i)}" for i in range(12)]
+DAFTAR_GEDUNG: List[str] = [f"Gedung {chr(ord('A') + i)}" for i in range(16)]
 
 DAFTAR_PENGIRIM: List[str] = [
     "Gudang Pusat",
@@ -53,27 +52,16 @@ HEADER_CSV: List[str] = [
 ]
 
 
+# Fungsi: Kelas pembangkit dataset paket dummy.
 class PaketGenerator:
-    """Kelas khusus untuk membangkitkan dataset dummy paket dan menyimpannya ke CSV."""
 
+    # Fungsi: Menyiapkan generator dengan seed tetap.
     def __init__(self, seed: int = 42) -> None:
-        """Menginisialisasi generator dengan seed tetap agar hasil reprodusibel.
-
-        Args:
-            seed: Seed acak (default 42).
-        """
         self._seed: int = seed
         self._resi_gen: ResiGenerator = ResiGenerator()
 
+    # Fungsi: Membuat daftar paket dummy sebanyak jumlah yang diminta.
     def generate_dataset(self, jumlah: int = 1500) -> List[Paket]:
-        """Membangkitkan sejumlah objek Paket dummy secara deterministik.
-
-        Args:
-            jumlah: Banyaknya baris paket yang dibuat (default 1500).
-
-        Returns:
-            Daftar objek Paket sebanyak jumlah yang diminta.
-        """
         random.seed(self._seed)
         self._resi_gen.reset()
 
@@ -104,13 +92,8 @@ class PaketGenerator:
 
         return dataset
 
+    # Fungsi: Menyimpan daftar paket ke file CSV.
     def simpan_ke_csv(self, path: str, data: List[Paket]) -> None:
-        """Menyimpan daftar objek Paket ke dalam file CSV ber-encoding UTF-8.
-
-        Args:
-            path: Lokasi file CSV tujuan.
-            data: Daftar objek Paket yang akan ditulis.
-        """
         file_path = Path(path)
         file_path.parent.mkdir(parents=True, exist_ok=True)
 

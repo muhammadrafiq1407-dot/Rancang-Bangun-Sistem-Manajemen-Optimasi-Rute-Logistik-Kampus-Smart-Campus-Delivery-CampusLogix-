@@ -1,12 +1,12 @@
-"""Model data riwayat log dan adapter pemetaan gedung untuk Modul C."""
 
 from __future__ import annotations
 
 from datetime import datetime
 from typing import List, Tuple
 
-# Pemetaan deterministik placeholder Modul 1 (Gedung A..L) ke vertex resmi Modul 2.
+# Pemetaan deterministik placeholder Modul 1 (Gedung A..P) ke 16 vertex resmi Modul 2.
 # Disimpan sebagai list tuple (tanpa dict) agar tetap selaras dengan prinsip from scratch.
+# Root graf (Pos Utama) tetap "Gerbang" (POS_UTAMA di modul_b.graph_loader).
 PEMETAAN_GEDUNG_PLACEHOLDER: List[Tuple[str, str]] = [
     ("Gedung A", "Rektor"),
     ("Gedung B", "Perpus"),
@@ -20,23 +20,17 @@ PEMETAAN_GEDUNG_PLACEHOLDER: List[Tuple[str, str]] = [
     ("Gedung J", "GB FST"),
     ("Gedung K", "Mesjid"),
     ("Gedung L", "Lab"),
+    ("Gedung M", "IC"),
+    ("Gedung N", "G. Tarbiyah"),
+    ("Gedung O", "Kedai Gopal"),
+    ("Gedung P", "Gerbang"),
 ]
 
 STATUS_AKHIR_VALID: Tuple[str, ...] = ("Selesai", "Dibatalkan")
 
 
+# Fungsi: Memetakan nama gedung dataset ke simpul graf.
 def map_gedung_placeholder(nama_gedung: str) -> str:
-    """Memetakan nama placeholder 'Gedung A..L' Modul 1 ke vertex resmi Modul 2.
-
-    Jika nama gedung sudah merupakan nama vertex resmi (bukan placeholder),
-    nilai asli (setelah dirapikan) dikembalikan apa adanya.
-
-    Args:
-        nama_gedung: Nama gedung dari dataset CSV Modul 1 atau input.
-
-    Returns:
-        Nama gedung hasil pemetaan ke vertex resmi Modul 2.
-    """
     bersih = " ".join(nama_gedung.split())
     target_cf = bersih.casefold()
     for placeholder, vertex_resmi in PEMETAAN_GEDUNG_PLACEHOLDER:
@@ -45,9 +39,10 @@ def map_gedung_placeholder(nama_gedung: str) -> str:
     return bersih
 
 
+# Fungsi: Model catatan riwayat pengiriman.
 class LogEntry:
-    """Ringkasan catatan riwayat paket yang telah selesai atau dibatalkan."""
 
+    # Fungsi: Menginisialisasi objek dengan parameter awal.
     def __init__(
         self,
         nomor_resi: str,
@@ -59,21 +54,6 @@ class LogEntry:
         hops: int = 0,
         waktu_aksi: str | None = None,
     ) -> None:
-        """Membuat satu entri log riwayat untuk disimpan pada Stack LIFO.
-
-        Args:
-            nomor_resi: Nomor resi unik paket.
-            nama_barang: Nama barang yang dikirim.
-            gedung_tujuan: Gedung tujuan akhir (vertex resmi Modul 2).
-            status_akhir: Status akhir paket ('Selesai' atau 'Dibatalkan').
-            rute_singkat: Representasi teks rute BFS dari Pos Utama.
-            total_jarak: Total jarak rute dalam meter.
-            hops: Jumlah transit (edge) pada rute BFS.
-            waktu_aksi: Timestamp ISO/lokal saat aksi dilakukan (opsional).
-
-        Raises:
-            ValueError: Jika status_akhir tidak valid atau nomor_resi kosong.
-        """
         if not isinstance(nomor_resi, str) or not nomor_resi.strip():
             raise ValueError("Nomor resi pada LogEntry tidak boleh kosong.")
         if status_akhir not in STATUS_AKHIR_VALID:
@@ -95,48 +75,48 @@ class LogEntry:
             else datetime.now().strftime("%Y-%m-%d %H:%M:%S")
         )
 
+    # Fungsi: Properti nomor resi.
     @property
     def nomor_resi(self) -> str:
-        """Nomor resi paket."""
         return self._nomor_resi
 
+    # Fungsi: Properti nama barang.
     @property
     def nama_barang(self) -> str:
-        """Nama barang paket."""
         return self._nama_barang
 
+    # Fungsi: Properti gedung tujuan.
     @property
     def gedung_tujuan(self) -> str:
-        """Gedung tujuan resmi paket."""
         return self._gedung_tujuan
 
+    # Fungsi: Properti status akhir.
     @property
     def status_akhir(self) -> str:
-        """Status akhir ('Selesai' atau 'Dibatalkan')."""
         return self._status_akhir
 
+    # Fungsi: Properti ringkasan rute.
     @property
     def rute_singkat(self) -> str:
-        """Teks rute BFS dari Gerbang ke tujuan."""
         return self._rute_singkat
 
+    # Fungsi: Properti total jarak rute.
     @property
     def total_jarak(self) -> int:
-        """Total jarak tempuh rute dalam meter."""
         return self._total_jarak
 
+    # Fungsi: Properti jumlah hop rute.
     @property
     def hops(self) -> int:
-        """Jumlah transit (edge) pada rute."""
         return self._hops
 
+    # Fungsi: Properti waktu aksi dicatat.
     @property
     def waktu_aksi(self) -> str:
-        """Waktu pencatatan log aksi."""
         return self._waktu_aksi
 
+    # Fungsi: Mengubah catatan menjadi dictionary ringkasan.
     def to_summary_dict(self) -> dict[str, object]:
-        """Mengembalikan ringkasan log sebagai dictionary untuk tampilan CLI."""
         return {
             "nomor_resi": self._nomor_resi,
             "nama_barang": self._nama_barang,
@@ -148,6 +128,7 @@ class LogEntry:
             "total_jarak": self._total_jarak,
         }
 
+    # Fungsi: Representasi teks objek untuk debugging.
     def __repr__(self) -> str:
         return (
             f"LogEntry(nomor_resi={self._nomor_resi!r}, "

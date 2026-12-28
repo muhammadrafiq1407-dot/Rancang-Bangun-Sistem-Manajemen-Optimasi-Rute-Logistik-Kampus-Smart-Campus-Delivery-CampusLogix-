@@ -95,7 +95,7 @@ campuslogix/
     ```python
     nomor_resi = f"ARP-{kode_barang}-{self._tahun}{self._counter:04d}"
     ```
-  * `gedung_tujuan` sementara menggunakan *placeholder* 12 gedung kampus (`Gedung A` s.d. `Gedung L`) yang nantinya akan disinkronkan dengan vertex Modul B.
+  * `gedung_tujuan` sementara menggunakan *placeholder* 16 gedung kampus (`Gedung A` s.d. `Gedung P`) yang nantinya akan disinkronkan dengan vertex Modul B.
   * `berat` bervariasi realistis sesuai jenis barang (misal `0.1` kg untuk Flashdisk hingga `5.0` kg untuk Infokus/CCTV).
 
 ## 8. Standar *Benchmarking* Performa (`BenchmarkRunner`)

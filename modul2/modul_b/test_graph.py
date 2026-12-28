@@ -1,4 +1,3 @@
-"""Unit test mandiri untuk Modul B (Queue, Stack, CampusGraph, BFS, DFS, GraphLoader)."""
 
 from __future__ import annotations
 
@@ -11,10 +10,8 @@ from modul_b.structures import Queue, Stack
 
 
 class TestLinearStructures(unittest.TestCase):
-    """Pengujian Queue (FIFO) dan Stack (LIFO) berbasis Linked List."""
 
     def test_queue_fifo_order(self) -> None:
-        """Queue harus mengeluarkan elemen sesuai urutan masuk (FIFO)."""
         queue = Queue()
         self.assertTrue(queue.is_empty())
         queue.enqueue(10)
@@ -28,13 +25,11 @@ class TestLinearStructures(unittest.TestCase):
         self.assertEqual(queue.size, 0)
 
     def test_queue_empty_raises_index_error(self) -> None:
-        """dequeue() saat Queue kosong harus memunculkan IndexError."""
         queue = Queue()
         with self.assertRaises(IndexError):
             queue.dequeue()
 
     def test_stack_lifo_order(self) -> None:
-        """Stack harus mengeluarkan elemen terbalik dari urutan masuk (LIFO)."""
         stack = Stack()
         self.assertTrue(stack.is_empty())
         stack.push(1)
@@ -48,27 +43,22 @@ class TestLinearStructures(unittest.TestCase):
         self.assertEqual(stack.size, 0)
 
     def test_stack_empty_raises_index_error(self) -> None:
-        """pop() saat Stack kosong harus memunculkan IndexError."""
         stack = Stack()
         with self.assertRaises(IndexError):
             stack.pop()
 
 
 class TestCampusGraph(unittest.TestCase):
-    """Pengujian integritas struktur graf, BFS, DFS, dan validasi input."""
 
     def setUp(self) -> None:
-        """Siapkan graf kampus default sebelum setiap pengujian."""
         self.graph = GraphLoader.build_default_campus_graph()
 
     def test_graph_structure_integrity(self) -> None:
-        """Graf default harus memiliki tepat 16 vertex dan 22 edge."""
         self.assertEqual(self.graph.num_vertices, 16)
         self.assertEqual(self.graph.num_edges, 22)
         self.assertEqual(self.graph.vertices, DEFAULT_VERTICES)
 
     def test_bfs_normal_case_gerbang_to_gb_fst(self) -> None:
-        """BFS dari Gerbang ke GB FST harus menemukan jalur valid dengan hops minimum."""
         result = self.graph.bfs_shortest_hops(POS_UTAMA, "GB FST")
         self.assertTrue(result["found"])
 
@@ -97,7 +87,6 @@ class TestCampusGraph(unittest.TestCase):
         self.assertEqual(self.graph.calculate_path_distance(green_path), 750)
 
     def test_bfs_start_equals_goal(self) -> None:
-        """BFS dengan start == goal harus mengembalikan hops=0 dan total_distance=0."""
         result = self.graph.bfs_shortest_hops(POS_UTAMA, POS_UTAMA)
         self.assertTrue(result["found"])
         self.assertEqual(result["path"], [POS_UTAMA])
@@ -105,7 +94,6 @@ class TestCampusGraph(unittest.TestCase):
         self.assertEqual(result["total_distance"], 0)
 
     def test_dfs_reachability_all_16_vertices_unique(self) -> None:
-        """DFS reachability dari Gerbang harus mengunjungi 16 gedung tanpa duplikasi."""
         result = self.graph.dfs_reachability(POS_UTAMA)
         visit_order = result["visit_order"]
         assert isinstance(visit_order, list)
@@ -117,7 +105,6 @@ class TestCampusGraph(unittest.TestCase):
         self.assertEqual(visit_order[0], POS_UTAMA)
 
     def test_dfs_find_path_valid(self) -> None:
-        """DFS find path dari Gerbang ke GB FST harus menghasilkan jalur valid."""
         result = self.graph.dfs_find_path(POS_UTAMA, "GB FST")
         self.assertTrue(result["found"])
         path = result["path"]
@@ -128,7 +115,6 @@ class TestCampusGraph(unittest.TestCase):
         self.assertEqual(result["total_distance"], self.graph.calculate_path_distance(path))
 
     def test_invalid_vertex_raises_value_error(self) -> None:
-        """Vertex fiktif harus memunculkan ValueError pada operasi graf."""
         with self.assertRaises(ValueError):
             self.graph.bfs_shortest_hops(POS_UTAMA, "Gedung Z")
         with self.assertRaises(ValueError):
@@ -141,7 +127,6 @@ class TestCampusGraph(unittest.TestCase):
             self.graph.resolve_vertex_name("   ")
 
     def test_case_insensitive_vertex_lookup(self) -> None:
-        """Pencarian vertex tidak boleh membedakan huruf besar/kecil dan spasi ganda."""
         self.assertEqual(self.graph.resolve_vertex_name("gerbang"), "Gerbang")
         self.assertEqual(self.graph.resolve_vertex_name("GERBANG"), "Gerbang")
         self.assertEqual(self.graph.resolve_vertex_name("  gb   fst "), "GB FST")
@@ -163,7 +148,6 @@ class TestCampusGraph(unittest.TestCase):
         self.assertEqual(self.graph.num_vertices, 16)
 
     def test_invalid_edge_weight_raises_value_error(self) -> None:
-        """Bobot edge <= 0 atau non-integer harus memunculkan ValueError."""
         with self.assertRaises(ValueError):
             self.graph.add_edge("Gerbang", "Rektor", 0)
         with self.assertRaises(ValueError):
@@ -172,7 +156,6 @@ class TestCampusGraph(unittest.TestCase):
             self.graph.add_edge("Gerbang", "Rektor", True)  # type: ignore[arg-type]
 
     def test_disconnected_graph_not_found(self) -> None:
-        """BFS dan DFS pada graf terputus harus melaporkan tidak ditemukan/tidak penuh."""
         disconnected = CampusGraph()
         disconnected.add_vertex("A")
         disconnected.add_vertex("B")
@@ -188,7 +171,6 @@ class TestCampusGraph(unittest.TestCase):
         self.assertFalse(dfs_reach["all_reachable"])
 
     def test_load_from_csv_matches_default(self) -> None:
-        """Graf yang dimuat dari CSV harus memiliki jumlah vertex dan edge yang sama."""
         csv_path = Path(__file__).resolve().parent.parent / "data" / "graf_kampus_16v_22e.csv"
         loaded = GraphLoader.load_from_csv(str(csv_path))
         self.assertEqual(loaded.num_vertices, 16)

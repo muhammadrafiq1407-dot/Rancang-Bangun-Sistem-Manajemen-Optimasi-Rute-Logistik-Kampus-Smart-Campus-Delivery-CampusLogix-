@@ -1,8 +1,3 @@
-"""Paket Modul C CampusLogix: Integrasi Sistem & Analisis Komputasi.
-
-Modul ini mengimpor kelas dari Modul 1 (modul_a) dan Modul 2 (modul_b)
-secara read-only tanpa mengubah atau menambahkan file di folder keduanya.
-"""
 
 import sys
 from pathlib import Path

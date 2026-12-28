@@ -1,4 +1,3 @@
-"""Loader data peta kampus (16 vertex & 22 edge) untuk Modul B CampusLogix."""
 
 from __future__ import annotations
 
@@ -54,16 +53,12 @@ DEFAULT_EDGES: list[tuple[str, str, int]] = [
 ]
 
 
+# Fungsi: Kelas pemuat graf.
 class GraphLoader:
-    """Kelas utilitas untuk membangun objek CampusGraph dari data default atau CSV."""
 
+    # Fungsi: Membangun graf kampus bawaan.
     @staticmethod
     def build_default_campus_graph() -> CampusGraph:
-        """Membangun graf peta kampus standar (16 vertex, 22 edge tak berarah).
-
-        Returns:
-            Objek CampusGraph yang sudah terisi seluruh gedung dan jalurnya.
-        """
         graph = CampusGraph(directed=False)
         for vertex in DEFAULT_VERTICES:
             graph.add_vertex(vertex)
@@ -71,24 +66,9 @@ class GraphLoader:
             graph.add_edge(src, dst, weight)
         return graph
 
+    # Fungsi: Memuat graf dari file CSV.
     @staticmethod
     def load_from_csv(path: str) -> CampusGraph:
-        """Memuat graf tak berarah dari file CSV edge berbobot.
-
-        Format kolom CSV yang didukung:
-        - ``src,dst,weight``
-        - ``asal,tujuan,bobot``
-
-        Args:
-            path: Lokasi file CSV edge graf kampus.
-
-        Returns:
-            Objek CampusGraph hasil pemuatan dari CSV.
-
-        Raises:
-            FileNotFoundError: Jika file CSV tidak ditemukan.
-            ValueError: Jika header CSV tidak sesuai atau nilai bobot tidak valid.
-        """
         csv_path = Path(path)
         if not csv_path.exists():
             raise FileNotFoundError(f"File CSV graf tidak ditemukan: {path}")

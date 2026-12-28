@@ -1,4 +1,3 @@
-"""Entitas data Paket dan generator Nomor Resi dinamis untuk Modul A."""
 
 from datetime import datetime
 from typing import Dict, Iterable, Optional
@@ -24,18 +23,8 @@ STATUS_VALID: tuple[str, ...] = (
 )
 
 
+# Fungsi: Memvalidasi format resi dan menormalkannya.
 def _validasi_dan_normalisasi_resi(nomor_resi: str) -> str:
-    """Memvalidasi format nomor resi lalu menormalisasi ke huruf besar.
-
-    Args:
-        nomor_resi: String nomor resi yang akan divalidasi.
-
-    Returns:
-        Nomor resi yang telah di-strip dan diubah menjadi huruf besar.
-
-    Raises:
-        ValueError: Jika nomor resi kosong, bukan str, atau formatnya salah.
-    """
     if not isinstance(nomor_resi, str) or not nomor_resi.strip():
         raise ValueError("Nomor resi tidak boleh kosong.")
 
@@ -47,26 +36,16 @@ def _validasi_dan_normalisasi_resi(nomor_resi: str) -> str:
     return normal
 
 
+# Fungsi: Kelas pembuat nomor resi unik.
 class ResiGenerator:
-    """Generator nomor resi dinamis berbasis tahun sistem dan counter FIFO."""
 
+    # Fungsi: Menginisialisasi objek dengan parameter awal.
     def __init__(self) -> None:
-        """Menginisialisasi counter urutan pesanan dan tahun berjalan sistem."""
         self._counter: int = 0
         self._tahun: int = datetime.now().year
 
+    # Fungsi: Membuat nomor resi baru dari kode barang.
     def generate(self, kode_barang: str) -> str:
-        """Membuat nomor resi baru dengan pola ARP-<KODE>-<TAHUN><URUTAN>.
-
-        Args:
-            kode_barang: Kode barang 3 huruf dari katalog.
-
-        Returns:
-            Nomor resi unik terformat.
-
-        Raises:
-            ValueError: Jika kode barang kosong atau bukan string.
-        """
         if not isinstance(kode_barang, str) or not kode_barang.strip():
             raise ValueError("Kode barang tidak boleh kosong.")
 
@@ -74,17 +53,13 @@ class ResiGenerator:
         kode = kode_barang.strip().upper()
         return f"ARP-{kode}-{self._tahun}{self._counter:04d}"
 
+    # Fungsi: Mengatur ulang penghitung resi.
     def reset(self) -> None:
-        """Mengatur ulang counter ke 0 dan menyegarkan tahun dari jam sistem."""
         self._counter = 0
         self._tahun = datetime.now().year
 
+    # Fungsi: Menyinkronkan penghitung dengan daftar resi yang ada.
     def sync_from_resi(self, daftar_resi: Iterable[str]) -> None:
-        """Menyelaraskan counter dengan nomor urut resi tertinggi pada tahun aktif.
-
-        Args:
-            daftar_resi: Kumpulan nomor resi yang sudah ada di Hash Table.
-        """
         prefix_tahun = str(self._tahun)
         max_urutan = self._counter
 
@@ -104,9 +79,10 @@ class ResiGenerator:
         self._counter = max_urutan
 
 
+# Fungsi: Model data paket.
 class Paket:
-    """Merepresentasikan satu data paket inventaris kampus."""
 
+    # Fungsi: Menginisialisasi objek dengan parameter awal.
     def __init__(
         self,
         nomor_resi: str,
@@ -117,20 +93,6 @@ class Paket:
         berat: Optional[float] = None,
         status: str = "Diproses",
     ) -> None:
-        """Membuat objek Paket sekaligus memvalidasi atribut utamanya.
-
-        Args:
-            nomor_resi: Identitas unik paket.
-            nama_barang: Nama barang dari katalog kampus.
-            pengirim: Nama pengirim atau unit asal.
-            penerima: Nama penerima paket.
-            gedung_tujuan: Gedung tujuan di area kampus.
-            berat: Berat paket dalam kg (> 0), opsional.
-            status: Status awal paket yang valid.
-
-        Raises:
-            ValueError: Jika nomor resi, berat, atau status tidak valid.
-        """
         self.nomor_resi: str = _validasi_dan_normalisasi_resi(nomor_resi)
         self.nama_barang: str = nama_barang
         self.pengirim: str = pengirim
@@ -139,20 +101,22 @@ class Paket:
         self.berat: Optional[float] = berat
         self.status: str = status
 
+    # Fungsi: Getter/setter nomor resi (dengan validasi).
     @property
     def nomor_resi(self) -> str:
-        """Nomor resi paket yang sudah dinormalisasi."""
         return self._nomor_resi
 
+    # Fungsi: Getter/setter nomor resi (dengan validasi).
     @nomor_resi.setter
     def nomor_resi(self, value: str) -> None:
         self._nomor_resi = _validasi_dan_normalisasi_resi(value)
 
+    # Fungsi: Getter/setter berat (dengan validasi).
     @property
     def berat(self) -> Optional[float]:
-        """Berat paket dalam satuan kilogram (opsional)."""
         return self._berat
 
+    # Fungsi: Getter/setter berat (dengan validasi).
     @berat.setter
     def berat(self, value: Optional[float]) -> None:
         if value is None or value == "":
@@ -163,34 +127,24 @@ class Paket:
             raise ValueError("Berat paket harus lebih dari 0 kg.")
         self._berat = berat_float
 
+    # Fungsi: Getter/setter status (dengan validasi).
     @property
     def status(self) -> str:
-        """Status pengiriman paket saat ini."""
         return self._status
 
+    # Fungsi: Getter/setter status (dengan validasi).
     @status.setter
     def status(self, value: str) -> None:
         if value not in STATUS_VALID:
             raise ValueError(f"Status tidak valid: {value}")
         self._status = value
 
+    # Fungsi: Mengubah status paket.
     def update_status(self, status_baru: str) -> None:
-        """Memperbarui status paket setelah validasi.
-
-        Args:
-            status_baru: Status baru yang termasuk dalam STATUS_VALID.
-
-        Raises:
-            ValueError: Jika status_baru tidak valid.
-        """
         self.status = status_baru
 
+    # Fungsi: Mengubah paket menjadi dictionary.
     def to_dict(self) -> Dict[str, object]:
-        """Mengonversi objek Paket menjadi dictionary untuk serialisasi CSV.
-
-        Returns:
-            Dictionary berisi seluruh atribut paket.
-        """
         return {
             "nomor_resi": self.nomor_resi,
             "nama_barang": self.nama_barang,
@@ -201,16 +155,9 @@ class Paket:
             "status": self.status,
         }
 
+    # Fungsi: Membuat objek Paket dari dictionary.
     @classmethod
     def from_dict(cls, data: Dict[str, object]) -> "Paket":
-        """Membuat objek Paket dari dictionary (misal satu baris CSV).
-
-        Args:
-            data: Dictionary dengan kunci sesuai header kolom CSV.
-
-        Returns:
-            Objek Paket baru yang sudah tervalidasi.
-        """
         berat_raw = data.get("berat")
         berat_val = (
             None if berat_raw is None or str(berat_raw).strip() == "" else float(berat_raw)
@@ -225,6 +172,7 @@ class Paket:
             status=str(data["status"]),
         )
 
+    # Fungsi: Representasi teks objek untuk debugging.
     def __repr__(self) -> str:
         return (
             f"Paket(nomor_resi={self.nomor_resi!r}, "

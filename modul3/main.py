@@ -1,8 +1,3 @@
-"""Antarmuka CLI Terpadu CampusLogix (Modul C).
-
-Seluruh operasi print() dan input() dipusatkan di kelas CampusLogixCLI.
-Logika bisnis dan struktur data diimpor dari modul_c, modul_a, dan modul_b.
-"""
 
 from __future__ import annotations
 
@@ -26,20 +21,24 @@ from modul_c.system import CampusLogixSystem
 LEBAR_GARIS = 70
 
 
+# Fungsi: Kelas antarmuka CLI terintegrasi.
 class CampusLogixCLI:
-    """Antarmuka terminal interaktif dan mode demo otomatis CampusLogix."""
 
+    # Fungsi: Menyiapkan sistem dan state CLI.
     def __init__(self) -> None:
         self._system: CampusLogixSystem = CampusLogixSystem()
 
+    # Fungsi: Membuat garis pemisah.
     def _garis(self, char: str = "─") -> str:
         return char * (LEBAR_GARIS - 2)
 
+    # Fungsi: Mencetak judul section.
     def _judul_section(self, teks: str) -> None:
         print(f"\n┌{self._garis('─')}┐")
         print(f"│ {teks:<{LEBAR_GARIS - 4}} │")
         print(f"└{self._garis('─')}┘")
 
+    # Fungsi: Mencetak header dan menu utama.
     def _cetak_header_menu(self) -> None:
         stats = self._system.get_statistik_sistem()
         lf = float(stats["load_factor"])
@@ -70,6 +69,7 @@ class CampusLogixCLI:
         print(f"║ {'0. Keluar':<{LEBAR_GARIS - 4}} ║")
         print(f"╚{self._garis('═')}╝")
 
+    # Fungsi: Mencetak info hasil bootstrap data.
     def _cetak_bootstrap(self, info: dict[str, object]) -> None:
         self._judul_section("Inisialisasi Sistem CampusLogix")
         print(f"  Dataset paket dimuat : {info['loaded_count']} paket (HashTable)")
@@ -85,9 +85,10 @@ class CampusLogixCLI:
         if int(info["mapped_count"]) > 0:
             print(
                 f"  [Adapter Read-Only]  : {info['mapped_count']} tujuan placeholder "
-                "('Gedung A..L') dipetakan otomatis ke vertex resmi Modul 2."
+                "('Gedung A..P') dipetakan otomatis ke vertex resmi Modul 2."
             )
 
+    # Fungsi: Mencetak detail rute pengiriman.
     def _cetak_detail_rute(self, rute: dict[str, object]) -> None:
         if not rute["found"]:
             print("    Rute BFS        : Tidak ditemukan jalur ke gedung tujuan.")
@@ -100,6 +101,7 @@ class CampusLogixCLI:
             f"{rute['total_distance']} meter"
         )
 
+    # Fungsi: Menu: lacak paket dan rutenya.
     def _menu_lacak_paket(self) -> None:
         self._judul_section("1. Lacak Paket & Rekomendasi Rute (BFS)")
         resi = input("  Masukkan nomor resi: ")
@@ -133,6 +135,7 @@ class CampusLogixCLI:
         print(f"      Status        : {paket.status}")
         self._cetak_detail_rute(rute)
 
+    # Fungsi: Menu: tambah paket baru.
     def _menu_tambah_paket(self) -> None:
         self._judul_section("2. Tambah Paket Baru (HashTable & Queue)")
         katalog = self._system.get_katalog_barang()
@@ -176,6 +179,7 @@ class CampusLogixCLI:
         if isinstance(rute, dict):
             self._cetak_detail_rute(rute)
 
+    # Fungsi: Menu: proses antrean pengiriman berikutnya.
     def _menu_proses_antrean(self) -> None:
         self._judul_section("3. Proses Antrean Pengiriman Berikutnya (FIFO)")
         hasil = self._system.proses_antrean_berikutnya()
@@ -203,6 +207,7 @@ class CampusLogixCLI:
         self._cetak_detail_rute(rute)
         print(f"      Sisa Queue    : {self._system.delivery_queue.size} resi")
 
+    # Fungsi: Menu: selesaikan/batalkan paket.
     def _menu_tutup_paket(self) -> None:
         self._judul_section("4. Selesaikan / Batalkan Paket (Stack & Hapus)")
         resi = input("  Masukkan nomor resi: ")
@@ -224,6 +229,7 @@ class CampusLogixCLI:
         print(f"      Rute Log      : {entry.rute_singkat} ({entry.hops} transit, {entry.total_jarak} m)")
         print(f"      Ukuran Aktif  : HashTable={self._system.hash_table.size}, Stack Log={self._system.history_stack.size}")
 
+    # Fungsi: Menu: lihat riwayat pengiriman.
     def _menu_lihat_riwayat(self) -> None:
         self._judul_section("5. Riwayat Log Terbaru (LIFO — Puncak Stack)")
         raw = input("  Tampilkan berapa log terbaru? (Enter = 10): ").strip()
@@ -247,6 +253,7 @@ class CampusLogixCLI:
             )
             print(f"      Rute: {entry.rute_singkat} ({entry.hops} transit, {entry.total_jarak} m)")
 
+    # Fungsi: Menu: inspeksi keterjangkauan graf (DFS).
     def _menu_inspeksi_dfs(self) -> None:
         self._judul_section("6. Inspeksi Keterhubungan Kampus (DFS Reachability)")
         hasil = self._system.inspeksi_dfs(self._system.pos_utama)
@@ -260,6 +267,7 @@ class CampusLogixCLI:
         print(f"  Semua Terhubung   : {'Ya' if hasil['all_reachable'] else 'Tidak'}")
         print(f"  Urutan Kunjungan  : {' -> '.join(urutan)}")
 
+    # Fungsi: Menu: statistik sistem.
     def _menu_statistik(self) -> None:
         self._judul_section("7. Statistik Performa HashTable & Sistem")
         stats = self._system.get_statistik_sistem()
@@ -284,6 +292,7 @@ class CampusLogixCLI:
                     f"α {lf_lama:.4f} -> {lf_baru:.4f}"
                 )
 
+    # Fungsi: Menu: demo otomatis.
     def _menu_demo_otomatis(self) -> None:
         self._judul_section("8. MODE DEMO OTOMATIS — 3 SKENARIO LAPORAN")
         skenario_list = self._system.pilih_skenario_demo()
@@ -337,6 +346,7 @@ class CampusLogixCLI:
             f"Total={int(stats['size']) + int(stats['history_size'])} (sesuai total dibuat={stats['total_paket_dibuat']})"
         )
 
+    # Fungsi: Mencetak tabel daftar paket.
     def _cetak_tabel_paket(self, daftar: list[object], start_no: int = 1) -> None:
         if not daftar:
             print("  (Tidak ada paket yang ditampilkan.)")
@@ -357,6 +367,7 @@ class CampusLogixCLI:
                 f"{penerima:<16} │ {tujuan:<12} │ {status}"
             )
 
+    # Fungsi: Menu: daftar dan cari paket aktif.
     def _menu_daftar_cari_paket(self) -> None:
         self._judul_section("9. Daftar & Cari Paket Aktif (Tanpa Resi)")
         print("  1. Lihat Semua Paket Aktif (per halaman)")
@@ -467,8 +478,8 @@ class CampusLogixCLI:
         else:
             print("  [!] Pilihan sub-menu tidak valid (masukkan 1-4).")
 
+    # Fungsi: Loop utama CLI.
     def jalankan(self, auto_demo: bool = False) -> None:
-        """Memulai sistem dari dataset default lalu menjalankan CLI atau mode demo."""
         try:
             info = self._system.bootstrap(
                 csv_paket_path=str(_DEFAULT_CSV_PAKET),

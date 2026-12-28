@@ -1,4 +1,3 @@
-"""Entry point CLI untuk Modul A CampusLogix (seluruh print/input di sini)."""
 
 import csv
 from pathlib import Path
@@ -13,8 +12,8 @@ CSV_PATH = Path("data") / "paket_dummy_1500.csv"
 LEBAR_GARIS = 66
 
 
+# Fungsi: Membaca file CSV dan mengubahnya menjadi daftar objek Paket.
 def muat_dari_csv(path: Path) -> List[Paket]:
-    """Membaca daftar objek Paket dari file CSV."""
     data: List[Paket] = []
     with path.open(mode="r", encoding="utf-8", newline="") as file_csv:
         reader = csv.DictReader(file_csv)
@@ -23,26 +22,29 @@ def muat_dari_csv(path: Path) -> List[Paket]:
     return data
 
 
+# Fungsi: Membuat bar teks sederhana untuk visualisasi rasio.
 def buat_bar(rasio: float, panjang: int = 20, isi: str = "█", kosong: str = "░") -> str:
-    """Membuat progress bar teks sederhana dari rasio 0.0 hingga 1.0."""
     rasio_aman = max(0.0, min(1.0, rasio))
     jumlah_isi = int(round(rasio_aman * panjang))
     return isi * jumlah_isi + kosong * (panjang - jumlah_isi)
 
 
+# Fungsi: Kelas antarmuka CLI untuk Modul A.
 class CampusLogixCLI:
-    """Antarmuka CLI interaktif untuk demo dan operasional Modul A."""
 
+    # Fungsi: Menyiapkan state awal CLI (tabel hash, generator).
     def __init__(self) -> None:
         self._tabel: HashTable = HashTable()
         self._resi_gen: ResiGenerator = ResiGenerator()
         self._dataset_path: Path = CSV_PATH
 
+    # Fungsi: Mencetak judul section di terminal.
     def _judul_section(self, teks: str) -> None:
         print(f"\n┌{'─' * (LEBAR_GARIS - 2)}┐")
         print(f"│ {teks:<{LEBAR_GARIS - 4}} │")
         print(f"└{'─' * (LEBAR_GARIS - 2)}┘")
 
+    # Fungsi: Menampilkan menu utama.
     def _cetak_menu(self) -> None:
         lf = self._tabel.get_load_factor()
         bar_lf = buat_bar(lf / 1.0, panjang=14)
@@ -79,6 +81,7 @@ class CampusLogixCLI:
         print(f"║ {'  0. Keluar':<{LEBAR_GARIS - 4}} ║")
         print(f"╚{'═' * (LEBAR_GARIS - 2)}╝")
 
+    # Fungsi: Mencetak statistik hash table.
     def _cetak_stats(self, label: str, stats: dict) -> None:
         self._judul_section(label)
         lf = float(stats["load_factor"])
@@ -101,6 +104,7 @@ class CampusLogixCLI:
         if "avg_search_us" in stats:
             print(f"  Rata-rata Search    : {stats['avg_search_us']:.4f} us/paket")
 
+    # Fungsi: Mencetak riwayat penambahan dan resize tabel.
     def _cetak_riwayat_resize(self, tabel: HashTable, judul: str = "Riwayat Penambahan / Resize") -> None:
         self._judul_section(judul)
         riwayat = tabel.resize_history
@@ -134,6 +138,7 @@ class CampusLogixCLI:
             bar_tahap = buat_bar(cap_baru / cap_max, panjang=30)
             print(f"  Resize #{tahap:<2} : [{bar_tahap}] {cap_baru:>4} slot")
 
+    # Fungsi: Mencetak distribusi panjang rantai bucket.
     def _cetak_distribusi_rantai(self, tabel: HashTable) -> None:
         distribusi = tabel.get_chain_distribution()
         if not distribusi:
@@ -150,6 +155,7 @@ class CampusLogixCLI:
             label_len = "Kosong" if length == 0 else f"{length} node"
             print(f"  {label_len:>7} │ {count:>13} │ {persen:>5.1f}% │ {bar}")
 
+    # Fungsi: Membangkitkan dataset dummy lalu menyimpannya ke CSV.
     def _generate_csv(self) -> None:
         self._judul_section("Generate Dataset CSV")
         generator = PaketGenerator(seed=42)
@@ -157,6 +163,7 @@ class CampusLogixCLI:
         generator.simpan_ke_csv(str(self._dataset_path), dataset)
         print(f"  ✔ Berhasil membuat {len(dataset)} data di: {self._dataset_path}")
 
+    # Fungsi: Memuat data CSV ke dalam hash table.
     def _muat_csv_ke_tabel(self) -> None:
         if not self._dataset_path.exists():
             print(f"\n  [!] File {self._dataset_path} belum ada. Jalankan menu 1 terlebih dahulu.")
@@ -177,6 +184,7 @@ class CampusLogixCLI:
         self._cetak_stats("Statistik Hash Table Dinamis", stats)
         self._cetak_riwayat_resize(self._tabel, "Ringkasan Penambahan Kapasitas Selama Pemuatan")
 
+    # Fungsi: Mencari paket berdasarkan nomor resi/kata kunci.
     def _cari_paket(self) -> None:
         self._judul_section("Cari Paket")
         resi = input("  Masukkan nomor resi: ")
@@ -204,6 +212,7 @@ class CampusLogixCLI:
                 continue
             print(f"    • {key:<13}: {val}")
 
+    # Fungsi: Menambah paket baru lewat input pengguna.
     def _tambah_paket(self) -> None:
         self._judul_section("Tambah Paket Baru")
         print("  Katalog Barang:")
@@ -309,6 +318,7 @@ class CampusLogixCLI:
         except (ValueError, TypeError) as err:
             print(f"  [!] Gagal menambahkan paket: {err}")
 
+    # Fungsi: Mengubah status paket.
     def _update_status(self) -> None:
         self._judul_section("Update Status Paket")
         resi = input("  Masukkan nomor resi: ")
@@ -321,6 +331,7 @@ class CampusLogixCLI:
         except ValueError as err:
             print(f"  [!] Gagal memperbarui status: {err}")
 
+    # Fungsi: Menghapus paket dari tabel.
     def _hapus_paket(self) -> None:
         self._judul_section("Hapus Paket")
         if self._tabel.size == 0:
@@ -393,6 +404,7 @@ class CampusLogixCLI:
         else:
             print("  ✖ Paket tidak ditemukan.")
 
+    # Fungsi: Menampilkan statistik hash table.
     def _tampilkan_statistik(self) -> None:
         stats = self._tabel.get_stats()
         self._cetak_stats("Statistik Hash Table Saat Ini", stats)
@@ -409,6 +421,7 @@ class CampusLogixCLI:
         self._judul_section(f"Peta {min(limit, self._tabel.capacity)} Bucket Pertama")
         print(self._tabel.display_bucket_summary(limit=limit))
 
+    # Fungsi: Menampilkan bucket yang mengalami collision.
     def _lihat_collision(self) -> None:
         self._judul_section("Visualisasi Collision (Separate Chaining)")
         if self._tabel.size == 0:
@@ -431,9 +444,11 @@ class CampusLogixCLI:
             "Singly Linked List\n  yang menangani collision tanpa mengganggu bucket lain."
         )
 
+    # Fungsi: Menampilkan riwayat resize.
     def _lihat_riwayat_resize(self) -> None:
         self._cetak_riwayat_resize(self._tabel)
 
+    # Fungsi: Menjalankan dan menampilkan benchmark performa.
     def _jalankan_benchmark(self) -> None:
         if not self._dataset_path.exists():
             print(f"\n  [!] File {self._dataset_path} belum ada. Jalankan menu 1 terlebih dahulu.")
@@ -469,8 +484,8 @@ class CampusLogixCLI:
             "  sehingga waktu pencarian tetap mendekati O(1)."
         )
 
+    # Fungsi: Loop utama menu CLI.
     def run(self) -> None:
-        """Menjalankan loop menu CLI utama."""
         while True:
             self._cetak_menu()
             pilihan = input("  Pilih menu (0-10): ").strip()

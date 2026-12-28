@@ -1,4 +1,3 @@
-"""Demo CLI Interaktif untuk Modul B CampusLogix (Graph, BFS, DFS)."""
 
 from __future__ import annotations
 
@@ -29,8 +28,8 @@ GREEN_PATH_MANUAL: list[str] = [
 ]
 
 
+# Fungsi: Memuat graf kampus dari CSV atau default.
 def load_campus_graph() -> tuple[CampusGraph, str]:
-    """Memuat graf dari file CSV jika tersedia, atau dari data default."""
     csv_path = Path(__file__).resolve().parent / "data" / "graf_kampus_16v_22e.csv"
     if csv_path.exists():
         try:
@@ -43,15 +42,15 @@ def load_campus_graph() -> tuple[CampusGraph, str]:
     return GraphLoader.build_default_campus_graph(), "Data Default"
 
 
+# Fungsi: Mencetak header program.
 def print_header() -> None:
-    """Menampilkan judul aplikasi CLI Modul B."""
     print("=" * 72)
     print("  CAMPUSLOGIX - MODUL B: PEMETAAN WILAYAH & PENELUSURAN RUTE KAMPUS")
     print("=" * 72)
 
 
+# Fungsi: Mencetak informasi graf.
 def print_graph_info(graph: CampusGraph, source_label: str) -> None:
-    """Menampilkan ringkasan metrik graf dan isi Adjacency List."""
     v = graph.num_vertices
     e = graph.num_edges
     max_edges = (v * (v - 1)) // 2
@@ -69,13 +68,13 @@ def print_graph_info(graph: CampusGraph, source_label: str) -> None:
     print(graph.display_adjacency_list())
 
 
+# Fungsi: Mencetak hasil pencarian rute.
 def print_route_result(
     graph: CampusGraph,
     title: str,
     result: dict[str, object],
     elapsed_ms: float,
 ) -> None:
-    """Menampilkan hasil penelusuran jalur BFS atau DFS."""
     print(f"\n--- {title} ---")
     if not result["found"]:
         print("Rute tidak ditemukan.")
@@ -98,8 +97,8 @@ def print_route_result(
     print(render_ascii_campus_map(graph, path))
 
 
+# Fungsi: Menampilkan hasil BFS (rute hop terpendek).
 def show_bfs(graph: CampusGraph, start: str, goal: str) -> None:
-    """Menjalankan dan menampilkan hasil BFS."""
     start_name = graph.resolve_vertex_name(start)
     goal_name = graph.resolve_vertex_name(goal)
     t0 = time.perf_counter()
@@ -110,8 +109,8 @@ def show_bfs(graph: CampusGraph, start: str, goal: str) -> None:
     )
 
 
+# Fungsi: Menampilkan simpul yang terjangkau via DFS.
 def show_dfs_reachability(graph: CampusGraph, start: str) -> None:
-    """Menjalankan dan menampilkan hasil DFS reachability."""
     start_name = graph.resolve_vertex_name(start)
     t0 = time.perf_counter()
     result = graph.dfs_reachability(start_name)
@@ -127,8 +126,8 @@ def show_dfs_reachability(graph: CampusGraph, start: str) -> None:
     print(f"Waktu eksekusi       : {elapsed_ms:.4f} ms")
 
 
+# Fungsi: Menampilkan jalur hasil DFS.
 def show_dfs_path(graph: CampusGraph, start: str, goal: str) -> None:
-    """Menjalankan dan menampilkan satu rute dari DFS."""
     start_name = graph.resolve_vertex_name(start)
     goal_name = graph.resolve_vertex_name(goal)
     t0 = time.perf_counter()
@@ -139,8 +138,8 @@ def show_dfs_path(graph: CampusGraph, start: str, goal: str) -> None:
     )
 
 
+# Fungsi: Membandingkan rute DFS dan BFS.
 def show_comparison_green_vs_bfs(graph: CampusGraph) -> None:
-    """Membandingkan jalur hijau manual dengan hasil BFS untuk Gerbang -> GB FST."""
     manual_distance = graph.calculate_path_distance(GREEN_PATH_MANUAL)
     manual_hops = len(GREEN_PATH_MANUAL) - 1
     bfs_result = graph.bfs_shortest_hops(POS_UTAMA, DEFAULT_GOAL)
@@ -158,13 +157,13 @@ def show_comparison_green_vs_bfs(graph: CampusGraph) -> None:
     )
 
 
+# Fungsi: Membuat peta HTML interaktif.
 def generate_html_map(
     graph: CampusGraph,
     start: str = POS_UTAMA,
     goal: str = DEFAULT_GOAL,
     open_browser: bool = True,
 ) -> Optional[Path]:
-    """Membuat file HTML/SVG interaktif peta graf kampus dan opsional membukanya."""
     try:
         start_name = graph.resolve_vertex_name(start)
         goal_name = graph.resolve_vertex_name(goal)
@@ -189,8 +188,8 @@ def generate_html_map(
     return saved_path
 
 
+# Fungsi: Menjalankan mode demo otomatis.
 def run_demo_mode(graph: CampusGraph, source_label: str) -> None:
-    """Menjalankan seluruh fitur Modul B secara otomatis tanpa input pengguna."""
     print_header()
     print_graph_info(graph, source_label)
     show_bfs(graph, POS_UTAMA, DEFAULT_GOAL)
@@ -200,8 +199,8 @@ def run_demo_mode(graph: CampusGraph, source_label: str) -> None:
     generate_html_map(graph, POS_UTAMA, DEFAULT_GOAL, open_browser=False)
 
 
+# Fungsi: Menjalankan unit test.
 def run_unit_tests() -> None:
-    """Menjalankan unit test Modul B dari menu CLI."""
     print("\n--- MENJALANKAN UNIT TEST MODUL B ---")
     suite = unittest.defaultTestLoader.discover(
         start_dir=str(Path(__file__).resolve().parent / "modul_b"),
@@ -211,20 +210,17 @@ def run_unit_tests() -> None:
     runner.run(suite)
 
 
+# Fungsi: Mencetak daftar simpul/gedung.
 def print_available_vertices(graph: CampusGraph) -> None:
-    """Menampilkan daftar seluruh nama gedung yang tersedia."""
     print("Daftar gedung tersedia:", ", ".join(graph.vertices))
 
 
+# Fungsi: Meminta pengguna memilih simpul yang valid.
 def prompt_vertex(
     graph: CampusGraph,
     prompt_text: str,
     default_value: str,
 ) -> Optional[str]:
-    """Meminta input nama gedung (tidak peka huruf besar/kecil) dengan validasi.
-
-    Mengembalikan nama resmi gedung, atau None jika pengguna membatalkan input.
-    """
     while True:
         try:
             raw = input(
@@ -248,8 +244,8 @@ def prompt_vertex(
             print_available_vertices(graph)
 
 
+# Fungsi: Menjalankan CLI interaktif.
 def run_interactive_cli(graph: CampusGraph, source_label: str) -> None:
-    """Menjalankan loop menu interaktif CLI Modul B."""
     print_header()
     while True:
         print("\nMenu Utama:")
@@ -329,8 +325,8 @@ def run_interactive_cli(graph: CampusGraph, source_label: str) -> None:
             print(f"[Error Validasi] {err}")
 
 
+# Fungsi: Titik masuk program.
 def main() -> None:
-    """Titik masuk utama program CLI Modul B."""
     try:
         graph, source_label = load_campus_graph()
         if "--demo" in sys.argv:

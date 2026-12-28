@@ -1,4 +1,3 @@
-"""Representasi Graf Berbobot dengan Adjacency List (Singly Linked List) serta BFS & DFS."""
 
 from __future__ import annotations
 
@@ -7,97 +6,62 @@ from typing import Optional
 from modul_b.structures import Queue, Stack
 
 
+# Fungsi: Node sisi untuk adjacency list.
 class EdgeNode:
-    """Simpul sisi (edge) pada rantai Singly Linked List Adjacency List.
 
-    Attributes:
-        target_idx: Indeks vertex tujuan pada daftar vertex graf.
-        weight: Bobot jarak sisi dalam satuan meter (bilangan bulat positif).
-        next: Referensi ke EdgeNode tetangga berikutnya.
-    """
-
+    # Fungsi: Menginisialisasi objek dengan parameter awal.
     def __init__(
         self,
         target_idx: int,
         weight: int,
         next: Optional[EdgeNode] = None,
     ) -> None:
-        """Inisialisasi simpul edge baru.
-
-        Args:
-            target_idx: Indeks vertex tujuan.
-            weight: Jarak/bobot edge dalam meter.
-            next: Simpul edge berikutnya dalam linked list.
-        """
         self.target_idx: int = target_idx
         self.weight: int = weight
         self.next: Optional[EdgeNode] = next
 
+    # Fungsi: Representasi teks objek untuk debugging.
     def __repr__(self) -> str:
-        """Representasi teks singkat dari EdgeNode."""
         return f"EdgeNode(target_idx={self.target_idx}, weight={self.weight})"
 
 
+# Fungsi: Graf kampus berbasis adjacency list.
 class CampusGraph:
-    """Graf peta kampus menggunakan Adjacency List berbasis Singly Linked List.
 
-    Mendukung graf tak berarah maupun berarah, penelusuran BFS untuk rute
-    dengan jumlah transit (edge) minimum, serta DFS iteratif untuk reachability
-    dan pencarian jalur.
-    """
-
+    # Fungsi: Menginisialisasi objek dengan parameter awal.
     def __init__(self, directed: bool = False) -> None:
-        """Inisialisasi graf kosong.
-
-        Args:
-            directed: Jika True graf bersifat berarah; default False (tak berarah).
-        """
         self._vertices: list[str] = []
         self._adj: list[Optional[EdgeNode]] = []
         self._directed: bool = directed
         self._num_edges: int = 0
 
+    # Fungsi: Properti jumlah simpul.
     @property
     def num_vertices(self) -> int:
-        """Jumlah simpul (vertex) yang tersimpan dalam graf."""
         return len(self._vertices)
 
+    # Fungsi: Properti jumlah sisi.
     @property
     def num_edges(self) -> int:
-        """Jumlah jalur (edge) unik dalam graf."""
         return self._num_edges
 
+    # Fungsi: Properti apakah graf berarah.
     @property
     def directed(self) -> bool:
-        """Menunjukkan apakah graf bersifat berarah."""
         return self._directed
 
+    # Fungsi: Properti daftar nama simpul.
     @property
     def vertices(self) -> list[str]:
-        """Salinan daftar nama vertex untuk menjaga enkapsulasi."""
         return list(self._vertices)
 
+    # Fungsi: Menormalkan nama simpul.
     @staticmethod
     def _normalize_name(name: str) -> str:
-        """Menormalisasi nama gedung agar pencarian tidak peka huruf besar/kecil.
-
-        Args:
-            name: Nama gedung mentah.
-
-        Returns:
-            Nama gedung dengan spasi dirapikan dan huruf diseragamkan (casefold).
-        """
         return " ".join(name.split()).casefold()
 
+    # Fungsi: Mencari indeks simpul (None/-1 jika tidak ada).
     def _find_vertex_index(self, name: str) -> int:
-        """Mencari indeks vertex berdasarkan nama tanpa membedakan huruf besar/kecil.
-
-        Args:
-            name: Nama gedung/vertex.
-
-        Returns:
-            Indeks vertex jika ditemukan, atau -1 jika tidak ada.
-        """
         if not isinstance(name, str):
             return -1
         target = self._normalize_name(name)
@@ -108,18 +72,8 @@ class CampusGraph:
                 return idx
         return -1
 
+    # Fungsi: Mengambil indeks simpul, error jika tidak ada.
     def _require_vertex_index(self, name: str) -> int:
-        """Mengembalikan indeks vertex atau memunculkan ValueError jika tidak ada.
-
-        Args:
-            name: Nama gedung/vertex yang dicari.
-
-        Returns:
-            Indeks vertex yang valid.
-
-        Raises:
-            ValueError: Jika nama gedung kosong atau tidak terdaftar di graf.
-        """
         if not isinstance(name, str) or not name.strip():
             raise ValueError("Nama gedung tidak boleh kosong.")
         idx = self._find_vertex_index(name)
@@ -127,31 +81,13 @@ class CampusGraph:
             raise ValueError(f"Gedung tidak ditemukan: {name.strip()}")
         return idx
 
+    # Fungsi: Mengubah input nama menjadi nama simpul resmi.
     def resolve_vertex_name(self, name: str) -> str:
-        """Mengembalikan nama resmi vertex dari input tanpa membedakan kapitalisasi.
-
-        Args:
-            name: Nama gedung dari input pengguna.
-
-        Returns:
-            Nama resmi (kanonis) gedung seperti yang tersimpan di graf.
-
-        Raises:
-            ValueError: Jika nama gedung kosong atau tidak terdaftar di graf.
-        """
         idx = self._require_vertex_index(name)
         return self._vertices[idx]
 
+    # Fungsi: Menambah node sisi ke adjacency list.
     def _append_edge_node(self, src_idx: int, dst_idx: int, weight: int) -> None:
-        """Menambahkan EdgeNode di akhir rantai linked list adjacency milik src_idx.
-
-        Penambahan di akhir menjaga urutan tetangga tetap sesuai urutan input.
-
-        Args:
-            src_idx: Indeks vertex asal.
-            dst_idx: Indeks vertex tujuan.
-            weight: Bobot jarak dalam meter.
-        """
         new_node = EdgeNode(dst_idx, weight)
         head = self._adj[src_idx]
         if head is None:
@@ -163,16 +99,8 @@ class CampusGraph:
             current = current.next
         current.next = new_node
 
+    # Fungsi: Mengambil bobot sisi antara dua simpul.
     def _get_edge_weight(self, src_idx: int, dst_idx: int) -> Optional[int]:
-        """Mengambil bobot edge dari src_idx ke dst_idx jika ada.
-
-        Args:
-            src_idx: Indeks vertex asal.
-            dst_idx: Indeks vertex tujuan.
-
-        Returns:
-            Bobot edge (int) jika terhubung, atau None jika tidak ada sisi.
-        """
         current = self._adj[src_idx]
         while current is not None:
             if current.target_idx == dst_idx:
@@ -180,17 +108,8 @@ class CampusGraph:
             current = current.next
         return None
 
+    # Fungsi: Menyusun jalur dari array parent.
     def _reconstruct_path(self, parent: list[int], start_idx: int, goal_idx: int) -> list[str]:
-        """Merekonstruksi jalur nama gedung dari larik parent BFS/DFS.
-
-        Args:
-            parent: Larik pendahulu untuk setiap vertex.
-            start_idx: Indeks vertex awal.
-            goal_idx: Indeks vertex tujuan.
-
-        Returns:
-            Daftar nama gedung berurutan dari start ke goal.
-        """
         reversed_path: list[str] = []
         current_idx = goal_idx
         while current_idx != -1:
@@ -201,18 +120,8 @@ class CampusGraph:
         reversed_path.reverse()
         return reversed_path
 
+    # Fungsi: Menambah simpul baru.
     def add_vertex(self, name: str) -> int:
-        """Menambahkan gedung (vertex) baru ke graf jika belum ada.
-
-        Args:
-            name: Nama gedung/vertex yang akan ditambahkan.
-
-        Returns:
-            Indeks vertex yang baru ditambahkan atau yang sudah ada.
-
-        Raises:
-            ValueError: Jika nama gedung kosong.
-        """
         if not isinstance(name, str):
             raise ValueError("Nama gedung harus berupa teks.")
         cleaned_name = " ".join(name.split())
@@ -227,17 +136,8 @@ class CampusGraph:
         self._adj.append(None)
         return len(self._vertices) - 1
 
+    # Fungsi: Menambah sisi berbobot antar simpul.
     def add_edge(self, src: str, dst: str, weight: int) -> None:
-        """Menambahkan jalur berbobot (edge) antara dua gedung yang sudah ada.
-
-        Args:
-            src: Nama gedung asal.
-            dst: Nama gedung tujuan.
-            weight: Jarak jalur dalam satuan meter (harus > 0).
-
-        Raises:
-            ValueError: Jika salah satu gedung tidak ditemukan atau weight <= 0.
-        """
         src_idx = self._require_vertex_index(src)
         dst_idx = self._require_vertex_index(dst)
         if isinstance(weight, bool) or not isinstance(weight, int) or weight <= 0:
@@ -248,18 +148,8 @@ class CampusGraph:
             self._append_edge_node(dst_idx, src_idx, weight)
         self._num_edges += 1
 
+    # Fungsi: Mengambil tetangga suatu simpul beserta bobot.
     def get_neighbors(self, name: str) -> list[tuple[str, int]]:
-        """Mengembalikan daftar tetangga langsung beserta bobot jaraknya.
-
-        Args:
-            name: Nama gedung yang diperiksa.
-
-        Returns:
-            Daftar tuple (nama_tetangga, bobot_meter).
-
-        Raises:
-            ValueError: Jika gedung tidak ditemukan di graf.
-        """
         idx = self._require_vertex_index(name)
         neighbors: list[tuple[str, int]] = []
         current = self._adj[idx]
@@ -268,19 +158,8 @@ class CampusGraph:
             current = current.next
         return neighbors
 
+    # Fungsi: Menghitung total jarak sebuah jalur.
     def calculate_path_distance(self, path: list[str]) -> int:
-        """Menghitung total jarak (meter) dari sebuah urutan jalur gedung.
-
-        Args:
-            path: Daftar nama gedung yang dilewati secara berurutan.
-
-        Returns:
-            Total bobot jarak dalam meter (0 jika jalur berisi 0 atau 1 gedung).
-
-        Raises:
-            ValueError: Jika ada gedung tidak dikenal atau pasangan berurutan
-                tidak terhubung oleh edge.
-        """
         if len(path) <= 1:
             if len(path) == 1:
                 self._require_vertex_index(path[0])
@@ -298,24 +177,8 @@ class CampusGraph:
             total_distance += weight
         return total_distance
 
+    # Fungsi: BFS: mencari jalur dengan jumlah hop paling sedikit.
     def bfs_shortest_hops(self, start: str, goal: str) -> dict[str, object]:
-        """Mencari rute dengan jumlah transit (edge) minimum menggunakan BFS.
-
-        Args:
-            start: Nama gedung asal.
-            goal: Nama gedung tujuan.
-
-        Returns:
-            Dictionary berisi:
-                - found (bool): True jika jalur ditemukan.
-                - path (list[str]): Rute dari start ke goal.
-                - hops (int): Jumlah transit (edge) pada rute.
-                - total_distance (int): Total jarak rute dalam meter.
-                - visit_order (list[str]): Urutan kunjungan simpul selama BFS.
-
-        Raises:
-            ValueError: Jika start atau goal tidak ditemukan di graf.
-        """
         start_idx = self._require_vertex_index(start)
         goal_idx = self._require_vertex_index(goal)
 
@@ -372,21 +235,8 @@ class CampusGraph:
             "visit_order": visit_order,
         }
 
+    # Fungsi: DFS: mencari semua simpul yang terjangkau.
     def dfs_reachability(self, start: str) -> dict[str, object]:
-        """Menelusuri seluruh gedung yang dapat dijangkau dengan DFS iteratif.
-
-        Args:
-            start: Nama gedung titik awal inspeksi.
-
-        Returns:
-            Dictionary berisi:
-                - visit_order (list[str]): Urutan kunjungan vertex tanpa duplikasi.
-                - reachable_count (int): Jumlah vertex yang berhasil dijangkau.
-                - all_reachable (bool): True jika seluruh vertex graf terjangkau.
-
-        Raises:
-            ValueError: Jika start tidak ditemukan di graf.
-        """
         start_idx = self._require_vertex_index(start)
         visited: list[bool] = [False] * self.num_vertices
         visit_order: list[str] = []
@@ -420,26 +270,8 @@ class CampusGraph:
             "all_reachable": reachable_count == self.num_vertices,
         }
 
+    # Fungsi: DFS: mencari sebuah jalur ke tujuan.
     def dfs_find_path(self, start: str, goal: str) -> dict[str, object]:
-        """Mencari satu rute dari start ke goal menggunakan DFS iteratif.
-
-        DFS tidak menjamin jumlah transit minimum maupun jarak terpendek.
-
-        Args:
-            start: Nama gedung asal.
-            goal: Nama gedung tujuan.
-
-        Returns:
-            Dictionary berisi:
-                - found (bool): True jika jalur ditemukan.
-                - path (list[str]): Satu rute yang ditemukan DFS.
-                - hops (int): Jumlah transit (edge) pada rute.
-                - total_distance (int): Total jarak rute dalam meter.
-                - visit_order (list[str]): Urutan kunjungan simpul selama DFS.
-
-        Raises:
-            ValueError: Jika start atau goal tidak ditemukan di graf.
-        """
         start_idx = self._require_vertex_index(start)
         goal_idx = self._require_vertex_index(goal)
 
@@ -503,12 +335,8 @@ class CampusGraph:
             "visit_order": visit_order,
         }
 
+    # Fungsi: Menampilkan adjacency list dalam teks.
     def display_adjacency_list(self) -> str:
-        """Membentuk representasi teks dari seluruh Adjacency List graf.
-
-        Returns:
-            String multi-baris menampilkan setiap vertex beserta tetangga dan bobotnya.
-        """
         lines: list[str] = []
         for idx, vertex_name in enumerate(self._vertices):
             edge_texts: list[str] = []

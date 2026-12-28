@@ -1,8 +1,3 @@
-"""Visualisasi peta graf kampus Modul B CampusLogix (Terminal ASCII & HTML/SVG Interaktif).
-
-Seluruh visualisasi dibuat murni menggunakan Python Standard Library tanpa
-membutuhkan library eksternal seperti matplotlib atau networkx.
-"""
 
 from __future__ import annotations
 
@@ -44,8 +39,8 @@ GREEN_PATH_DEFAULT: list[str] = [
 ]
 
 
+# Fungsi: Mengambil sisi unik (tanpa duplikat arah).
 def _extract_unique_edges(graph: CampusGraph) -> list[tuple[str, str, int]]:
-    """Mengambil seluruh sisi unik dari graf tak berarah sebagai daftar tuple."""
     seen: set[tuple[str, str]] = set()
     edges: list[tuple[str, str, int]] = []
     for src in graph.vertices:
@@ -58,8 +53,8 @@ def _extract_unique_edges(graph: CampusGraph) -> list[tuple[str, str, int]]:
     return edges
 
 
+# Fungsi: Mengubah jalur menjadi himpunan sisi.
 def _path_edge_set(path: Optional[list[str]]) -> set[tuple[str, str]]:
-    """Membentuk himpunan pasangan sisi tak berarah yang berada pada sebuah jalur."""
     if not path or len(path) < 2:
         return set()
     edge_set: set[tuple[str, str]] = set()
@@ -69,23 +64,13 @@ def _path_edge_set(path: Optional[list[str]]) -> set[tuple[str, str]]:
     return edge_set
 
 
+# Fungsi: Menampilkan peta rute di terminal.
 def render_terminal_route_map(
     graph: CampusGraph,
     path: Optional[list[str]] = None,
     title: str = "PETA JALUR KAMPUS",
     use_color: bool = True,
 ) -> str:
-    """Merender diagram alur jalur + ringkasan peta graf di terminal (ASCII/Unicode).
-
-    Args:
-        graph: Objek CampusGraph yang akan ditampilkan.
-        path: Daftar nama gedung berurutan yang disorot (opsional).
-        title: Judul kotak diagram terminal.
-        use_color: Jika True, menambahkan pewarnaan ANSI untuk keterbacaan.
-
-    Returns:
-        String multi-baris siap dicetak di terminal.
-    """
     reset = "\033[0m" if use_color else ""
     cyan = "\033[96m" if use_color else ""
     green = "\033[92m" if use_color else ""
@@ -131,14 +116,15 @@ def render_terminal_route_map(
     return "\n".join(lines)
 
 
+# Fungsi: Membuat peta ASCII statis.
 def _render_static_map_ascii(
     graph: CampusGraph,
     highlight_path: Optional[list[str]] = None,
 ) -> str:
-    """Merender skema mini peta kampus ASCII yang menandai node pada jalur aktif."""
     active_nodes = set(highlight_path or [])
     active_edges = _path_edge_set(highlight_path)
 
+    # Fungsi: Memformat label simpul pada peta.
     def n(label: str) -> str:
         if highlight_path and label == highlight_path[0]:
             return f"[{label}*]"
@@ -148,6 +134,7 @@ def _render_static_map_ascii(
             return f"[{label}]"
         return f" {label} "
 
+    # Fungsi: Memformat sisi pada peta (aktif/normal).
     def e(u: str, v: str, normal: str, active: str) -> str:
         key = (u, v) if u <= v else (v, u)
         return active if key in active_edges else normal
@@ -168,14 +155,15 @@ def _render_static_map_ascii(
     return "\n".join(rows)
 
 
+# Fungsi: Menampilkan peta kampus ASCII.
 def render_ascii_campus_map(
     graph: CampusGraph,
     highlight_path: Optional[list[str]] = None,
 ) -> str:
-    """Merender skema peta kampus ASCII dengan jalur yang disorot."""
     return _render_static_map_ascii(graph, highlight_path)
 
 
+# Fungsi: Mengekspor peta interaktif ke file HTML.
 def export_interactive_html(
     graph: CampusGraph,
     output_path: str | Path,
@@ -183,23 +171,6 @@ def export_interactive_html(
     default_goal: str = "GB FST",
     green_path: Optional[list[str]] = None,
 ) -> Path:
-    """Membuat file HTML/SVG interaktif untuk memvisualisasikan graf dan jalur kampus.
-
-    File HTML bersifat mandiri (self-contained, tanpa CDN/internet) dan menampilkan:
-    - Seluruh 16 vertex & 22 edge dengan bobot jarak (meter)
-    - Sorotan jalur BFS, DFS, Jalur Hijau Manual, dan tombol bandingkan
-    - Pemilihan gedung asal & tujuan secara interaktif langsung di browser
-
-    Args:
-        graph: Objek CampusGraph yang akan divisualisasikan.
-        output_path: Lokasi file HTML keluaran.
-        default_start: Nama gedung awal default.
-        default_goal: Nama gedung tujuan default.
-        green_path: Jalur referensi manual (default: jalur hijau UIN Suska).
-
-    Returns:
-        Path absolut ke file HTML yang berhasil dibuat.
-    """
     manual_path = list(green_path) if green_path is not None else list(GREEN_PATH_DEFAULT)
     edges = _extract_unique_edges(graph)
 

@@ -1,4 +1,3 @@
-"""Paket Modul A CampusLogix: Manajemen Inventaris Paket Berbasis Hash Table."""
 
 from modul_a.benchmark import BenchmarkRunner
 from modul_a.generator import PaketGenerator

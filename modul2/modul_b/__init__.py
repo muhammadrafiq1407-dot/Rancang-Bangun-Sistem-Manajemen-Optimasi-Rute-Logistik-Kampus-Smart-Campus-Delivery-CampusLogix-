@@ -1,4 +1,3 @@
-"""Paket Modul B CampusLogix: Pemetaan Wilayah & Penelusuran Rute Berbasis Graph."""
 
 from modul_b.graph import CampusGraph, EdgeNode
 from modul_b.graph_loader import DEFAULT_EDGES, DEFAULT_VERTICES, POS_UTAMA, GraphLoader

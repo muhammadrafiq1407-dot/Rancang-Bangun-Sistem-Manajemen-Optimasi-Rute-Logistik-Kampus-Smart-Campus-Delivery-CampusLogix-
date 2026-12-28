@@ -1,4 +1,3 @@
-"""Modul benchmarking performa Hash Table statis vs dinamis."""
 
 import time
 from typing import Dict, List
@@ -12,29 +11,15 @@ from modul_a.hash_table import (
 from modul_a.paket import Paket
 
 
+# Fungsi: Kelas untuk membandingkan performa hash table.
 class BenchmarkRunner:
-    """Mengukur performa penyisipan dan pencarian pada tabel statis vs dinamis."""
 
+    # Fungsi: Menyimpan data yang akan diuji.
     def __init__(self, data: List[Paket]) -> None:
-        """Menginisialisasi BenchmarkRunner dengan dataset paket yang sama.
-
-        Args:
-            data: Daftar objek Paket yang digunakan pada kedua skenario.
-        """
         self._data: List[Paket] = data
 
+    # Fungsi: Mengukur rata-rata waktu pencarian pada tabel.
     def ukur_waktu_search(self, tabel: HashTable, iterasi: int = 10) -> float:
-        """Mengukur rata-rata waktu pencarian per paket dalam mikrodetik.
-
-        Melakukan 1 kali warm-up sebelum pengukuran inti dengan perf_counter_ns().
-
-        Args:
-            tabel: Instance HashTable yang sudah terisi data.
-            iterasi: Jumlah pengulangan pencarian penuh atas seluruh dataset.
-
-        Returns:
-            Rata-rata waktu pencarian per paket dalam satuan mikrodetik (us).
-        """
         if not self._data or iterasi <= 0:
             return 0.0
 
@@ -54,12 +39,8 @@ class BenchmarkRunner:
         rata_rata_ns = (selesai_ns - mulai_ns) / total_pencarian
         return rata_rata_ns / 1000.0
 
+    # Fungsi: Menjalankan semua skenario benchmark dan mengembalikan hasilnya.
     def jalankan_semua(self) -> Dict[str, Dict[str, object]]:
-        """Menjalankan skenario A (statis) dan skenario B (dinamis).
-
-        Returns:
-            Dictionary berisi metrik kedua skenario beserta rata-rata waktu search.
-        """
         # Skenario A: Statis (kapasitas tetap 250 tanpa resize).
         tabel_statis = HashTable(
             capacity=KAPASITAS_AWAL,

@@ -1,4 +1,3 @@
-"""Pengujian end-to-end integrasi Modul C CampusLogix."""
 
 from __future__ import annotations
 
@@ -22,7 +21,6 @@ from modul_c.system import CampusLogixSystem
 
 
 class TestCampusLogixIntegration(unittest.TestCase):
-    """Rangkaian uji integrasi end-to-end antara Modul A, Modul B, dan Modul C."""
 
     def setUp(self) -> None:
         self.sys = CampusLogixSystem(pos_utama=POS_UTAMA)
@@ -33,8 +31,9 @@ class TestCampusLogixIntegration(unittest.TestCase):
         )
 
     def test_bootstrap_1500_dan_sinkronisasi_16_vertex(self) -> None:
-        """Seluruh 1.500 tujuan valid terhadap 16 vertex Modul 2 dan resize 2x tepat."""
         self.assertEqual(self.info["loaded_count"], 1500)
+        self.assertEqual(self.info["mapped_count"], 1500)
+        self.assertEqual(self.sys.pos_utama, "Gerbang")
         self.assertEqual(self.sys.hash_table.size, 1500)
         self.assertEqual(self.sys.hash_table.capacity, 2000)
         self.assertEqual(self.sys.hash_table.resize_count, 3)
@@ -50,7 +49,6 @@ class TestCampusLogixIntegration(unittest.TestCase):
             self.assertIsInstance(item, str)
 
     def test_alur_lengkap_tambah_lacak_selesaikan(self) -> None:
-        """Alur penuh: tambah -> lacak (huruf kecil) -> selesaikan -> Stack & Delete."""
         awal_size = self.sys.hash_table.size
         paket = self.sys.tambah_paket(
             kode_barang="ARD",
@@ -88,7 +86,6 @@ class TestCampusLogixIntegration(unittest.TestCase):
             self.sys.selesaikan_paket(paket.nomor_resi)
 
     def test_collision_bucket_tetap_utuh_setelah_delete(self) -> None:
-        """Menghapus 1 node pada bucket collision tidak menghilangkan node lain."""
         collisions = self.sys.hash_table.get_collision_buckets(limit=1)
         self.assertTrue(collisions, "Harus terdapat minimal 1 bucket dengan collision.")
         idx, panjang_awal, keys = collisions[0]
@@ -107,7 +104,6 @@ class TestCampusLogixIntegration(unittest.TestCase):
             self.assertIsNotNone(self.sys.hash_table.search(key))
 
     def test_lazy_deletion_pada_queue(self) -> None:
-        """Resi yang dibatalkan sebelum gilirannya otomatis dilewati (skip)."""
         sys_baru = CampusLogixSystem(pos_utama=POS_UTAMA)
         p1 = sys_baru.tambah_paket("HDM", "Kabel HDMI", "Pos", "Ani", "Rektor", 0.3)
         p2 = sys_baru.tambah_paket("FLS", "Flashdisk", "Pos", "Beni", "Lab", 0.1)
@@ -124,7 +120,6 @@ class TestCampusLogixIntegration(unittest.TestCase):
         self.assertIsNone(sys_baru.proses_antrean_berikutnya())
 
     def test_rute_gerbang_ke_gerbang(self) -> None:
-        """Tujuan sama dengan pos utama (Gerbang) menghasilkan 0 transit & 0 meter."""
         paket = self.sys.tambah_paket("QRN", "Al-Qur'an", "Gudang", "Staf", "gerbang", 0.5)
         hasil = self.sys.lacak_dan_rute(paket.nomor_resi)
         self.assertTrue(hasil["found"])
@@ -135,7 +130,6 @@ class TestCampusLogixIntegration(unittest.TestCase):
         self.assertEqual(rute["total_distance"], 0)
 
     def test_edge_cases_validasi_dan_struktur_kosong(self) -> None:
-        """Uji Queue/Stack kosong, resi invalid, resi tak ada, dan tujuan fiktif."""
         sys_kosong = CampusLogixSystem()
         self.assertIsNone(sys_kosong.proses_antrean_berikutnya())
         self.assertEqual(sys_kosong.lihat_riwayat_terbaru(5), [])
@@ -154,7 +148,6 @@ class TestCampusLogixIntegration(unittest.TestCase):
             sys_kosong.tambah_paket("HDM", "Kabel HDMI", "A", "B", "Gedung Fiktif", 0.5)
 
     def test_riwayat_lifo_non_destruktif_dan_invarian_jumlah(self) -> None:
-        """Urutan LIFO Stack terjaga dan size + history == total_paket_dibuat."""
         p1 = self.sys.tambah_paket("RTR", "Router", "A", "B", "IC", 0.8)
         p2 = self.sys.tambah_paket("SWT", "Switch", "A", "B", "G. Tarbiyah", 1.2)
         p3 = self.sys.tambah_paket("CTV", "CCTV", "A", "B", "Kedai Gopal", 2.0)
@@ -175,14 +168,12 @@ class TestCampusLogixIntegration(unittest.TestCase):
         )
 
     def test_dfs_reachability_16_gedung(self) -> None:
-        """DFS iteratif dari Gerbang menjangkau seluruh 16 gedung tanpa duplikat."""
         hasil = self.sys.inspeksi_dfs(POS_UTAMA)
         self.assertTrue(hasil["all_reachable"])
         self.assertEqual(hasil["reachable_count"], 16)
         self.assertEqual(len(set(hasil["visit_order"])), 16)
 
     def test_daftar_dan_cari_paket_tanpa_resi(self) -> None:
-        """Pengguna dapat melihat daftar paket aktif, mencari, dan cek isi antrean."""
         p_baru = self.sys.tambah_paket(
             kode_barang="ARD",
             nama_barang="Sensor Ultrasonik Unik",
