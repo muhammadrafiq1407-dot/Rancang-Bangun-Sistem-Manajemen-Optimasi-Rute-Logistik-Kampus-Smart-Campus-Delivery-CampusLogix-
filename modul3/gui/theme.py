@@ -94,15 +94,18 @@ FONT_MONO_SMALL = (FONT_MONO, 10)
 # Utilitas warna
 # =============================================================================
 
+# Fungsi: Mengubah warna heksadesimal menjadi tuple RGB.
 def _hex_to_rgb(color: str) -> tuple[int, int, int]:
     color = color.lstrip("#")
     return int(color[0:2], 16), int(color[2:4], 16), int(color[4:6], 16)
 
 
+# Fungsi: Mengubah nilai RGB menjadi string heksadesimal.
 def _rgb_to_hex(rgb: Sequence[float]) -> str:
     return "#%02X%02X%02X" % tuple(max(0, min(255, int(round(v)))) for v in rgb)
 
 
+# Fungsi: Mencampur dua warna berdasarkan rasio t.
 def blend(c1: str, c2: str, t: float) -> str:
     """Campur dua warna hex; t=0 → c1, t=1 → c2."""
     t = max(0.0, min(1.0, t))
@@ -110,14 +113,17 @@ def blend(c1: str, c2: str, t: float) -> str:
     return _rgb_to_hex([a[i] + (b[i] - a[i]) * t for i in range(3)])
 
 
+# Fungsi: Mencerahkan warna sebesar nilai tertentu.
 def lighten(color: str, amount: float) -> str:
     return blend(color, "#FFFFFF", amount)
 
 
+# Fungsi: Menggelapkan warna sebesar nilai tertentu.
 def darken(color: str, amount: float) -> str:
     return blend(color, "#000000", amount)
 
 
+# Fungsi: Mengambil warna interpolasi dari daftar gradasi.
 def gradient_color(stops: Sequence[str], t: float) -> str:
     """Ambil warna pada posisi t (0..1) dari gradasi multi-stop."""
     if not stops:
@@ -130,6 +136,7 @@ def gradient_color(stops: Sequence[str], t: float) -> str:
     return blend(stops[i], stops[i + 1], seg - i)
 
 
+# Fungsi: Memilih warna berdasarkan bobot jarak pada rentang.
 def weight_color(value: float, vmin: float, vmax: float) -> str:
     """Warna gradasi indah untuk sebuah nilai bobot/berat dalam rentang [vmin, vmax]."""
     if vmax <= vmin:
@@ -148,6 +155,7 @@ BERAT_KATEGORI: tuple[tuple[float, str, str], ...] = (
 )
 
 
+# Fungsi: Menentukan kategori dan warna berdasarkan berat paket.
 def berat_kategori(berat: float) -> tuple[int, str, str, str, str]:
     """Kembalikan (index, label, warna_solid, bg_lembut, fg_gelap) untuk berat paket."""
     for i, (batas, label, solid) in enumerate(BERAT_KATEGORI):
@@ -157,6 +165,7 @@ def berat_kategori(berat: float) -> tuple[int, str, str, str, str]:
     return len(BERAT_KATEGORI) - 1, label, solid, lighten(solid, 0.84), darken(solid, 0.45)
 
 
+# Fungsi: Mengembalikan teks rentang berat untuk indeks kategori.
 def berat_range_text(index: int) -> str:
     lower = 0.0 if index == 0 else BERAT_KATEGORI[index - 1][0]
     upper = BERAT_KATEGORI[index][0]
@@ -169,6 +178,7 @@ def berat_range_text(index: int) -> str:
 # TTK Theme
 # =============================================================================
 
+# Fungsi: Menerapkan tema warna dan style ttk pada aplikasi.
 def apply_theme(root: tk.Tk) -> ttk.Style:
     """Terapkan tema ttk berwarna di seluruh aplikasi."""
     root.configure(bg=BG_APP)
@@ -285,6 +295,7 @@ def apply_theme(root: tk.Tk) -> ttk.Style:
     return style
 
 
+# Fungsi: Mengatur warna tag baris pada tabel Treeview.
 def configure_treeview_tags(tree: ttk.Treeview) -> None:
     """Tag baris semantik untuk tabel (status & kategori berat)."""
     tree.tag_configure("odd", background=BG_SURFACE)
@@ -304,6 +315,7 @@ def configure_treeview_tags(tree: ttk.Treeview) -> None:
 # Widgets
 # =============================================================================
 
+# Fungsi: Tombol kustom dengan efek warna saat hover.
 class HoverButton(tk.Button):
     """Tombol flat modern dengan efek hover & varian warna."""
 
@@ -319,6 +331,7 @@ class HoverButton(tk.Button):
         "glass": ("#FFFFFF", "#F5F3FF", "#4C1D95", "#FFFFFF"),
     }
 
+    # Fungsi: Menginisialisasi widget dan komponen awalnya.
     def __init__(
         self,
         parent: tk.Widget,
@@ -361,14 +374,17 @@ class HoverButton(tk.Button):
         self.bind("<Enter>", self._on_enter)
         self.bind("<Leave>", self._on_leave)
 
+    # Fungsi: Mengubah warna tombol saat kursor masuk.
     def _on_enter(self, _event: tk.Event) -> None:
         if self._is_enabled and str(self["state"]) != "disabled":
             self.configure(bg=self._hover_bg)
 
+    # Fungsi: Mengembalikan warna tombol saat kursor keluar.
     def _on_leave(self, _event: tk.Event) -> None:
         if self._is_enabled and str(self["state"]) != "disabled":
             self.configure(bg=self._base_bg)
 
+    # Fungsi: Mengaktifkan atau menonaktifkan tombol.
     def set_enabled(self, enabled: bool) -> None:
         self._is_enabled = enabled
         if enabled:
@@ -377,9 +393,11 @@ class HoverButton(tk.Button):
             self.configure(state="disabled", bg=self._disabled_bg, fg=self._disabled_fg, cursor="arrow")
 
 
+# Fungsi: Canvas horizontal dengan latar belakang gradasi warna.
 class GradientStrip(tk.Canvas):
     """Kanvas tipis berisi gradasi horizontal (untuk aksen kartu/legenda)."""
 
+    # Fungsi: Menginisialisasi widget dan komponen awalnya.
     def __init__(
         self,
         parent: tk.Widget,
@@ -392,10 +410,12 @@ class GradientStrip(tk.Canvas):
         self._stops = tuple(stops)
         self.bind("<Configure>", lambda _e: self.redraw())
 
+    # Fungsi: Memperbarui daftar warna gradasi lalu menggambar ulang.
     def set_stops(self, stops: Sequence[str]) -> None:
         self._stops = tuple(stops)
         self.redraw()
 
+    # Fungsi: Menggambar ulang isi canvas sesuai ukuran terbaru.
     def redraw(self) -> None:
         self.delete("all")
         w = max(self.winfo_width(), 2)
@@ -406,9 +426,11 @@ class GradientStrip(tk.Canvas):
             self.create_rectangle(x, 0, x + step, h, fill=color, outline="")
 
 
+# Fungsi: Kontainer kartu dengan border dan opsional header.
 class Card(tk.Frame):
     """Kartu putih dengan garis aksen gradasi dan judul bertanda warna."""
 
+    # Fungsi: Menginisialisasi widget dan komponen awalnya.
     def __init__(
         self,
         parent: tk.Widget,
@@ -458,9 +480,11 @@ class Card(tk.Frame):
                 ).pack(side="right")
 
 
+# Fungsi: Kartu ringkasan metrik KPI beserta subteks.
 class KpiCard(tk.Frame):
     """Kartu metrik berwarna dengan ikon bulat & strip gradasi."""
 
+    # Fungsi: Menginisialisasi widget dan komponen awalnya.
     def __init__(
         self,
         parent: tk.Widget,
@@ -502,12 +526,14 @@ class KpiCard(tk.Frame):
         self._sub = tk.Label(text_col, text=subtext, bg=tint, fg=TEXT_SECONDARY, font=FONT_KPI_SUB, anchor="w")
         self._sub.pack(fill="x")
 
+    # Fungsi: Memperbarui nilai dan subteks metrik pada kartu.
     def update_metric(self, value: str, subtext: Optional[str] = None) -> None:
         self._value.configure(text=value)
         if subtext is not None:
             self._sub.configure(text=subtext)
 
 
+# Fungsi: Banner notifikasi sementara di bagian atas/bawah layar.
 class ToastBanner(tk.Frame):
     """Banner notifikasi inline dengan auto-dismiss."""
 
@@ -518,6 +544,7 @@ class ToastBanner(tk.Frame):
         "error": (DANGER_BG, "#9F1239", DANGER_BORDER, "✕", DANGER),
     }
 
+    # Fungsi: Menginisialisasi widget dan komponen awalnya.
     def __init__(self, parent: tk.Widget) -> None:
         super().__init__(parent, bg=BG_APP)
         self._after_id: Optional[str] = None
@@ -549,6 +576,7 @@ class ToastBanner(tk.Frame):
         self._close_btn.pack(side="right")
         self._close_btn.bind("<Button-1>", lambda _e: self.hide())
 
+    # Fungsi: Menampilkan pesan notifikasi sesuai level dan durasi.
     def show(self, message: str, level: str = "info", duration_ms: int = 6000) -> None:
         if self._after_id is not None:
             self.after_cancel(self._after_id)
@@ -567,6 +595,7 @@ class ToastBanner(tk.Frame):
         if duration_ms > 0:
             self._after_id = self.after(duration_ms, self.hide)
 
+    # Fungsi: Menyembunyikan banner notifikasi.
     def hide(self) -> None:
         if self._after_id is not None:
             self.after_cancel(self._after_id)

@@ -20,20 +20,24 @@ from gui.theme import (
 GAUGE_STOPS = ("#10B981", "#06B6D4", "#6366F1", "#A855F7", "#EC4899", "#F43F5E")
 
 
+# Fungsi: Widget gauge visual untuk load factor hash table.
 class LoadFactorGauge(tk.Canvas):
     """Gauge horizontal load factor HashTable dengan isian gradasi."""
 
+    # Fungsi: Menginisialisasi widget grafik.
     def __init__(self, parent: tk.Widget, height: int = 58, **kwargs) -> None:
         super().__init__(parent, bg=BG_SURFACE, highlightthickness=0, height=height, **kwargs)
         self._alpha: float = 0.0
         self._threshold: float = 0.80
         self.bind("<Configure>", lambda _e: self.redraw())
 
+    # Fungsi: Memperbarui nilai load factor dan batas ambang resize.
     def set_value(self, alpha: float, threshold: float = 0.80) -> None:
         self._alpha = max(0.0, float(alpha))
         self._threshold = max(0.1, float(threshold))
         self.redraw()
 
+    # Fungsi: Menggambar ulang grafik pada canvas.
     def redraw(self) -> None:
         self.delete("all")
         w = max(self.winfo_width(), 200)
@@ -65,18 +69,22 @@ class LoadFactorGauge(tk.Canvas):
         self.create_text(tx, bar_y2 + 9, text="ambang", fill=DANGER, font=(FONT_FAMILY, 7, "bold"))
 
 
+# Fungsi: Widget diagram batang distribusi panjang rantai bucket.
 class ChainDistributionChart(tk.Canvas):
     """Diagram batang distribusi panjang rantai bucket — warna batang gradasi."""
 
+    # Fungsi: Menginisialisasi widget grafik.
     def __init__(self, parent: tk.Widget, height: int = 190, **kwargs) -> None:
         super().__init__(parent, bg=BG_SURFACE, highlightthickness=0, height=height, **kwargs)
         self._data: list[tuple[int, int]] = []
         self.bind("<Configure>", lambda _e: self.redraw())
 
+    # Fungsi: Memperbarui data distribusi panjang rantai.
     def set_distribution(self, distribution: dict[int, int]) -> None:
         self._data = sorted(distribution.items(), key=lambda x: x[0])
         self.redraw()
 
+    # Fungsi: Menggambar ulang grafik pada canvas.
     def redraw(self) -> None:
         self.delete("all")
         w = max(self.winfo_width(), 240)

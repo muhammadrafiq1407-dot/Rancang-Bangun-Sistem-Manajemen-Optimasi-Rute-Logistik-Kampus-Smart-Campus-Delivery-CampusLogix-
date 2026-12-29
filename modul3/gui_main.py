@@ -17,6 +17,7 @@ for _p in (_MODUL3_DIR, _PROJECT_ROOT / "modul1", _PROJECT_ROOT / "modul2"):
 from gui.app import CampusLogixGUI
 
 
+# Fungsi: Titik masuk utama untuk menjalankan aplikasi GUI.
 def main() -> None:
     root = tk.Tk()
     # Improve DPI sharpness on Windows when supported

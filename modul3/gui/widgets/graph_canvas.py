@@ -32,9 +32,11 @@ NODE_GOAL = ACCENT_PINK
 NODE_VISIT = "#EDE9FE"
 
 
+# Fungsi: Widget canvas interaktif untuk menampilkan peta graf kampus.
 class CampusGraphCanvas(tk.Frame):
     """Kanvas graf kampus 16 vertex — bobot (jarak) tiap edge diwarnai gradasi."""
 
+    # Fungsi: Menginisialisasi canvas peta graf dan legendanya.
     def __init__(self, parent: tk.Widget, height: int = 320, **kwargs) -> None:
         super().__init__(
             parent,
@@ -77,6 +79,7 @@ class CampusGraphCanvas(tk.Frame):
             wlegend, text="dekat → jauh", bg="#F8F6FF", fg=TEXT_SECONDARY, font=FONT_SMALL
         ).pack(side="left", padx=(6, 2))
 
+    # Fungsi: Menambahkan satu item warna dan label pada legenda.
     def _add_legend_item(self, parent: tk.Widget, color: str, label: str) -> None:
         item = tk.Frame(parent, bg="#F8F6FF")
         item.pack(side="left", padx=(0, 14))
@@ -85,6 +88,7 @@ class CampusGraphCanvas(tk.Frame):
         dot.create_oval(1, 1, 11, 11, fill=color, outline=darken(color, 0.2))
         tk.Label(item, text=label, bg="#F8F6FF", fg=TEXT_SECONDARY, font=FONT_SMALL).pack(side="left")
 
+    # Fungsi: Menyetel data graf, rute sorotan, dan status keterjangkauan.
     def set_data(
         self,
         graph: CampusGraph,
@@ -98,11 +102,13 @@ class CampusGraphCanvas(tk.Frame):
         self._pos_utama = pos_utama
         self.redraw()
 
+    # Fungsi: Menghapus sorotan rute pada peta graf.
     def clear_highlight(self) -> None:
         self._highlight_path = []
         self._visit_order = []
         self.redraw()
 
+    # Fungsi: Mengambil daftar sisi unik beserta bobot dari graf.
     def _extract_edges(self) -> list[tuple[str, str, int]]:
         if self._graph is None:
             return []
@@ -117,6 +123,7 @@ class CampusGraphCanvas(tk.Frame):
                 edges.append((src, dst, weight))
         return edges
 
+    # Fungsi: Menggambar ulang simpul, sisi, dan label pada peta graf.
     def redraw(self) -> None:
         c = self._canvas
         c.delete("all")
@@ -144,6 +151,7 @@ class CampusGraphCanvas(tk.Frame):
         offset_x = (w - span_x * scale) / 2 - min_x * scale
         offset_y = (h - span_y * scale) / 2 - min_y * scale
 
+        # Fungsi: Mengubah koordinat relatif simpul menjadi piksel canvas.
         def to_xy(name: str) -> tuple[float, float]:
             bx, by = NODE_POSITIONS.get(name, (500, 300))
             return bx * scale + offset_x, by * scale + offset_y

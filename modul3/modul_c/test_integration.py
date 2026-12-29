@@ -20,8 +20,10 @@ from modul_c.models import LogEntry
 from modul_c.system import CampusLogixSystem
 
 
+# Fungsi: Kelas pengujian integrasi untuk CampusLogixSystem.
 class TestCampusLogixIntegration(unittest.TestCase):
 
+    # Fungsi: Menyiapkan sistem terintegrasi sebelum setiap pengujian.
     def setUp(self) -> None:
         self.sys = CampusLogixSystem(pos_utama=POS_UTAMA)
         self.info = self.sys.bootstrap(
@@ -30,6 +32,7 @@ class TestCampusLogixIntegration(unittest.TestCase):
             batch_antrean=30,
         )
 
+    # Fungsi: Menguji bootstrap 1.500 paket dan sinkronisasi 16 gedung.
     def test_bootstrap_1500_dan_sinkronisasi_16_vertex(self) -> None:
         self.assertEqual(self.info["loaded_count"], 1500)
         self.assertEqual(self.info["mapped_count"], 1500)
@@ -48,6 +51,7 @@ class TestCampusLogixIntegration(unittest.TestCase):
         for item in isi_antrean:
             self.assertIsInstance(item, str)
 
+    # Fungsi: Menguji alur tambah, lacak, hingga selesaikan paket.
     def test_alur_lengkap_tambah_lacak_selesaikan(self) -> None:
         awal_size = self.sys.hash_table.size
         paket = self.sys.tambah_paket(
@@ -85,6 +89,7 @@ class TestCampusLogixIntegration(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.sys.selesaikan_paket(paket.nomor_resi)
 
+    # Fungsi: Menguji rantai collision tetap utuh setelah penghapusan.
     def test_collision_bucket_tetap_utuh_setelah_delete(self) -> None:
         collisions = self.sys.hash_table.get_collision_buckets(limit=1)
         self.assertTrue(collisions, "Harus terdapat minimal 1 bucket dengan collision.")
@@ -103,6 +108,7 @@ class TestCampusLogixIntegration(unittest.TestCase):
             self.assertIn(key, rantai_sesudah)
             self.assertIsNotNone(self.sys.hash_table.search(key))
 
+    # Fungsi: Menguji lazy deletion untuk resi kedaluwarsa di antrean.
     def test_lazy_deletion_pada_queue(self) -> None:
         sys_baru = CampusLogixSystem(pos_utama=POS_UTAMA)
         p1 = sys_baru.tambah_paket("HDM", "Kabel HDMI", "Pos", "Ani", "Rektor", 0.3)
@@ -113,12 +119,36 @@ class TestCampusLogixIntegration(unittest.TestCase):
         self.assertIsNotNone(hasil)
         assert hasil is not None
         self.assertEqual(hasil["nomor_resi"], p2.nomor_resi)
+
+    # Fungsi: Menguji penghapusan paket langsung dari sistem.
+    def test_hapus_paket_langsung(self) -> None:
+        sys_baru = CampusLogixSystem(pos_utama=POS_UTAMA)
+        p1 = sys_baru.tambah_paket("HDM", "Kabel HDMI", "Pos", "Ani", "Rektor", 0.3)
+        p2 = sys_baru.tambah_paket("FLS", "Flashdisk", "Pos", "Beni", "Lab", 0.1)
+
+        dihapus = sys_baru.hapus_paket(p1.nomor_resi.lower())
+        self.assertEqual(dihapus.nomor_resi, p1.nomor_resi)
+        self.assertIsNone(sys_baru.hash_table.search(p1.nomor_resi))
+        self.assertEqual(sys_baru.history_stack.size, 0)
+
+        # Menghapus ulang atau resi kosong harus melempar ValueError.
+        with self.assertRaises(ValueError):
+            sys_baru.hapus_paket(p1.nomor_resi)
+        with self.assertRaises(ValueError):
+            sys_baru.hapus_paket("   ")
+
+        # Lazy deletion tetap melewatkan p1 di antrean.
+        hasil = sys_baru.proses_antrean_berikutnya()
+        self.assertIsNotNone(hasil)
+        assert hasil is not None
+        self.assertEqual(hasil["nomor_resi"], p2.nomor_resi)
         self.assertEqual(hasil["skipped_stale"], [p1.nomor_resi])
         self.assertEqual(sys_baru.last_skipped_stale, [p1.nomor_resi])
 
         # Queue sekarang kosong.
         self.assertIsNone(sys_baru.proses_antrean_berikutnya())
 
+    # Fungsi: Menguji perhitungan rute saat awal dan tujuan sama.
     def test_rute_gerbang_ke_gerbang(self) -> None:
         paket = self.sys.tambah_paket("QRN", "Al-Qur'an", "Gudang", "Staf", "gerbang", 0.5)
         hasil = self.sys.lacak_dan_rute(paket.nomor_resi)
@@ -129,6 +159,7 @@ class TestCampusLogixIntegration(unittest.TestCase):
         self.assertEqual(rute["hops"], 0)
         self.assertEqual(rute["total_distance"], 0)
 
+    # Fungsi: Menguji validasi input dan penanganan struktur kosong.
     def test_edge_cases_validasi_dan_struktur_kosong(self) -> None:
         sys_kosong = CampusLogixSystem()
         self.assertIsNone(sys_kosong.proses_antrean_berikutnya())
@@ -147,6 +178,7 @@ class TestCampusLogixIntegration(unittest.TestCase):
         with self.assertRaises(ValueError):
             sys_kosong.tambah_paket("HDM", "Kabel HDMI", "A", "B", "Gedung Fiktif", 0.5)
 
+    # Fungsi: Menguji urutan LIFO riwayat dan konsistensi jumlah data.
     def test_riwayat_lifo_non_destruktif_dan_invarian_jumlah(self) -> None:
         p1 = self.sys.tambah_paket("RTR", "Router", "A", "B", "IC", 0.8)
         p2 = self.sys.tambah_paket("SWT", "Switch", "A", "B", "G. Tarbiyah", 1.2)
@@ -167,12 +199,14 @@ class TestCampusLogixIntegration(unittest.TestCase):
             int(stats["total_paket_dibuat"]),
         )
 
+    # Fungsi: Menguji DFS menjangkau seluruh 16 gedung kampus.
     def test_dfs_reachability_16_gedung(self) -> None:
         hasil = self.sys.inspeksi_dfs(POS_UTAMA)
         self.assertTrue(hasil["all_reachable"])
         self.assertEqual(hasil["reachable_count"], 16)
         self.assertEqual(len(set(hasil["visit_order"])), 16)
 
+    # Fungsi: Menguji fitur daftar dan cari paket selain dengan resi.
     def test_daftar_dan_cari_paket_tanpa_resi(self) -> None:
         p_baru = self.sys.tambah_paket(
             kode_barang="ARD",

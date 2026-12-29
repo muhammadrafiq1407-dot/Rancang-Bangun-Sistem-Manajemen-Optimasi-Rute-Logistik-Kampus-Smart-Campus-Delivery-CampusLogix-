@@ -6,8 +6,10 @@ from modul_a.hash_table import HashTable
 from modul_a.paket import Paket
 
 
+# Fungsi: Kelas pengujian unit untuk HashTable.
 class TestHashTable(unittest.TestCase):
 
+    # Fungsi: Menguji insert dan search untuk 1.500 data paket.
     def test_insert_dan_search_1500_data(self) -> None:
         dataset = PaketGenerator(seed=42).generate_dataset(1500)
         tabel = HashTable(capacity=250, auto_resize=True)
@@ -24,6 +26,7 @@ class TestHashTable(unittest.TestCase):
             self.assertIsNotNone(hasil)
             self.assertEqual(hasil.nomor_resi, paket.nomor_resi)
 
+    # Fungsi: Menguji penolakan nomor resi duplikat saat insert.
     def test_penolakan_duplikat(self) -> None:
         tabel = HashTable(capacity=10)
         paket = Paket(
@@ -40,6 +43,7 @@ class TestHashTable(unittest.TestCase):
         self.assertFalse(tabel.insert(paket))
         self.assertEqual(tabel.size, 1)
 
+    # Fungsi: Menguji collision dan penghapusan node di head, tengah, dan tail.
     def test_collision_disengaja_head_tengah_tail(self) -> None:
         tabel = HashTable(capacity=1, auto_resize=False)
         p1 = Paket("ARP-HDM-20260001", "Kabel HDMI", "A", "B", "Gedung A", 0.5, "Diproses")
@@ -72,6 +76,7 @@ class TestHashTable(unittest.TestCase):
         self.assertIsNone(tabel.search(p1.nomor_resi))
         self.assertEqual(tabel.size, 0)
 
+    # Fungsi: Menguji penghapusan resi yang tidak ada di tabel.
     def test_delete_resi_tidak_ada(self) -> None:
         tabel = HashTable(capacity=10)
         paket = Paket("ARP-FLS-20260001", "Flashdisk", "A", "B", "Gedung D", 0.1, "Diproses")
@@ -80,6 +85,7 @@ class TestHashTable(unittest.TestCase):
         self.assertFalse(tabel.delete("ARP-FLS-20269999"))
         self.assertEqual(tabel.size, 1)
 
+    # Fungsi: Menguji pencarian paket berdasarkan kata kunci.
     def test_search_by_keyword(self) -> None:
         tabel = HashTable(capacity=10)
         p1 = Paket("ARP-HDM-20260001", "Kabel HDMI", "Gudang", "Budi Santoso", "Gedung A", 0.5, "Diproses")
@@ -94,6 +100,7 @@ class TestHashTable(unittest.TestCase):
         self.assertEqual(len(tabel.search_by_keyword("0003")), 1)
         self.assertEqual(tabel.search_by_keyword("tidak-ada"), [])
 
+    # Fungsi: Menguji pemicu resize otomatis tepat di batas load factor.
     def test_batas_resizing_tepat(self) -> None:
         dataset = PaketGenerator(seed=42).generate_dataset(201)
         tabel = HashTable(capacity=250, auto_resize=True)

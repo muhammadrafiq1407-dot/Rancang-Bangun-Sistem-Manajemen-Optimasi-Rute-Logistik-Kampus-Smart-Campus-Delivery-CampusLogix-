@@ -303,6 +303,21 @@ class CampusLogixSystem:
     def batalkan_paket(self, nomor_resi: str) -> LogEntry:
         return self._tutup_paket(nomor_resi, "Dibatalkan")
 
+    # Fungsi: Menghapus paket secara langsung dari HashTable tanpa arsip Stack.
+    def hapus_paket(self, nomor_resi: str) -> Paket:
+        if not nomor_resi or not nomor_resi.strip():
+            raise ValueError("Nomor resi tidak boleh kosong.")
+
+        resi_normal = nomor_resi.strip().upper()
+        paket = self._hash_table.search(resi_normal)
+        if paket is None:
+            raise ValueError(
+                f"Paket dengan resi '{resi_normal}' tidak ditemukan atau sudah dihapus."
+            )
+
+        self._hash_table.delete(paket.nomor_resi)
+        return paket
+
     # Fungsi: Mengambil riwayat terbaru.
     def lihat_riwayat_terbaru(self, limit: int = 10) -> List[LogEntry]:
         if limit <= 0 or self._history_stack.is_empty():

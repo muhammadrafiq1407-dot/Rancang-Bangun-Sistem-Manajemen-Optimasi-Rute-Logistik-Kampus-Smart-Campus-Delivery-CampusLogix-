@@ -9,8 +9,10 @@ from modul_b.graph_loader import DEFAULT_VERTICES, POS_UTAMA, GraphLoader
 from modul_b.structures import Queue, Stack
 
 
+# Fungsi: Kelas pengujian unit untuk Queue dan Stack.
 class TestLinearStructures(unittest.TestCase):
 
+    # Fungsi: Menguji urutan FIFO pada Queue.
     def test_queue_fifo_order(self) -> None:
         queue = Queue()
         self.assertTrue(queue.is_empty())
@@ -24,11 +26,13 @@ class TestLinearStructures(unittest.TestCase):
         self.assertTrue(queue.is_empty())
         self.assertEqual(queue.size, 0)
 
+    # Fungsi: Menguji dequeue Queue kosong melempar IndexError.
     def test_queue_empty_raises_index_error(self) -> None:
         queue = Queue()
         with self.assertRaises(IndexError):
             queue.dequeue()
 
+    # Fungsi: Menguji urutan LIFO pada Stack.
     def test_stack_lifo_order(self) -> None:
         stack = Stack()
         self.assertTrue(stack.is_empty())
@@ -42,22 +46,27 @@ class TestLinearStructures(unittest.TestCase):
         self.assertTrue(stack.is_empty())
         self.assertEqual(stack.size, 0)
 
+    # Fungsi: Menguji pop Stack kosong melempar IndexError.
     def test_stack_empty_raises_index_error(self) -> None:
         stack = Stack()
         with self.assertRaises(IndexError):
             stack.pop()
 
 
+# Fungsi: Kelas pengujian unit untuk CampusGraph.
 class TestCampusGraph(unittest.TestCase):
 
+    # Fungsi: Menyiapkan graf default sebelum setiap pengujian.
     def setUp(self) -> None:
         self.graph = GraphLoader.build_default_campus_graph()
 
+    # Fungsi: Menguji integritas jumlah simpul dan sisi graf.
     def test_graph_structure_integrity(self) -> None:
         self.assertEqual(self.graph.num_vertices, 16)
         self.assertEqual(self.graph.num_edges, 22)
         self.assertEqual(self.graph.vertices, DEFAULT_VERTICES)
 
+    # Fungsi: Menguji BFS mencari rute hop terpendek Gerbang ke GB FST.
     def test_bfs_normal_case_gerbang_to_gb_fst(self) -> None:
         result = self.graph.bfs_shortest_hops(POS_UTAMA, "GB FST")
         self.assertTrue(result["found"])
@@ -86,6 +95,7 @@ class TestCampusGraph(unittest.TestCase):
         self.assertLess(result["hops"], len(green_path) - 1)
         self.assertEqual(self.graph.calculate_path_distance(green_path), 750)
 
+    # Fungsi: Menguji BFS saat simpul awal sama dengan tujuan.
     def test_bfs_start_equals_goal(self) -> None:
         result = self.graph.bfs_shortest_hops(POS_UTAMA, POS_UTAMA)
         self.assertTrue(result["found"])
@@ -93,6 +103,7 @@ class TestCampusGraph(unittest.TestCase):
         self.assertEqual(result["hops"], 0)
         self.assertEqual(result["total_distance"], 0)
 
+    # Fungsi: Menguji DFS menjangkau semua 16 simpul tanpa duplikat.
     def test_dfs_reachability_all_16_vertices_unique(self) -> None:
         result = self.graph.dfs_reachability(POS_UTAMA)
         visit_order = result["visit_order"]
@@ -104,6 +115,7 @@ class TestCampusGraph(unittest.TestCase):
         self.assertTrue(result["all_reachable"])
         self.assertEqual(visit_order[0], POS_UTAMA)
 
+    # Fungsi: Menguji DFS menemukan jalur valid antar simpul.
     def test_dfs_find_path_valid(self) -> None:
         result = self.graph.dfs_find_path(POS_UTAMA, "GB FST")
         self.assertTrue(result["found"])
@@ -114,6 +126,7 @@ class TestCampusGraph(unittest.TestCase):
         self.assertEqual(result["hops"], len(path) - 1)
         self.assertEqual(result["total_distance"], self.graph.calculate_path_distance(path))
 
+    # Fungsi: Menguji simpul tidak valid melempar ValueError.
     def test_invalid_vertex_raises_value_error(self) -> None:
         with self.assertRaises(ValueError):
             self.graph.bfs_shortest_hops(POS_UTAMA, "Gedung Z")
@@ -126,6 +139,7 @@ class TestCampusGraph(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.graph.resolve_vertex_name("   ")
 
+    # Fungsi: Menguji pencarian simpul tidak peka huruf besar/kecil.
     def test_case_insensitive_vertex_lookup(self) -> None:
         self.assertEqual(self.graph.resolve_vertex_name("gerbang"), "Gerbang")
         self.assertEqual(self.graph.resolve_vertex_name("GERBANG"), "Gerbang")
@@ -147,6 +161,7 @@ class TestCampusGraph(unittest.TestCase):
         self.assertEqual(idx_existing, 0)
         self.assertEqual(self.graph.num_vertices, 16)
 
+    # Fungsi: Menguji bobot sisi tidak valid melempar ValueError.
     def test_invalid_edge_weight_raises_value_error(self) -> None:
         with self.assertRaises(ValueError):
             self.graph.add_edge("Gerbang", "Rektor", 0)
@@ -155,6 +170,7 @@ class TestCampusGraph(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.graph.add_edge("Gerbang", "Rektor", True)  # type: ignore[arg-type]
 
+    # Fungsi: Menguji pencarian jalur pada graf tidak terhubung.
     def test_disconnected_graph_not_found(self) -> None:
         disconnected = CampusGraph()
         disconnected.add_vertex("A")
@@ -170,6 +186,7 @@ class TestCampusGraph(unittest.TestCase):
         self.assertEqual(dfs_reach["reachable_count"], 2)
         self.assertFalse(dfs_reach["all_reachable"])
 
+    # Fungsi: Menguji hasil muat CSV cocok dengan graf default.
     def test_load_from_csv_matches_default(self) -> None:
         csv_path = Path(__file__).resolve().parent.parent / "data" / "graf_kampus_16v_22e.csv"
         loaded = GraphLoader.load_from_csv(str(csv_path))

@@ -73,6 +73,7 @@ DEFAULT_CSV_PAKET = _PROJECT_ROOT / "modul1" / "data" / "paket_dummy_1500.csv"
 DEFAULT_CSV_GRAF = _PROJECT_ROOT / "modul2" / "data" / "graf_kampus_16v_22e.csv"
 
 
+# Fungsi: Kelas utama antarmuka grafis (GUI) CampusLogix.
 class CampusLogixGUI:
     """Modern, responsive light-mode GUI for CampusLogix Modul 3."""
 
@@ -96,6 +97,7 @@ class CampusLogixGUI:
         "statistik": ACCENT_PINK,
     }
 
+    # Fungsi: Menyiapkan root window, sistem, dan state awal GUI.
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
         self.system = CampusLogixSystem()
@@ -125,6 +127,7 @@ class CampusLogixGUI:
     # Window & Shell
     # ------------------------------------------------------------------
 
+    # Fungsi: Mengatur judul, ukuran, dan posisi awal jendela.
     def _setup_window(self) -> None:
         self.root.title("CampusLogix — Smart Campus Delivery (Modul 3)")
         self.root.minsize(960, 650)
@@ -141,6 +144,7 @@ class CampusLogixGUI:
         except tk.TclError:
             pass
 
+    # Fungsi: Membangun kerangka utama (header, tab, dan status bar).
     def _build_shell(self) -> None:
         self.root.grid_rowconfigure(4, weight=1)
         self.root.grid_columnconfigure(0, weight=1)
@@ -274,6 +278,7 @@ class CampusLogixGUI:
             anchor="e",
         ).pack(side="right")
 
+    # Fungsi: Menggambar latar gradasi dan judul pada header.
     def _draw_header(self) -> None:
         c = self._header
         c.delete("grad", "txt")
@@ -310,6 +315,7 @@ class CampusLogixGUI:
         c.delete("right")
         c.create_window(w - 20, h / 2, window=self._header_right, anchor="e", tags="right")
 
+    # Fungsi: Mengubah tampilan tombol tab saat kursor diarahkan.
     def _on_tab_hover(self, tab_id: str, entering: bool) -> None:
         btn = self._tab_buttons[tab_id]
         if tab_id == self._active_tab:
@@ -317,6 +323,7 @@ class CampusLogixGUI:
         accent = self.TAB_ACCENTS[tab_id]
         btn.configure(bg=lighten(accent, 0.88) if entering else BG_SURFACE)
 
+    # Fungsi: Berpindah ke halaman tab yang dipilih.
     def _switch_tab(self, tab_id: str) -> None:
         self._active_tab = tab_id
         for tid, btn in self._tab_buttons.items():
@@ -346,6 +353,7 @@ class CampusLogixGUI:
             elif tab_id == "statistik":
                 self._refresh_statistik_view()
 
+    # Fungsi: Mengatur indikator loading dan teks status bar.
     def _set_loading(self, loading: bool, status_text: str = "") -> None:
         if loading:
             self._loading_bar.grid()
@@ -364,6 +372,7 @@ class CampusLogixGUI:
     # Bootstrap & Global Refresh
     # ------------------------------------------------------------------
 
+    # Fungsi: Memuat dataset awal ke sistem secara asynchronous.
     def _bootstrap_system(self) -> None:
         self._set_loading(True, "Memuat dataset paket dan graf kampus...")
         self.root.update_idletasks()
@@ -428,6 +437,7 @@ class CampusLogixGUI:
             duration_ms=7000,
         )
 
+    # Fungsi: Memperbarui seluruh kartu KPI dari kondisi sistem.
     def _refresh_all_kpis(self) -> None:
         stats = self.system.get_statistik_sistem()
         size = int(stats["size"])
@@ -459,6 +469,7 @@ class CampusLogixGUI:
     # Helper: Scrollable Treeview Builder
     # ------------------------------------------------------------------
 
+    # Fungsi: Membuat widget tabel Treeview beserta scrollbar.
     def _create_treeview(
         self,
         parent: tk.Widget,
@@ -493,6 +504,7 @@ class CampusLogixGUI:
         configure_treeview_tags(tree)
         return tree
 
+    # Fungsi: Membuat baris label dan nilai untuk panel detail.
     def _make_detail_row(self, parent: tk.Widget, label: str, mono: bool = False) -> tk.Label:
         row = tk.Frame(parent, bg=BG_SURFACE)
         row.pack(fill="x", pady=2)
@@ -518,6 +530,7 @@ class CampusLogixGUI:
         val.pack(side="left", fill="x", expand=True)
         return val
 
+    # Fungsi: Membuat baris detail berat beserta indikator warna.
     def _make_berat_row(self, parent: tk.Widget, label: str, label_width: int = 15) -> tk.Label:
         """Baris detail berisi badge berat berwarna + meter gradasi."""
         row = tk.Frame(parent, bg=BG_SURFACE)
@@ -534,6 +547,7 @@ class CampusLogixGUI:
         meter.bind("<Configure>", lambda _e, b=badge: self._draw_berat_meter(b))
         return badge
 
+    # Fungsi: Menggambar indikator visual tingkat berat paket.
     def _draw_berat_meter(self, badge: tk.Label) -> None:
         meter: tk.Canvas = badge._meter  # type: ignore[attr-defined]
         value = badge._meter_value  # type: ignore[attr-defined]
@@ -552,6 +566,7 @@ class CampusLogixGUI:
             solid = BERAT_KATEGORI[active_idx][2]
             meter.create_oval(cx - 6, 1, cx + 6, 13, fill="#FFFFFF", outline=darken(solid, 0.2), width=2)
 
+    # Fungsi: Memperbarui teks dan warna badge kategori berat.
     def _set_berat_badge(self, badge: tk.Label, berat: Optional[float]) -> None:
         badge._meter_value = berat  # type: ignore[attr-defined]
         if berat is None:
@@ -561,6 +576,7 @@ class CampusLogixGUI:
             badge.configure(text=f"{float(berat):g} kg  •  {label}", bg=solid, fg="#FFFFFF")
         self._draw_berat_meter(badge)
 
+    # Fungsi: Membangun legenda kategori warna berat paket.
     def _build_berat_legend(
         self, parent: tk.Widget, pady: tuple[int, int] = (0, 0), per_row: int = 6
     ) -> tk.Frame:
@@ -587,6 +603,7 @@ class CampusLogixGUI:
     # Build All Tabs
     # ------------------------------------------------------------------
 
+    # Fungsi: Membangun semua halaman tab aplikasi.
     def _build_all_tabs(self) -> None:
         self._build_tab_lacak()
         self._build_tab_tambah()
@@ -597,6 +614,7 @@ class CampusLogixGUI:
         self._build_tab_statistik()
 
     # ---------- Tab 1: Lacak & Rute (Menu 1) ----------
+    # Fungsi: Membangun tab pelacakan paket dan peta rute.
     def _build_tab_lacak(self) -> None:
         frame = tk.Frame(self._content_host, bg=BG_APP)
         frame.grid_rowconfigure(1, weight=1)
@@ -672,12 +690,23 @@ class CampusLogixGUI:
             action_row,
             text="Batalkan Paket",
             command=lambda: self._quick_close_resi(self._last_tracked_resi, "Dibatalkan"),
+            variant="warning",
+            padx=12,
+            pady=6,
+        )
+        self._btn_lacak_batal.pack(side="left", padx=(0, 6))
+        self._btn_lacak_batal.set_enabled(False)
+
+        self._btn_lacak_hapus = HoverButton(
+            action_row,
+            text="Hapus Paket",
+            command=lambda: self._quick_delete_resi(self._last_tracked_resi),
             variant="danger",
             padx=12,
             pady=6,
         )
-        self._btn_lacak_batal.pack(side="left")
-        self._btn_lacak_batal.set_enabled(False)
+        self._btn_lacak_hapus.pack(side="left")
+        self._btn_lacak_hapus.set_enabled(False)
 
         # Bucket Chain Card
         bucket_card = Card(left, title="Bucket HashTable & Rantai Collision", padding=14, accent=ACCENT_FUCHSIA)
@@ -728,6 +757,7 @@ class CampusLogixGUI:
         self._lacak_graph = CampusGraphCanvas(right.body, height=300)
         self._lacak_graph.pack(fill="both", expand=True)
 
+    # Fungsi: Mencari paket berdasarkan resi dan menampilkan rutenya.
     def _action_lacak(self, resi_override: Optional[str] = None) -> None:
         resi = resi_override if resi_override is not None else self._entry_lacak.get().strip()
         if resi_override is not None:
@@ -752,6 +782,7 @@ class CampusLogixGUI:
             self._last_tracked_resi = ""
             self._btn_lacak_selesai.set_enabled(False)
             self._btn_lacak_batal.set_enabled(False)
+            self._btn_lacak_hapus.set_enabled(False)
             for lbl in (
                 self._lbl_lacak_resi,
                 self._lbl_lacak_barang,
@@ -785,6 +816,7 @@ class CampusLogixGUI:
         self._last_tracked_resi = paket.nomor_resi
         self._btn_lacak_selesai.set_enabled(True)
         self._btn_lacak_batal.set_enabled(True)
+        self._btn_lacak_hapus.set_enabled(True)
 
         self._lbl_lacak_resi.configure(text=paket.nomor_resi)
         self._lbl_lacak_barang.configure(text=paket.nama_barang)
@@ -825,11 +857,13 @@ class CampusLogixGUI:
             "success",
         )
 
+    # Fungsi: Mengosongkan form dan hasil pada tab lacak.
     def _action_lacak_reset(self) -> None:
         self._entry_lacak.delete(0, "end")
         self._last_tracked_resi = ""
         self._btn_lacak_selesai.set_enabled(False)
         self._btn_lacak_batal.set_enabled(False)
+        self._btn_lacak_hapus.set_enabled(False)
         for lbl in (
             self._lbl_lacak_resi,
             self._lbl_lacak_barang,
@@ -850,6 +884,7 @@ class CampusLogixGUI:
         self._lacak_graph.clear_highlight()
 
     # ---------- Tab 2: Tambah Paket (Menu 2) ----------
+    # Fungsi: Membangun tab formulir penambahan paket baru.
     def _build_tab_tambah(self) -> None:
         frame = tk.Frame(self._content_host, bg=BG_APP)
         frame.grid_rowconfigure(0, weight=1)
@@ -949,6 +984,7 @@ class CampusLogixGUI:
         self._btn_jump_new.set_enabled(False)
         self._last_created_resi = ""
 
+    # Fungsi: Memvalidasi input lalu menambahkan paket baru ke sistem.
     def _action_tambah_paket(self) -> None:
         idx = self._cb_barang.current()
         if idx < 0 or idx >= len(self._katalog_map):
@@ -997,6 +1033,7 @@ class CampusLogixGUI:
             "success",
         )
 
+    # Fungsi: Mengosongkan formulir tambah paket.
     def _action_tambah_reset(self) -> None:
         self._entry_pengirim.delete(0, "end")
         self._entry_penerima.delete(0, "end")
@@ -1004,6 +1041,7 @@ class CampusLogixGUI:
         self._entry_berat.insert(0, "1.5")
         self._update_berat_preview()
 
+    # Fungsi: Memperbarui pratinjau kategori warna berat saat diketik.
     def _update_berat_preview(self) -> None:
         raw = self._entry_berat.get().strip().replace(",", ".")
         try:
@@ -1016,12 +1054,14 @@ class CampusLogixGUI:
             return
         self._set_berat_badge(self._lbl_berat_preview, val)
 
+    # Fungsi: Membuka tab lacak untuk resi paket yang baru dibuat.
     def _jump_new_to_lacak(self) -> None:
         if self._last_created_resi:
             self._switch_tab("lacak")
             self._action_lacak(self._last_created_resi)
 
     # ---------- Tab 3: Antrean FIFO (Menu 3 & 9.4) ----------
+    # Fungsi: Membangun tab antrean pengiriman FIFO.
     def _build_tab_antrean(self) -> None:
         frame = tk.Frame(self._content_host, bg=BG_APP)
         frame.grid_rowconfigure(1, weight=1)
@@ -1125,6 +1165,7 @@ class CampusLogixGUI:
         )
         self._tree_queue.bind("<Double-1>", self._on_queue_double_click)
 
+    # Fungsi: Memproses paket paling depan dari antrean.
     def _action_proses_antrean(self) -> None:
         hasil = self.system.proses_antrean_berikutnya()
         skipped = self.system.last_skipped_stale
@@ -1170,6 +1211,7 @@ class CampusLogixGUI:
             "success",
         )
 
+    # Fungsi: Memuat ulang isi tabel antrean aktif.
     def _refresh_antrean_table(self) -> None:
         for row in self._tree_queue.get_children():
             self._tree_queue.delete(row)
@@ -1197,6 +1239,7 @@ class CampusLogixGUI:
                     tags=("status_stale",),
                 )
 
+    # Fungsi: Membuka tab lacak saat baris antrean diklik ganda.
     def _on_queue_double_click(self, _event: tk.Event) -> None:
         sel = self._tree_queue.selection()
         if not sel:
@@ -1207,6 +1250,7 @@ class CampusLogixGUI:
             self._action_lacak(str(values[1]))
 
     # ---------- Tab 4: Tutup & Riwayat (Menu 4 & 5) ----------
+    # Fungsi: Membangun tab riwayat pengiriman LIFO dan penutupan paket.
     def _build_tab_riwayat(self) -> None:
         frame = tk.Frame(self._content_host, bg=BG_APP)
         frame.grid_rowconfigure(1, weight=1)
@@ -1215,8 +1259,8 @@ class CampusLogixGUI:
 
         close_card = Card(
             frame,
-            title="Selesaikan / Batalkan Paket",
-            subtitle="Urutan: Update Status → Push Stack Log → Delete HashTable",
+            title="Selesaikan / Batalkan / Hapus Paket",
+            subtitle="Selesai/Batal: Update Status → Push Stack Log → Delete HashTable  |  Hapus: Delete HashTable langsung",
             padding=14,
             accent=ACCENT_ROSE,
         )
@@ -1239,8 +1283,14 @@ class CampusLogixGUI:
             row,
             text="Batalkan Paket",
             command=lambda: self._action_tutup_paket("Dibatalkan"),
+            variant="warning",
+        ).grid(row=0, column=2, padx=(0, 6))
+        HoverButton(
+            row,
+            text="Hapus Paket",
+            command=self._action_hapus_resi_input,
             variant="danger",
-        ).grid(row=0, column=2)
+        ).grid(row=0, column=3)
 
         hist_card = Card(
             frame,
@@ -1290,6 +1340,7 @@ class CampusLogixGUI:
             height=11,
         )
 
+    # Fungsi: Menutup paket dengan status selesai atau dibatalkan.
     def _action_tutup_paket(self, status_akhir: str) -> None:
         resi = self._entry_tutup_resi.get().strip()
         if not resi:
@@ -1298,6 +1349,54 @@ class CampusLogixGUI:
         self._quick_close_resi(resi, status_akhir)
         self._entry_tutup_resi.delete(0, "end")
 
+    # Fungsi: Menghapus paket berdasarkan resi pada input.
+    def _action_hapus_resi_input(self) -> None:
+        resi = self._entry_tutup_resi.get().strip()
+        if not resi:
+            self.toast.show("Masukkan nomor resi yang akan dihapus.", "warning")
+            return
+        if self._quick_delete_resi(resi):
+            self._entry_tutup_resi.delete(0, "end")
+
+    # Fungsi: Menghapus paket secara langsung dan menyegarkan tampilan.
+    def _quick_delete_resi(self, resi: str) -> bool:
+        resi_clean = resi.strip().upper()
+        if not resi_clean:
+            return False
+        ok = messagebox.askyesno(
+            "Konfirmasi Penghapusan Paket",
+            f"Hapus paket '{resi_clean}' secara permanen dari HashTable?\n"
+            "Paket akan dihapus dari inventaris aktif (tanpa dicatat ke Stack Riwayat) "
+            "dan otomatis dilewati di antrean.",
+        )
+        if not ok:
+            return False
+        try:
+            paket = self.system.hapus_paket(resi_clean)
+        except ValueError as err:
+            self.toast.show(f"Gagal menghapus paket: {err}", "error")
+            return False
+
+        if resi_clean == self._last_tracked_resi:
+            self._last_tracked_resi = ""
+            self._btn_lacak_selesai.set_enabled(False)
+            self._btn_lacak_batal.set_enabled(False)
+            self._btn_lacak_hapus.set_enabled(False)
+            self._lbl_lacak_status.configure(text="Dihapus")
+        if resi_clean == self._last_dequeued_resi:
+            self._btn_dq_selesai.set_enabled(False)
+            self._btn_dq_batal.set_enabled(False)
+
+        self._refresh_all_kpis()
+        self._refresh_antrean_table()
+        self._refresh_daftar_current_view()
+        self.toast.show(
+            f"Paket '{paket.nomor_resi}' ({paket.nama_barang}) berhasil dihapus dari HashTable.",
+            "warning",
+        )
+        return True
+
+    # Fungsi: Menutup paket secara langsung dan mencatat ke riwayat.
     def _quick_close_resi(self, resi: str, status_akhir: str) -> None:
         if not resi:
             return
@@ -1321,6 +1420,7 @@ class CampusLogixGUI:
         if resi == self._last_tracked_resi:
             self._btn_lacak_selesai.set_enabled(False)
             self._btn_lacak_batal.set_enabled(False)
+            self._btn_lacak_hapus.set_enabled(False)
             self._lbl_lacak_status.configure(text=entry.status_akhir)
         if resi == self._last_dequeued_resi:
             self._btn_dq_selesai.set_enabled(False)
@@ -1329,11 +1429,13 @@ class CampusLogixGUI:
         self._refresh_all_kpis()
         self._refresh_riwayat_table()
         self._refresh_antrean_table()
+        self._refresh_daftar_current_view()
         self.toast.show(
             f"Paket '{entry.nomor_resi}' ditandai [{entry.status_akhir}], diarsipkan ke Stack, dan dihapus dari HashTable.",
             "success" if status_akhir == "Selesai" else "warning",
         )
 
+    # Fungsi: Memuat ulang tabel riwayat terbaru dari stack.
     def _refresh_riwayat_table(self) -> None:
         for row in self._tree_riwayat.get_children():
             self._tree_riwayat.delete(row)
@@ -1364,6 +1466,7 @@ class CampusLogixGUI:
             )
 
     # ---------- Tab 5: Daftar & Cari Paket Aktif (Menu 9) ----------
+    # Fungsi: Membangun tab daftar, pencarian, dan filter paket aktif.
     def _build_tab_daftar(self) -> None:
         frame = tk.Frame(self._content_host, bg=BG_APP)
         frame.grid_rowconfigure(1, weight=1)
@@ -1373,7 +1476,7 @@ class CampusLogixGUI:
         filter_card = Card(
             frame,
             title="Daftar & Pencarian Paket Aktif (Tanpa Resi)",
-            subtitle="Klik dua kali baris untuk melacak rute di tab Lacak & Rute",
+            subtitle="Klik dua kali baris untuk melacak rute, atau pilih baris untuk aksi cepat / hapus paket",
             padding=14,
             accent=ACCENT_CYAN,
         )
@@ -1434,6 +1537,53 @@ class CampusLogixGUI:
             height=13,
         )
         self._tree_daftar.bind("<Double-1>", self._on_daftar_double_click)
+        self._tree_daftar.bind("<<TreeviewSelect>>", self._on_daftar_select)
+        self._tree_daftar.bind("<Delete>", lambda _e: self._action_hapus_daftar())
+
+        action_bar = tk.Frame(tbl_card.body, bg=BG_SURFACE)
+        action_bar.pack(fill="x", pady=(10, 0))
+
+        self._lbl_daftar_selected = tk.Label(
+            action_bar,
+            text="Pilih satu baris paket untuk aksi cepat.",
+            bg=BG_SURFACE,
+            fg=TEXT_MUTED,
+            font=FONT_SMALL,
+        )
+        self._lbl_daftar_selected.pack(side="left")
+
+        self._btn_daftar_hapus = HoverButton(
+            action_bar,
+            text="Hapus Paket",
+            command=self._action_hapus_daftar,
+            variant="danger",
+            padx=12,
+            pady=4,
+        )
+        self._btn_daftar_hapus.pack(side="right", padx=(6, 0))
+        self._btn_daftar_hapus.set_enabled(False)
+
+        self._btn_daftar_selesai = HoverButton(
+            action_bar,
+            text="Tandai Selesai",
+            command=self._action_selesai_daftar,
+            variant="success",
+            padx=12,
+            pady=4,
+        )
+        self._btn_daftar_selesai.pack(side="right", padx=(6, 0))
+        self._btn_daftar_selesai.set_enabled(False)
+
+        self._btn_daftar_lacak = HoverButton(
+            action_bar,
+            text="Lacak Rute",
+            command=self._action_lacak_daftar,
+            variant="secondary",
+            padx=12,
+            pady=4,
+        )
+        self._btn_daftar_lacak.pack(side="right")
+        self._btn_daftar_lacak.set_enabled(False)
 
         pag = tk.Frame(tbl_card.body, bg=BG_SURFACE)
         pag.pack(fill="x", pady=(10, 0))
@@ -1457,6 +1607,7 @@ class CampusLogixGUI:
         )
         self._btn_prev_page.pack(side="right")
 
+    # Fungsi: Mengisi baris tabel daftar paket aktif.
     def _populate_daftar_rows(self, items: list[object], start_no: int = 1) -> None:
         for row in self._tree_daftar.get_children():
             self._tree_daftar.delete(row)
@@ -1479,7 +1630,74 @@ class CampusLogixGUI:
                 ),
                 tags=(f"berat_{b_idx}",),
             )
+        self._update_daftar_selection_buttons()
 
+    # Fungsi: Mengambil resi dan nama barang dari baris terpilih.
+    def _get_selected_daftar_resi(self) -> Optional[tuple[str, str]]:
+        sel = self._tree_daftar.selection()
+        if not sel:
+            return None
+        values = self._tree_daftar.item(sel[0], "values")
+        if values and len(values) >= 3:
+            return str(values[1]), str(values[2])
+        return None
+
+    # Fungsi: Menangani perubahan seleksi baris pada tabel daftar.
+    def _on_daftar_select(self, _event: tk.Event) -> None:
+        self._update_daftar_selection_buttons()
+
+    # Fungsi: Mengatur aktif/nonaktif tombol aksi sesuai seleksi.
+    def _update_daftar_selection_buttons(self) -> None:
+        selected = self._get_selected_daftar_resi()
+        has_sel = selected is not None
+        self._btn_daftar_lacak.set_enabled(has_sel)
+        self._btn_daftar_selesai.set_enabled(has_sel)
+        self._btn_daftar_hapus.set_enabled(has_sel)
+        if selected is not None:
+            resi, barang = selected
+            self._lbl_daftar_selected.configure(
+                text=f"Terpilih: {resi} ({barang})",
+                fg=TEXT_PRIMARY,
+            )
+        else:
+            self._lbl_daftar_selected.configure(
+                text="Pilih satu baris paket untuk aksi cepat.",
+                fg=TEXT_MUTED,
+            )
+
+    # Fungsi: Melacak paket yang sedang dipilih di tabel daftar.
+    def _action_lacak_daftar(self) -> None:
+        selected = self._get_selected_daftar_resi()
+        if selected is None:
+            return
+        self._switch_tab("lacak")
+        self._action_lacak(selected[0])
+
+    # Fungsi: Menyelesaikan paket yang dipilih di tabel daftar.
+    def _action_selesai_daftar(self) -> None:
+        selected = self._get_selected_daftar_resi()
+        if selected is None:
+            return
+        self._quick_close_resi(selected[0], "Selesai")
+
+    # Fungsi: Menghapus paket yang dipilih di tabel daftar.
+    def _action_hapus_daftar(self) -> None:
+        selected = self._get_selected_daftar_resi()
+        if selected is None:
+            self.toast.show("Pilih paket yang akan dihapus terlebih dahulu.", "warning")
+            return
+        self._quick_delete_resi(selected[0])
+
+    # Fungsi: Menyegarkan tampilan daftar paket sesuai mode saat ini.
+    def _refresh_daftar_current_view(self) -> None:
+        if self._daftar_mode == "all":
+            self._load_daftar_page()
+        elif self._daftar_mode == "search":
+            self._action_cari_paket()
+        elif self._daftar_mode == "gedung":
+            self._action_filter_gedung()
+
+    # Fungsi: Memuat satu halaman data paket aktif (paginasi).
     def _load_daftar_page(self) -> None:
         if self._daftar_mode != "all":
             return
@@ -1488,6 +1706,14 @@ class CampusLogixGUI:
         total = int(data["total"])
         self._daftar_offset = int(data["offset"])
         assert isinstance(items, list)
+
+        if total > 0 and self._daftar_offset >= total:
+            self._daftar_offset = max(0, ((total - 1) // self._daftar_limit) * self._daftar_limit)
+            data = self.system.daftar_paket_aktif(offset=self._daftar_offset, limit=self._daftar_limit)
+            items = data["items"]
+            total = int(data["total"])
+            self._daftar_offset = int(data["offset"])
+            assert isinstance(items, list)
 
         self._populate_daftar_rows(items, start_no=self._daftar_offset + 1)
         akhir = min(self._daftar_offset + len(items), total)
@@ -1500,12 +1726,14 @@ class CampusLogixGUI:
         self._btn_prev_page.set_enabled(self._daftar_offset > 0)
         self._btn_next_page.set_enabled(self._daftar_offset + self._daftar_limit < total)
 
+    # Fungsi: Berpindah ke halaman sebelumnya atau berikutnya.
     def _paginate(self, direction: int) -> None:
         if self._daftar_mode != "all":
             return
         self._daftar_offset = max(0, self._daftar_offset + direction * self._daftar_limit)
         self._load_daftar_page()
 
+    # Fungsi: Mencari paket aktif berdasarkan kata kunci dan kolom.
     def _action_cari_paket(self) -> None:
         kata = self._entry_cari.get().strip()
         field = self._cb_cari_field.get()
@@ -1526,6 +1754,7 @@ class CampusLogixGUI:
         self._btn_prev_page.set_enabled(False)
         self._btn_next_page.set_enabled(False)
 
+    # Fungsi: Memfilter paket aktif berdasarkan gedung tujuan.
     def _action_filter_gedung(self) -> None:
         gedung = self._cb_filter_gedung.get()
         if not gedung or gedung == "(Pilih Gedung)":
@@ -1544,6 +1773,7 @@ class CampusLogixGUI:
         self._btn_prev_page.set_enabled(False)
         self._btn_next_page.set_enabled(False)
 
+    # Fungsi: Mengembalikan tabel daftar ke mode tampilan default.
     def _action_reset_daftar(self) -> None:
         self._entry_cari.delete(0, "end")
         self._cb_filter_gedung.current(0)
@@ -1551,6 +1781,7 @@ class CampusLogixGUI:
         self._daftar_offset = 0
         self._load_daftar_page()
 
+    # Fungsi: Membuka tab lacak saat baris daftar diklik ganda.
     def _on_daftar_double_click(self, _event: tk.Event) -> None:
         sel = self._tree_daftar.selection()
         if not sel:
@@ -1561,6 +1792,7 @@ class CampusLogixGUI:
             self._action_lacak(str(values[1]))
 
     # ---------- Tab 6: Graf & DFS (Menu 6) ----------
+    # Fungsi: Membangun tab inspeksi keterjangkauan graf (DFS).
     def _build_tab_dfs(self) -> None:
         frame = tk.Frame(self._content_host, bg=BG_APP)
         frame.grid_rowconfigure(1, weight=1)
@@ -1631,6 +1863,7 @@ class CampusLogixGUI:
         self._dfs_graph = CampusGraphCanvas(map_card.body, height=340)
         self._dfs_graph.pack(fill="both", expand=True)
 
+    # Fungsi: Menjalankan DFS dari simpul awal dan menampilkan hasilnya.
     def _run_dfs(self, show_toast: bool = True) -> None:
         start = self._cb_dfs_start.get().strip() or self.system.pos_utama
         hasil = self.system.inspeksi_dfs(start)
@@ -1673,6 +1906,7 @@ class CampusLogixGUI:
             )
 
     # ---------- Tab 7: Statistik & Demo Otomatis (Menu 7 & 8) ----------
+    # Fungsi: Membangun tab statistik hash table dan demo sistem.
     def _build_tab_statistik(self) -> None:
         frame = tk.Frame(self._content_host, bg=BG_APP)
         frame.grid_rowconfigure(1, weight=1)
@@ -1762,6 +1996,7 @@ class CampusLogixGUI:
         )
         self._txt_demo.pack(fill="both", expand=True)
 
+    # Fungsi: Memperbarui statistik, gauge, grafik, dan ringkasan bucket.
     def _refresh_statistik_view(self) -> None:
         stats = self.system.get_statistik_sistem()
         lf = float(stats["load_factor"])
@@ -1806,6 +2041,7 @@ class CampusLogixGUI:
                     tags=("odd" if i % 2 == 0 else "even",),
                 )
 
+    # Fungsi: Menjalankan skenario demo otomatis di GUI.
     def _action_run_demo(self) -> None:
         ok = messagebox.askyesno(
             "Konfirmasi Mode Demo",
@@ -1871,6 +2107,7 @@ class CampusLogixGUI:
     # Utility
     # ------------------------------------------------------------------
 
+    # Fungsi: Mengganti isi widget Text dalam mode baca-saja.
     def _set_text_widget(self, widget: tk.Text, content: str) -> None:
         widget.configure(state="normal")
         widget.delete("1.0", "end")
